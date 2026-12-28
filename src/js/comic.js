@@ -4,7 +4,7 @@ const FONDO_R = (n, noche = 0) => { const r = RAMAS[n]; return { a: mezC(hex3(r.
 const Foto = {
   /** Dibuja la mascota aparte y la devuelve en un lienzo. o: w,h, gesto,pose, cerca, giro, rama (con fondo), est, yo, deco, noche */
   saca(S, o) {
-    const w = Math.min(o.w, GL.c.width), h = Math.min(o.h, GL.c.height), g = Bicho, gu = { x: g.x, z: g.z, yaw: g.yaw, y: g.y, sq: g.sq, sqv: g.sqv, gesto: g.gesto, pose: g.pose, ges: { ...g.ges }, ojo: g.ojo.slice(), meta: g.meta, t: g.t, tp: g.tp, espuma: g.espuma, parpK: g.parpK, vy: g.vy }, est = GL.est, tin = GL.tin, yo = S.yo;
+    const kk = Math.min(1, GL.c.width / o.w, GL.c.height / o.h), w = Math.round(o.w * kk), h = Math.round(o.h * kk), g = Bicho, gu = { x: g.x, z: g.z, yaw: g.yaw, y: g.y, sq: g.sq, sqv: g.sqv, gesto: g.gesto, pose: g.pose, ges: { ...g.ges }, ojo: g.ojo.slice(), meta: g.meta, t: g.t, tp: g.tp, espuma: g.espuma, parpK: g.parpK, vy: g.vy }, est = GL.est, tin = GL.tin, yo = S.yo;
     if (o.yo) { S.yo = { ...yo, ...o.yo }; g.viste(S); } Object.assign(g, { x: 0, z: 0, y: 0, sq: 0, sqv: 0, vy: 0, meta: 0, yaw: o.giro || 0, gesto: o.gesto || 'calma', pose: o.pose || 'quieta', ges: { ...GESTOS[o.gesto || 'calma'] }, parpK: 1, ojo: o.ojo || [0, 0], espuma: [], t: o.t ?? 1.13 });
     for (const k of ['lag', 'rubor', 'arco', 'mast', 'lado']) g.ges[k] = g.ges[k] || 0; if (o.est !== undefined) GL.est = o.est;
     const d = o.ojos ? 2.1 : o.cerca ? 3.6 : o.lejos || 5.4, cy = o.ojos ? 1.2 : o.cerca ? 1.25 : 1.12, e = [o.camx || 0, cy + (o.cerca ? .1 : .35), d], cam = { e, vp: M.por(M.persp(.72, w / h, .1, 60), M.mira(e, [o.camx || 0, cy, 0])), t: g.t }; GL.cuadro(cam, w, h, { d: V.uni([-.45, .75, .6]), a: 1 }, o.px || Math.max(1, w / 420));

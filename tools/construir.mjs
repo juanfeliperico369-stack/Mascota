@@ -1,4 +1,4 @@
-// Une src/ en un solo HTML sin dependencias. Uso: node tools/construir.mjs [web|tienda|premium|pc]  → dist/<canal>/index.html
+// Une src/ en un solo HTML sin dependencias. Uso: node tools/construir.mjs [web|tienda|libre|premium|pc]  → dist/<canal>/index.html
 import { createHash } from 'node:crypto'; import { cpSync, existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 const raiz = new URL('../', import.meta.url), lee = (r) => readFileSync(new URL(r, raiz), 'utf8'), P = JSON.parse(lee('package.json')), pub = JSON.parse(lee('publico.json'));
 export const ORDEN = ['base', 'gl', 'forma', 'mundo', 'mascota', 'datos', 'estado', 'idioma', 'sonido', 'comic', 'juegos', 'ui', 'app'], IDS = ['es', 'en', 'fr', 'pt', 'it', 'ru', 'ja', 'zh', 'hi'];
@@ -17,8 +17,8 @@ export function construye(canal) {
   const cabeza = web ? `<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icono-192.png"><link rel="apple-touch-icon" href="icono-192.png"><meta property="og:title" content="${P.nombre} · Ocobo"><meta property="og:description" content="${P.description}"><meta property="og:image" content="https://juanfeliperico369-stack.github.io/Mascota/portada.png">` : '';
   const html = lee('src/index.html').replace('<!--CSP-->', () => csp).replace('<!--CABEZA-->', () => cabeza).replace('/*ESTILOS*/', () => css).replace('/*CODIGO*/', () => guion).replaceAll('__NOMBRE__', P.nombre);
   const d = new URL(`dist/${canal}/`, raiz); mkdirSync(d, { recursive: true }); writeFileSync(new URL('index.html', d), html);
-  if (web) { cpSync(new URL('web/', raiz), d, { recursive: true }); for (const a of ['sw.js', 'pagina.html', 'manifest.webmanifest']) if (existsSync(new URL(a, d))) writeFileSync(new URL(a, d), readFileSync(new URL(a, d), 'utf8').replaceAll('__VERSION__', P.version).replaceAll('__NOMBRE__', P.nombre)); }
-  if (canal === 'tienda' || canal === 'premium') { const a = new URL(`android/app/src/${canal}/assets/`, raiz); mkdirSync(a, { recursive: true }); writeFileSync(new URL('index.html', a), html); }
+  if (web) { cpSync(new URL('web/', raiz), d, { recursive: true }); for (const a of ['sw.js', 'pagina.html', 'privacidad.html', 'manifest.webmanifest']) if (existsSync(new URL(a, d))) writeFileSync(new URL(a, d), readFileSync(new URL(a, d), 'utf8').replaceAll('__VERSION__', P.version).replaceAll('__NOMBRE__', P.nombre).replaceAll('__DONAR__', pub.donar || '')); }
+  if (['tienda', 'libre', 'premium'].includes(canal)) { const a = new URL(`android/app/src/${canal}/assets/`, raiz); mkdirSync(a, { recursive: true }); writeFileSync(new URL('index.html', a), html); }
   console.log(`${P.nombre} ${P.version} · ${canal}: ${(html.length / 1024).toFixed(0)} KB`); return html;
 }
-if (process.argv[1]?.endsWith('construir.mjs')) for (const c of process.argv[2] ? [process.argv[2]] : ['web', 'tienda', 'premium', 'pc']) construye(c);
+if (process.argv[1]?.endsWith('construir.mjs')) for (const c of process.argv[2] ? [process.argv[2]] : ['web', 'tienda', 'libre', 'premium', 'pc']) construye(c);

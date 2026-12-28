@@ -1,0 +1,23 @@
+# Pedidos del autor y su estado
+| Pedido | Qué se hizo | Estado |
+|---|---|---|
+| Mascota virtual 3D amistosa, imagen de Infinite Tree | Ocobo, semilla del Árbol Infinito | Completado |
+| Jugabilidad de cuidado, sin copiar | Comer, bañar, dormir, mimar, cantar, sembrar, vestir, pasear; todo escrito y dibujado desde cero | Completado |
+| Cien niveles, un anuncio por nivel | Un aviso por anillo y ninguno más | Completado con avisos propios; los de terceros, **Del autor** (cuenta) |
+| Desde cero y ganarlo todo jugando | Un regalo por anillo: al anillo 101 se tiene todo. También se compra con hojas | Completado |
+| Cada cosmético con su causa en la historia | Los cien regalos salen del capítulo en que se ganan | Completado |
+| Todo por US$5 o pieza a precio accesible | Productos `todo` y `pieza` programados | En proceso: se crean en Play Console. El precio exacto, en `PREGUNTAS.md` |
+| Donación | Botón listo; aparece al poner el enlace en `publico.json` | Del autor |
+| Web gratis y con todo abierto | Sí; quien quiera ganarlo puede activar «ganar todo jugando» | Completado |
+| Página oficial con descargas y tiendas | `web/pagina.html`, en nueve idiomas, y privacidad | Completado; sale al unir con `main` |
+| Versión de pago sin anuncios | Ediciones `premium` para Android y PC | Completado; firma y fichas de tienda, Del autor |
+| Diez estilos de dibujo | Tinta, acuarela, neón, grabado, riso, negro, crayón, píxel, vitral y manuscrito | Completado |
+| Nueve idiomas | es, en, fr, pt, it, ru, ja, zh, hi | Completado; falta un lector nativo por idioma |
+| Historia completa y contenido infinito | 100 capítulos y 4 finales; después, encargos y paseos con semilla | Completado |
+| Guiños a los otros proyectos | El libro, el tocadiscos, el matraz, el tren y las cartas | Completado |
+| Rendimiento y velocidad justa | Calidad automática; todo se mueve igual a 30 o a 120 cuadros | En proceso: falta un celular real |
+| Accesibilidad e inclusión | Ver `BIBLIA.md` § 6 | En proceso |
+| Todos los documentos | Esta carpeta; índice en `README.md` | Completado |
+| Todo en un solo HTML | `node tools/todo.mjs` → `dist/Mascot-TODO.html` | Completado |
+| Skills compartidas | `mascota-desarrollo` en el kit del ecosistema | Completado (en ramas, sin unir) |
+| Repositorio privado | Al final, después de la auditoría | No completado, según el plan |

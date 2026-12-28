@@ -1,6 +1,6 @@
 // Contenido sin palabras: regalos, cultivos, encargos y números. Las palabras viven en src/idiomas.
 const CFG = { version: '__VERSION__', canal: '__CANAL__', nombre: '__NOMBRE__', web: 'https://juanfeliperico369-stack.github.io/Mascota/', donar: '__DONAR__', correo: '' };
-CFG.abierto = CFG.canal !== 'tienda'; CFG.anuncios = CFG.canal === 'web' || CFG.canal === 'tienda' || CFG.canal === 'pc';
+CFG.abierto = CFG.canal !== 'tienda'; CFG.anuncios = CFG.canal === 'web' || CFG.canal === 'tienda' || CFG.canal === 'pc' || CFG.canal === 'libre';
 /** El regalo de cada nivel, en orden: diez por temporada. */
 const REGALOS = `comida:mora cuello:panuelo piel:musgo cabeza:dormir deco:libro comida:tomate cabeza:cascaron espalda:morral ojos:estrella estilo:1
 cabeza:audifonos comida:maiz copa:guayacan cuello:cascabel deco:tocadiscos piel:ondas cara:redondas ojos:sonador espalda:alas estilo:5

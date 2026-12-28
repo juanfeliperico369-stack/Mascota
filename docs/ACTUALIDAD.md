@@ -1,0 +1,23 @@
+# Reporte de actualidad · 28 de diciembre de 2026
+**Versión 1.0.0.** Se juega de principio a fin en nueve idiomas.
+
+| Comprobado | Cómo |
+|---|---|
+| Diez pruebas de reglas, partidas, idiomas y acertijos | `npm run prueba` |
+| Recorrido completo: crecer, decidir, pasear, bañar, sembrar, cantar, foto, copiar y traer partida | Chromium de escritorio, sin errores |
+| Textos en ocho idiomas sin desbordarse (inglés no entró en esa revisión) | Chromium a 412 × 860 |
+| Android: tres ediciones compiladas y firmadas | Compilador y `apksigner` |
+| Web sin internet: se recarga desconectada y abre | Chromium |
+| Página oficial y documento único | Chromium, en escritorio y a 412 px |
+| PC Linux: abre y arranca | Pantalla virtual |
+
+| Sin comprobar | Por qué |
+|---|---|
+| Instalación y velocidad en un celular | No hay equipo |
+| Windows y Mac | No hay equipo. En Mac con chip Apple no abre hasta firmarla |
+| Tararear con un micrófono real | No hay micrófono |
+| Compras | Faltan los productos en Play Console |
+| iPhone y Safari | No hay equipo |
+| Traducciones con nativos | Falta quien las lea |
+
+**Error corregido hoy:** una partida modificada a mano podía colar un cultivo inexistente.

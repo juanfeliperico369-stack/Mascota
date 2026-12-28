@@ -1,0 +1,22 @@
+# Plan de diez fases (cambia con el proyecto)
+Estados: **Completado · En proceso · No completado · Del autor**. Las fases no son una línea recta: se puede volver a cualquiera.
+
+| Fase | Qué cubre | Estado |
+|---|---|---|
+| 1. Investigación | Mercado, juegos parecidos, código abierto, normas de tiendas y menores, patentes, marca | **Completado**, salvo mirar patentes en Google Patents (`PATENTES.md`) |
+| 2. Desarrollo principal | Mascota 3D, ocho lugares, cuidados, cien capítulos, diez decisiones, cuatro finales, cien regalos, seis juegos, paseos | **Completado** |
+| 3. Accesibilidad | Teclado, lector de pantalla, letra grande, menos movimiento, juegos en calma, nueve idiomas | **En proceso**: falta probarlo con personas y con TalkBack |
+| 4. Segundo desarrollo | Estabilizar: partidas dañadas, copiar y traer partida, foto, Android y PC | **Completado** |
+| 5. Errores | Lo que el autor encuentre al jugar | **En proceso**: espera su primera partida |
+| 6. Tercer desarrollo | Anuncios de terceros y compras reales | **Del autor**: necesita cuentas (`PREGUNTAS.md`) |
+| 7. Detalles | Más gestos y encuentros, sonidos por clima, fotos con marco | **No completado** |
+| 8. Optimización | Medir en un celular modesto y ajustar | **En proceso**: hay calidad automática; falta un equipo real |
+| 9. Re‑imaginar | Volver a mirar el juego entero con ojos nuevos | **No completado** |
+| 10. Estabilización total | Auditoría de otra IA → corregir → repositorio privado → tiendas | **No completado**; el prompt está en `AUDITORIA.md` |
+
+## Lo próximo, en orden
+1. El autor juega y dice qué está bien y qué está mal.
+2. Se corrige y se mide en un celular real.
+3. Auditoría con `AUDITORIA.md` y segunda estabilización.
+4. Cuentas de tienda, productos y prueba cerrada.
+5. Publicación por etapas (`NEGOCIO.md`).

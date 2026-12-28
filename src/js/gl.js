@@ -64,7 +64,7 @@ vec3 dibujo(vec3 l){
   return c;
 }` : ''}
 void main(){
-  if(uOut>.5){ o=vec4(tinta(),1.); return; }
+  if(uOut>1.5&&abs(uEst-5.)<.5){ o=vec4(.02,.03,.07,1.); return; } if(uOut>.5){ o=vec4(tinta(),1.); return; }
   vec3 n=normalize(vN); float l=dot(n,uLuz)*.5+.5; vec3 c=vC.rgb*uMult; float a=0.;
   ${piel ? `c=dibujo(vL); if(vC.a<.5)c*=vec3(.6,.5,.5); if(vL.z>0.){ vec4 t=texture(uCara,vec2(vL.x/1.8+.5,1.-vL.y/2.1)); float k=smoothstep(.0,.12,vL.z); c=mix(c,t.rgb/max(t.a,.001),t.a*k); a=t.a*k; }` : ''}
   float tr=1.-smoothstep(.3,.66,l*uAmb+(1.-uAmb)*.5);
@@ -96,8 +96,8 @@ void main(){
   float nu=fb(vec2(s.x*2.2+uX*.03+uT*.012,s.y*5.)); float kn=smoothstep(.56,.6,nu)*smoothstep(.42,.6,p.y)*(1.-smoothstep(.8,.98,p.y)); c=mix(c,mix(vec3(1.),uZ,uNoche*.75),kn*.8);
   // El Árbol Infinito, lejos: un tronco que se abre en dos y en dos otra vez
   float tx=s.x+uX*.018-.55; float w=.05+pow(max(.62-p.y,0.),2.)*.35;
-  float ar=smoothstep(w+.004,w,abs(tx)); for(int i=0;i<3;i++){float f=float(i);float y0=.48+f*.1;float yy=p.y-y0;float b=abs(abs(tx)-yy*(.75-f*.12)-f*.0);ar=max(ar,smoothstep(.03-f*.007,.026-f*.007,b)*step(0.,yy)*step(yy,.36));}
-  float co=fb(vec2(tx*7.,p.y*9.)); ar=max(ar*step(p.y,.9),smoothstep(.01,-.01,length(vec2(tx*.8,(p.y-.93)*1.9))-.36-(co-.5)*.5));
+  float ar=smoothstep(w+.004,w,abs(tx))*step(p.y,.8); for(int i=0;i<2;i++){float f=float(i),y0=.46+f*.09,yy=p.y-y0,b=abs(abs(tx+f*.03)-pow(max(yy,0.),.7)*(.62-f*.2)); ar=max(ar,smoothstep(.024,.02,b)*step(0.,yy)*step(yy,.3));}
+  float co=fb(vec2(tx*7.,p.y*9.)); ar=max(ar,smoothstep(.01,-.01,length(vec2(tx*.82,(p.y-.88)*1.35))-.3-(co-.5)*.42));
   c=mix(c,mix(uH,uZ,.62),ar*.85);
   for(int i=0;i<3;i++){float f=float(i);float x=s.x*(1.+f*.2)+uX*(.03+f*.03)+f*9.;float h=.46-f*.085+perfil(x,f*3.+1.);float m=smoothstep(h+.003,h,p.y);vec3 hc=mix(mix(uZ,uH,.35+f*.28),uF,f*.12);float bo=smoothstep(h-.012,h-.008,p.y);c=mix(c,hc,m);tr=mix(tr,.25+.4*smoothstep(h,h-.2,p.y),m);c=mix(c,tinta(),m*bo*(.35+f*.25));}
   if(uLluvia>.01){float r=step(.985,h21(vec2(floor(s.x*90.+s.y*14.),floor(s.y*5.+uT*7.))));c=mix(c,vec3(.85,.93,1.),r*uLluvia*.7);}
@@ -136,7 +136,7 @@ const GL = {
     const g = this.g, P = ma.piel ? this.p.piel : this.p.est, u = P.u, c = this.cam; if (!ma.v) return; g.useProgram(P.p); this.comun(P); g.uniformMatrix4fv(u.uVP, false, c.vp); g.uniformMatrix4fv(u.uM, false, m); g.uniform3fv(u.uCam, c.e); g.uniform3fv(u.uLuz, this.luz.d); g.uniform1f(u.uAmb, this.luz.a); g.uniform1f(u.uT, c.t); g.uniform1f(u.uWind, o.viento ?? 1); g.uniform1f(u.uBri, o.brillo || 0); g.uniform3fv(u.uMult, o.mult || [1, 1, 1]);
     if (ma.piel) { g.uniformMatrix4fv(u.uB, false, o.huesos); g.activeTexture(g.TEXTURE0); g.bindTexture(g.TEXTURE_2D, this.tex); g.uniform1i(u.uCara, 0); g.uniform3fv(u.uC1, o.piel.a); g.uniform3fv(u.uC2, o.piel.b); g.uniform3fv(u.uC3, o.piel.c); g.uniform1f(u.uPat, o.piel.p); g.uniform1f(u.uTope, o.piel.tope); }
     g.bindVertexArray(ma.v); const tira = () => g.drawElements(g.TRIANGLES, ma.n, g.UNSIGNED_INT, 0);
-    if (o.sombra) { g.uniform1f(u.uPlano, 1); g.uniform1f(u.uInk, 0); g.uniform1f(u.uOut, 1); g.disable(g.CULL_FACE); tira(); g.enable(g.CULL_FACE); }
+    if (o.sombra) { g.uniform1f(u.uPlano, 1); g.uniform1f(u.uInk, 0); g.uniform1f(u.uOut, 2); g.disable(g.CULL_FACE); tira(); g.enable(g.CULL_FACE); }
     g.uniform1f(u.uPlano, 0); g.uniform1f(u.uInk, 0); g.uniform1f(u.uOut, 0); g.cullFace(g.BACK); if (o.doble) g.disable(g.CULL_FACE); tira(); if (o.doble) g.enable(g.CULL_FACE);
     if (o.ink !== 0) { const k = [1, .55, .7, .8, 1.5, 1.1, .8, 2.1, 1.2, .8][this.est | 0]; g.uniform1f(u.uInk, (o.ink ?? .022) * k); g.uniform1f(u.uOut, 1); g.cullFace(g.FRONT); tira(); g.cullFace(g.BACK); }
   },

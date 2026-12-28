@@ -1,0 +1,48 @@
+# Biblia de Mascot
+## 1. La idea
+Cuidas a una semilla que cayó del Árbol Infinito. Crece un anillo a la vez y cada anillo trae una página de historieta. Al final entiendes que cuidar es la manera en que el Árbol sigue vivo.
+**Sensación buscada:** ternura con un poco de humor seco. **Prohibido:** culpa, castigo y prisa.
+
+## 2. La vuelta de juego
+1. Ocobo pide cosas y el anillo trae de una a tres tareas.
+2. Las cumples cuidando, jugando o paseando.
+3. Tocas «Crecer»: página de historia → aviso (si la edición lo lleva) → regalo.
+4. Cada diez anillos hay una decisión. Inclina dos de sus cuatro rasgos (curiosidad, valentía, serenidad, ternura) y el rasgo mayor escoge el final.
+5. Después del cien sigue sin límite, con tareas y paseos nuevos.
+
+## 3. Lugares
+Nido, Cocina, Poza, Hamaca, Huerta, Taller (ropa y estilos), Claro (juegos) y Camino (paseos).
+
+## 4. Los seis juegos
+| Juego | Qué se hace |
+|---|---|
+| Cosecha | Atrapar lo que pide la lista |
+| Rama | Saltar cada vez más alto |
+| Eco | Repetir la melodía: cada nota tiene forma, color y número |
+| Savia | Girar las raíces hasta llevar la savia a todas las flores |
+| Vuelo | Planear entre obstáculos |
+| Bosque | Juntar tres iguales para que crezcan |
+
+## 5. Economía
+Las hojas se ganan jugando. Precios en hojas: comida 40, adornos 160, estilos 220, copas 180, pieles 140, ojos 110, sombreros 120, cara y cuello 90, espalda 120. Todo se gana sin pagar. No hay azar pagado.
+
+| Edición | Dónde | Contenido | Avisos |
+|---|---|---|---|
+| `web` | Página oficial | Todo abierto | De la casa |
+| `libre` | APK de la página | Todo abierto | De la casa |
+| `tienda` | Google Play | Se gana o se compra | De la casa hoy; de terceros después |
+| `pc` | Página oficial | Todo abierto | De la casa |
+| `premium` | Steam, Epic, Microsoft, Amazon, GOG | Todo abierto | Ninguno |
+
+## 6. Accesibilidad
+Teclado completo y foco visible · nombres para lector de pantalla · letra ajustable · menos movimiento y juegos en calma · música, sonido y vibración por separado · ninguna información depende solo del color · nunca se pierde lo ganado. Falta probarlo con personas (`PREGUNTAS.md`).
+
+## 7. Técnica
+- JavaScript sin librerías. `tools/construir.mjs` une `src/js` en este orden: base, gl, forma, mundo, mascota, datos, estado, idioma, sonido, comic, juegos, ui, app.
+- WebGL2 propio con contorno de tinta. El cuerpo sale de una función de distancia; la cara es un lienzo 2D. El sonido se sintetiza.
+- Partida en `localStorage`, llave `mascota.v1`, siempre filtrada por `limpia()`. Se copia y se trae como texto.
+- La página lleva una política que solo deja correr el código del propio juego.
+- Android 7 o superior: WebView con archivos locales. PC: Electron.
+
+## 8. Voz
+Español de Colombia. Frases cortas. Ocobo pregunta más de lo que afirma. Miga es precisa y seca; Vela, tímida; Gris, cansado; Don Líquen habla en plural; La Raíz va despacio. Los datos de naturaleza deben ser ciertos y decir «suele» cuando no siempre pasa.
