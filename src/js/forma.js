@@ -48,8 +48,9 @@ class Molde {
   }
 }
 // ---- El cuerpo -----------------------------------------------------------
-const elip = (p, c, r) => { const a = [(p[0] - c[0]) / r[0], (p[1] - c[1]) / r[1], (p[2] - c[2]) / r[2]], k0 = V.lar(a), k1 = Math.hypot(a[0] / r[0], a[1] / r[1], a[2] / r[2]); return k1 < 1e-6 ? -Math.min(...r) : k0 * (k0 - 1) / k1; };
-const caps = (p, a, b, r) => { const pa = V.res(p, a), ba = V.res(b, a), h = lim(V.pun(pa, ba) / V.pun(ba, ba)); return V.lar(V.res(pa, V.esc(ba, h))) - r; };
+// Se llaman cientos de miles de veces al abrir: sin listas nuevas y con raíz directa.
+const elip = (p, c, r) => { const x = (p[0] - c[0]) / r[0], y = (p[1] - c[1]) / r[1], z = (p[2] - c[2]) / r[2], u = x / r[0], v = y / r[1], w = z / r[2], k0 = Math.sqrt(x * x + y * y + z * z), k1 = Math.sqrt(u * u + v * v + w * w); return k1 < 1e-6 ? -Math.min(r[0], r[1], r[2]) : k0 * (k0 - 1) / k1; };
+const caps = (p, a, b, r) => { const x = p[0] - a[0], y = p[1] - a[1], z = p[2] - a[2], u = b[0] - a[0], v = b[1] - a[1], w = b[2] - a[2], h = lim((x * u + y * v + z * w) / (u * u + v * v + w * w)), i = x - u * h, j = y - v * h, k = z - w * h; return Math.sqrt(i * i + j * j + k * k) - r; };
 const une = (a, b, k) => { const h = Math.max(k - Math.abs(a - b), 0) / k; return Math.min(a, b) - h * h * k * .25; };
 /** Medidas de la mascota: g va de semilla (0) a árbol (1); ancho y alto los escoge la persona. */
 function medidas(g, ancho = .5, alto = .5) {
@@ -69,7 +70,12 @@ const campo = (p, m) => { const d = partes(p, m); let r = une(d[0], d[1], .3); r
 /** Redes de superficie: del campo a una malla lisa, con el peso de cada hueso. */
 function esculpe(m, paso = .058) {
   const o = [-1.02, -.06, -1.02], n = [Math.ceil(2.04 / paso) + 1, Math.ceil((m.tope + .3) / paso) + 1, Math.ceil(1.78 / paso) + 1], S = new Float32Array(n[0] * n[1] * n[2]), id = (x, y, z) => x + n[0] * (y + n[1] * z);
-  for (let z = 0; z < n[2]; z++) for (let y = 0; y < n[1]; y++) for (let x = 0; x < n[0]; x++) S[id(x, y, z)] = campo([o[0] + x * paso, o[1] + y * paso, o[2] + z * paso], m);
+  // Por bloques de 4: si el centro está lejos de la piel, todo el bloque queda de un solo lado y no se calcula punto por punto.
+  const F = 4, lejos = F * paso * 1.1, en = (x, y, z) => campo([o[0] + x * paso, o[1] + y * paso, o[2] + z * paso], m);
+  for (let z = 0; z < n[2]; z += F) for (let y = 0; y < n[1]; y += F) for (let x = 0; x < n[0]; x += F) {
+    const c = en(x + 1.5, y + 1.5, z + 1.5), ya = Math.abs(c) > lejos;
+    for (let k = z; k < Math.min(z + F, n[2]); k++) for (let j = y; j < Math.min(y + F, n[1]); j++) for (let i = x; i < Math.min(x + F, n[0]); i++) S[id(i, j, k)] = ya ? c : en(i, j, k);
+  }
   const P = [], N = [], C = [], B = [], I = [], cel = new Int32Array(S.length).fill(-1);
   for (let z = 0; z < n[2] - 1; z++) for (let y = 0; y < n[1] - 1; y++) for (let x = 0; x < n[0] - 1; x++) {
     let neg = 0, k = 0, a = [0, 0, 0]; const v = []; for (let e = 0; e < 8; e++) { v[e] = S[id(x + (e & 1), y + (e >> 1 & 1), z + (e >> 2))]; if (v[e] < 0) neg++; } if (!neg || neg === 8) continue;

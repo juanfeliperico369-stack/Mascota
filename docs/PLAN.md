@@ -10,7 +10,7 @@ Estados: **Completado · En proceso · No completado · Del autor**. Las fases n
 | 5. Errores | Lo que el autor encuentre al jugar | **En proceso**: espera su primera partida |
 | 6. Tercer desarrollo | Anuncios de terceros y compras reales | **Del autor**: necesita cuentas (`PREGUNTAS.md`) |
 | 7. Detalles | Más gestos y encuentros, sonidos por clima, fotos con marco | **No completado** |
-| 8. Optimización | Medir en un celular modesto y ajustar | **En proceso**: hay calidad automática; falta un equipo real |
+| 8. Optimización | Medir en un celular modesto y ajustar | **En proceso**: calidad automática; el cuerpo se arma 2,6 veces más rápido; falta un equipo real |
 | 9. Re‑imaginar | Volver a mirar el juego entero con ojos nuevos | **No completado** |
 | 10. Estabilización total | Auditoría de otra IA → corregir → repositorio privado → tiendas | **No completado**; el prompt está en `AUDITORIA.md` |
 

@@ -10,6 +10,8 @@
 | Web sin internet: se recarga desconectada y abre | Chromium |
 | Página oficial y documento único | Chromium, en escritorio y a 412 px |
 | PC Linux: abre y arranca | Pantalla virtual |
+| Trabajo por cuadro con el procesador frenado 4×: de 1 a 3 ms típicos; memoria de 17 a 22 MB, sin crecer | Chromium. No mide la tarjeta gráfica |
+| Arranque con el procesador frenado 4×: cerca de 3 s; la mayor parte la pone el navegador | Chromium |
 
 | Sin comprobar | Por qué |
 |---|---|
