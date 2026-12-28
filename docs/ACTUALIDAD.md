@@ -1,5 +1,5 @@
 # Reporte de actualidad · 28 de diciembre de 2026
-**Versión 1.0.0.** Se juega de principio a fin en nueve idiomas.
+**Versión 1.1.0.** Se juega de principio a fin en nueve idiomas.
 
 | Comprobado | Cómo |
 |---|---|
@@ -7,6 +7,7 @@
 | Recorrido completo: crecer, decidir, pasear, bañar, sembrar, cantar, foto, copiar y traer partida | Chromium de escritorio, sin errores |
 | Textos en ocho idiomas sin desbordarse (inglés no entró en esa revisión) | Chromium a 412 × 860 |
 | Android: tres ediciones compiladas y firmadas | Compilador y `apksigner` |
+| Cinco marcos, gestos nuevos y sonido de ambiente (arranca sin errores; no se ha escuchado) | Chromium |
 | Web sin internet: se recarga desconectada y abre | Chromium |
 | Página oficial y documento único | Chromium, en escritorio y a 412 px |
 | PC Linux: abre y arranca | Pantalla virtual |

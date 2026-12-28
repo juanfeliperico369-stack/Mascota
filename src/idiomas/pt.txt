@@ -15,6 +15,7 @@ listo=Tudo pronto. {n} pode crescer.
 cuento=História
 ajustes=Ajustes
 foto=Foto
+marco=Moldura
 lejos=Ver o galho inteiro
 hambre=Fome
 limpio=Limpeza
@@ -414,6 +415,10 @@ Um velho conta a mesma história pela terceira vez.|Ouvir de novo|Perguntar algo
 O vento arrasta uma pipa quebrada.|Consertar|Deixar ir|Com dois palitos e uma sacola ela volta a voar, um pouco de lado, como quem manca e dança.|Vai girando até a curva. Talvez lá tenha alguém que saiba consertar pipas.
 {n} quebra sem querer o vaso de alguém.|Bater à porta e contar|Deixar um bilhete e outro vaso|“Era horrível”, diz a dona. “Obrigada”. E dá a {n} uma muda da planta.|No dia seguinte há outro bilhete: “Não precisava. Mas que lindo”.
 Há um concurso de saltos, e {n} está em último lugar.|Ir até o fim|Torcer pelos outros|{n} chega por último e levanta os braços. Alguém do público também levanta os seus.|{n} grita tão alto o nome de todos que ganha o prêmio de melhor torcida.
+Uma senhora não alcança a fruta mais alta.|Oferecer os ombros|Sacudir o galho|Nem assim alcançam. Uma criança sobe em cima dos dois e consegue. Dividem em três.|Caem a fruta, três folhas e uma coruja ofendida. Eles pedem desculpas à coruja.
+Toca música atrás de uma porta fechada.|Bater na porta|Dançar do lado de fora|“Estava faltando alguém”, dizem, e lhe passam um par de maracas.|Daqui a pouco a porta se abre. Lá dentro também achavam que dançavam sozinhos.
+Uma tartaruga atravessa o caminho.|Carregá-la até o outro lado|Andar no passo dela|Ela agradece e dá meia-volta: estava indo para o outro lado.|Levam uma hora. Forma-se uma fila atrás, e ninguém lembra por que tinha pressa.
+Alguém deixou um livro num banco, aberto na última página.|Ler o final|Começar do começo|O final diz: “E começou de novo”. {n} obedece.|No meio há um bilhete: “Se você chegou até aqui, passe adiante”. {n} o deixa em outro banco.
 @reflexiones
 Cuidar é prestar atenção duas vezes.
 Ninguém vê inteira a própria árvore.

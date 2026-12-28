@@ -15,6 +15,7 @@ listo=All set. {n} can grow.
 cuento=Story
 ajustes=Settings
 foto=Photo
+marco=Frame
 lejos=See the whole branch
 hambre=Hunger
 limpio=Cleanliness
@@ -414,6 +415,10 @@ An old man tells the same story for the third time.|Hear it again|Ask him someth
 The wind is dragging a broken kite.|Mend it|Let it go|With two sticks and a bag it flies again, a little sideways, like someone who limps and dances.|It goes spinning round the bend. Maybe there's someone over there who knows how to mend kites.
 {n} breaks someone's flowerpot by accident.|Knock and own up|Leave a note and another pot|“It was hideous,” says the owner. “Thank you.” And gives {n} a cutting of the plant.|Next day there's another note: “You didn't have to. But how pretty”.
 There's a jumping contest, and {n} is coming last.|Keep going to the end|Cheer the others on|{n} finishes last with both arms up. Someone in the crowd raises theirs too.|{n} shouts everyone's name so loudly that the prize for best supporter is awarded on the spot.
+A lady can't reach the highest fruit.|Offer your shoulders|Shake the branch|Still not enough. A child climbs on top of them both and gets it. They split it three ways.|Down come the fruit, three leaves and an offended owl. They apologise to the owl.
+There is music behind a closed door.|Knock|Dance outside|“We were one short,” they say, and hand over a pair of maracas.|After a while the door opens. The people inside thought they were dancing alone too.
+A tortoise is crossing the path.|Carry it across|Walk at its pace|It says thank you and turns around: it was going the other way.|It takes an hour. A queue forms behind them, and nobody remembers what the hurry was.
+Someone left a book on a bench, open at the last page.|Read the ending|Start at the beginning|The ending says: “And it began again”. {n} does as it says.|Halfway through there is a note: “If you got this far, pass it on”. {n} leaves it on another bench.
 @reflexiones
 To care is to pay attention twice.
 Nobody sees their own tree whole.

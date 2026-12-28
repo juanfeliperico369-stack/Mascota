@@ -784,3 +784,15 @@ Ocobo no se planta: planta la semilla que llevaba en el pecho desde el primer d�
 - **Hay un concurso de saltos, y Ocobo va de último.**
   - Seguir hasta el final: Llega de último y levanta los brazos. Alguien del público también los levanta.
   - Animar a los demás: Grita tan fuerte los nombres de todos que le dan el premio a la mejor barra.
+- **Una señora no alcanza la fruta más alta.**
+  - Prestarle los hombros: Ni así alcanzan. Un niño se sube encima de los dos y llega. Reparten entre tres.
+  - Sacudir la rama: Caen la fruta, tres hojas y un búho ofendido. Le piden perdón al búho.
+- **Suena música detrás de una puerta cerrada.**
+  - Tocar la puerta: «Faltaba alguien», le dicen, y le pasan unas maracas.
+  - Bailar afuera: Al rato abren. Adentro también creían que bailaban solos.
+- **Una tortuga cruza el camino.**
+  - Cargarla hasta el otro lado: Da las gracias y se devuelve: iba para el otro lado.
+  - Caminar a su paso: Tardan una hora. Detrás se arma una fila, y nadie recuerda por qué tenía afán.
+- **Alguien dejó un libro en una banca, abierto en la última página.**
+  - Leer el final: El final dice: «Y volvió a empezar». Ocobo le hace caso.
+  - Empezar por el principio: En la mitad hay una nota: «Si llegaste hasta aquí, pásalo». Lo deja en otra banca.

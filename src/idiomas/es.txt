@@ -15,6 +15,7 @@ listo=Todo listo. {n} puede crecer.
 cuento=Cuento
 ajustes=Ajustes
 foto=Foto
+marco=Marco
 lejos=Ver toda la rama
 hambre=Hambre
 limpio=Limpieza
@@ -414,6 +415,10 @@ Un viejo cuenta la misma historia por tercera vez.|Oírla otra vez|Preguntarle a
 El viento arrastra una cometa rota.|Arreglarla|Dejarla ir|Con dos palitos y una bolsa vuelve a volar, un poco de lado, como quien cojea y baila.|Se va dando vueltas hasta la curva. A lo mejor allá hay alguien que sabe arreglar cometas.
 {n} rompe sin querer una maceta ajena.|Tocar la puerta y decirlo|Dejar una nota y otra maceta|«Era horrible», dice la dueña. «Gracias». Y le regala un gajo de la planta.|Al día siguiente hay otra nota: «No hacía falta. Pero qué bonita».
 Hay un concurso de saltos, y {n} va de último.|Seguir hasta el final|Animar a los demás|Llega de último y levanta los brazos. Alguien del público también los levanta.|Grita tan fuerte los nombres de todos que le dan el premio a la mejor barra.
+Una señora no alcanza la fruta más alta.|Prestarle los hombros|Sacudir la rama|Ni así alcanzan. Un niño se sube encima de los dos y llega. Reparten entre tres.|Caen la fruta, tres hojas y un búho ofendido. Le piden perdón al búho.
+Suena música detrás de una puerta cerrada.|Tocar la puerta|Bailar afuera|«Faltaba alguien», le dicen, y le pasan unas maracas.|Al rato abren. Adentro también creían que bailaban solos.
+Una tortuga cruza el camino.|Cargarla hasta el otro lado|Caminar a su paso|Da las gracias y se devuelve: iba para el otro lado.|Tardan una hora. Detrás se arma una fila, y nadie recuerda por qué tenía afán.
+Alguien dejó un libro en una banca, abierto en la última página.|Leer el final|Empezar por el principio|El final dice: «Y volvió a empezar». {n} le hace caso.|En la mitad hay una nota: «Si llegaste hasta aquí, pásalo». Lo deja en otra banca.
 @reflexiones
 Cuidar es poner atención dos veces.
 Nadie ve entero su propio árbol.

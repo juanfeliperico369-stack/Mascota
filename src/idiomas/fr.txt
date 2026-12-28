@@ -15,6 +15,7 @@ listo=Tout est prêt. {n} peut grandir.
 cuento=Histoire
 ajustes=Réglages
 foto=Photo
+marco=Cadre
 lejos=Voir toute la branche
 hambre=Faim
 limpio=Propreté
@@ -414,6 +415,10 @@ Un vieil homme raconte la même histoire pour la troisième fois.|L'écouter enc
 Le vent traîne un cerf-volant cassé.|Le réparer|Le laisser partir|Avec deux bâtons et un sac, il revole, un peu de travers, comme quelqu'un qui boite et qui danse.|Il s'en va en tournoyant jusqu'au virage. Là-bas, quelqu'un sait peut-être réparer les cerfs-volants.
 {n} casse sans le vouloir le pot de fleurs de quelqu'un.|Frapper à la porte et le dire|Laisser un mot et un autre pot|« Il était horrible », dit la propriétaire. « Merci ». Et elle offre à {n} une bouture de la plante.|Le lendemain, il y a un autre mot : « Ce n'était pas la peine. Mais qu'il est joli ».
 Il y a un concours de sauts, et {n} est bon dernier.|Aller jusqu'au bout|Encourager les autres|{n} finit dernier et lève les bras. Quelqu'un dans le public les lève aussi.|{n} crie si fort le nom de chacun qu'on lui donne le prix du meilleur supporter.
+Une dame n'arrive pas à attraper le fruit le plus haut.|Lui prêter ses épaules|Secouer la branche|Ça ne suffit pas. Un enfant grimpe sur eux deux et l'attrape. Ils partagent en trois.|Tombent le fruit, trois feuilles et un hibou vexé. Ils demandent pardon au hibou.
+On entend de la musique derrière une porte fermée.|Frapper à la porte|Danser dehors|« Il manquait quelqu'un », lui dit-on en lui tendant des maracas.|Au bout d'un moment, la porte s'ouvre. Dedans aussi, on croyait danser seul.
+Une tortue traverse le chemin.|La porter de l'autre côté|Marcher à son pas|Elle dit merci et fait demi-tour : elle allait dans l'autre sens.|Il leur faut une heure. Une file se forme derrière, et plus personne ne sait pourquoi il était pressé.
+Quelqu'un a laissé un livre sur un banc, ouvert à la dernière page.|Lire la fin|Commencer par le début|La fin dit : « Et tout recommença. » {n} obéit.|Au milieu, il y a un mot : « Si tu es arrivé jusqu'ici, fais passer. » {n} le laisse sur un autre banc.
 @reflexiones
 Prendre soin, c'est faire attention deux fois.
 Personne ne voit son propre arbre en entier.

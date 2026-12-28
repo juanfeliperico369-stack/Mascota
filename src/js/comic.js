@@ -1,6 +1,19 @@
 // Fotos de la mascota, los personajes a tinta y las páginas de historieta.
 const POSE_DE = { feliz: 'brazos', risa: 'brazos', susto: 'tiembla', triste: 'llora', bravo: 'tiembla', duda: 'piensa', come: 'come', amor: 'saluda', canta: 'baila', calma: 'quieta' };
 const FONDO_R = (n, noche = 0) => { const r = RAMAS[n]; return { a: mezC(hex3(r.a), [.05, .06, .2], noche * .82), z: mezC(hex3(r.z), [.2, .2, .42], noche * .7), h: mezC(hex3(r.h), [.07, .1, .22], noche * .62), f: mezC(hex3(r.f), [.05, .1, .18], noche * .6), esc: r.esc, noche }; };
+/** Los marcos de la foto. Cada uno pinta el papel y dice de qué color van las letras. */
+const Marco = {
+  n: 0, hay: 5,
+  pinta(q, k, w, h, foto, nombre, nivel) {
+    const f = ['#FFFDF3', NEGRO, '#5DBB63', '#F0569A', '#FFC21A'][k], letra = k === 1 ? PAPEL : NEGRO, fino = k === 0 ? '#A02463' : letra; q.fillStyle = f; q.fillRect(0, 0, w, h);
+    if (k === 1) { q.fillStyle = PAPEL; for (let y = 22; y < h - 20; y += 62) for (const x of [9, w - 27]) q.fillRect(x, y, 18, 32); }
+    if (k === 2) { const r = azarDe(9); for (let i = 0; i < 46; i++) { const a = i / 46 * 4, l = Math.floor(a), u = (a - l) * w, x = [u, w - 14, w - u, 14][l], y = [14, u, h - 130, w - u][l]; Pin.hoja(q, x, y, 30 + r() * 14, r() * TAU, elige(['#2C7A5C', '#8FD14F', '#A8F0C6'], r), 5); } }
+    if (k === 4) { q.fillStyle = '#F2802B'; for (let y = 0; y < h; y += 26) for (let x = (y / 26 % 2) * 13; x < w; x += 26) { q.beginPath(); q.arc(x, y, 7 * y / h + 1, 0, TAU); q.fill(); } }
+    const m = k === 1 ? 44 : 34; q.drawImage(foto, m, m, w - m * 2, w - m * 2); q.lineWidth = 9; q.strokeStyle = NEGRO; q.strokeRect(m, m, w - m * 2, w - m * 2);
+    if (k === 3) { q.save(); q.globalCompositeOperation = 'destination-out'; for (let i = 0; i <= 24; i++) for (const [x, y] of [[i * w / 24, 0], [i * w / 24, h], [0, i * h / 24], [w, i * h / 24]]) { q.beginPath(); q.arc(x, y, 14, 0, TAU); q.fill(); } q.restore(); }
+    if (nombre) { Pin.txt(q, nombre, 58, w + 52, 62, letra, 'left'); Pin.txt(q, nivel, w - 58, w + 52, 46, fino, 'right'); }
+  }
+};
 const Foto = {
   /** Dibuja la mascota aparte y la devuelve en un lienzo. o: w,h, gesto,pose, cerca, giro, rama (con fondo), est, yo, deco, noche */
   saca(S, o) {

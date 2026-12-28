@@ -37,3 +37,5 @@ svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:2.6;stroke
 .contraste{--papel:#fff;--oro:#ffd84d;--gris:#000;--b:4px}.contraste .chico,.contraste .pedido li.ya{color:#000}.lectura{letter-spacing:.045em;word-spacing:.14em;line-height:1.6}.quieto *{animation:none!important;transition:none!important}.barre{outline:6px solid var(--rosa)!important;outline-offset:3px}
 @media(min-width:800px){.medidas{max-width:560px}.pedido{max-width:330px}.pagina{gap:12px}}
 @media(max-height:560px){#casa{gap:5px}.acciones button{flex-direction:row;padding:4px 10px;min-height:46px;max-width:none}.acciones img,.acciones canvas{width:32px;height:32px}.logo{font-size:4.4rem;top:4px}.pedido{padding:5px 10px}.lado{flex-direction:row}}
+
+.barrafoto [data-a=marco]{padding:3px}.barrafoto canvas{display:block;width:43px;height:48px}

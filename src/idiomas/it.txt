@@ -15,6 +15,7 @@ listo=Tutto pronto. {n} può crescere.
 cuento=Storia
 ajustes=Impostazioni
 foto=Foto
+marco=Cornice
 lejos=Guarda tutto il ramo
 hambre=Fame
 limpio=Pulizia
@@ -414,6 +415,10 @@ Un vecchio racconta la stessa storia per la terza volta.|Ascoltarla ancora|Chied
 Il vento trascina un aquilone rotto.|Aggiustarlo|Lasciarlo andare|Con due bastoncini e un sacchetto torna a volare, un po' di lato, come chi zoppica e balla.|Se ne va girando fino alla curva. Magari laggiù c'è qualcuno che sa aggiustare gli aquiloni.
 {n} rompe senza volerlo il vaso di qualcuno.|Bussare e dirlo|Lasciare un biglietto e un altro vaso|«Era orrendo», dice la padrona. «Grazie». E regala a {n} una talea della pianta.|Il giorno dopo c'è un altro biglietto: «Non ce n'era bisogno. Ma che bello».
 C'è una gara di salti, e {n} è all'ultimo posto.|Continuare fino alla fine|Fare il tifo per gli altri|{n} arriva per ultimo e alza le braccia. Qualcuno tra il pubblico le alza anche lui.|{n} grida così forte i nomi di tutti che vince il premio per il miglior tifo.
+Una signora non arriva al frutto più alto.|Offrirle le spalle|Scuotere il ramo|Non basta ancora. Un bambino sale sopra a tutti e due e ci arriva. Lo dividono in tre.|Cadono il frutto, tre foglie e un gufo offeso. Chiedono scusa al gufo.
+Si sente musica dietro una porta chiusa.|Bussare|Ballare fuori|«Mancava qualcuno», gli dicono, e gli passano un paio di maracas.|Dopo un po' la porta si apre. Anche dentro credevano di ballare da soli.
+Una tartaruga attraversa il sentiero.|Portarla dall'altra parte|Camminare al suo passo|Ringrazia e torna indietro: andava dall'altra parte.|Ci mettono un'ora. Dietro si forma una fila, e nessuno ricorda perché avesse fretta.
+Qualcuno ha lasciato un libro su una panchina, aperto all'ultima pagina.|Leggere il finale|Cominciare dall'inizio|Il finale dice: «E ricominciò». {n} obbedisce.|A metà c'è un biglietto: «Se sei arrivato fin qui, passalo». {n} lo lascia su un'altra panchina.
 @reflexiones
 Prendersi cura è fare attenzione due volte.
 Nessuno vede intero il proprio albero.

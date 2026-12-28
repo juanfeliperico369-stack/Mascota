@@ -1,7 +1,7 @@
 // La mascota viva: esqueleto, gestos, cara dibujada a tinta y ropa.
 const GESTOS = { // parp ojos abiertos, ceja (+ brava, - triste), boca curva, abre
   calma: { parp: 1, ceja: 0, boca: .55, abre: 0 }, feliz: { parp: 1.05, ceja: -.1, boca: 1, abre: .55 }, risa: { parp: 0, ceja: -.15, boca: 1, abre: .8, arco: 1 }, triste: { parp: .8, ceja: -.8, boca: -.8, abre: 0, lag: 1 }, sueno: { parp: .38, ceja: -.25, boca: .1, abre: 0 },
-  duerme: { parp: 0, ceja: -.1, boca: .3, abre: .12 }, susto: { parp: 1.25, ceja: -.5, boca: -.2, abre: .6 }, bravo: { parp: .75, ceja: .9, boca: -.35, abre: 0 }, come: { parp: .9, ceja: 0, boca: .4, abre: .5, mast: 1 }, duda: { parp: .9, ceja: .3, boca: -.1, abre: 0, lado: 1 }, amor: { parp: .3, ceja: -.3, boca: 1, abre: .2, rubor: 1 }, canta: { parp: .2, ceja: -.3, boca: .3, abre: .7 }
+  duerme: { parp: 0, ceja: -.1, boca: .3, abre: .12 }, susto: { parp: 1.25, ceja: -.5, boca: -.2, abre: .6 }, bravo: { parp: .75, ceja: .9, boca: -.35, abre: 0 }, come: { parp: .9, ceja: 0, boca: .4, abre: .5, mast: 1 }, duda: { parp: .9, ceja: .3, boca: -.1, abre: 0, lado: 1 }, amor: { parp: .3, ceja: -.3, boca: 1, abre: .2, rubor: 1 }, bosteza: { parp: 0, ceja: -.4, boca: .1, abre: .8 }, canta: { parp: .2, ceja: -.3, boca: .3, abre: .7 }
 };
 const IRIS = { nuez: ['#3B2A3F', '#7A4B3A'], estrella: ['#1D2A5A', '#FFD23A'], sonador: ['#3A2A6A', '#9C7BF0'], espiral: ['#0F5C5C', '#39C6A8'], dispares: ['#1F5FBF', '#F2802B'], boton: ['#2A2A33', '#2A2A33'], luna: ['#26304F', '#E8E3C0'], hondo: ['#0B0B12', '#0B0B12'], ambar: ['#8A4B12', '#FFB52E'], infinito: ['#7A1E5A', '#F0569A'] };
 const PIELES = { lisa: 0, musgo: 1, ondas: 2, cristal: 3, rayas: 4, rombos: 5, retazos: 6, escarcha: 7, oro: 8, micelio: 9, galaxia: 10, lunares: 11 };
@@ -36,6 +36,10 @@ const Bicho = {
     else if (p === 'saluda') { br[1] = 2.3 + Math.sin(t * 11) * .35; ca[2] = .13; } else if (p === 'brazos') { br = [2.5 + Math.sin(t * 9) * .15, 2.5 - Math.sin(t * 9) * .15]; y = Math.abs(Math.sin(t * 6)) * .1; }
     else if (p === 'duerme') { cu[2] = 1.32; acu = 1; resp = Math.sin(t * 1.3) * .03; br = [.3, .5]; ba = [-.7, -.6]; ca = [.15, 0, -.12]; pi = [-.5, -.3]; col = .4; } else if (p === 'come') { ba = [-1.5, -1.5]; br = [-.25, -.25]; ca[0] = Math.sin(t * 13) * .05; }
     else if (p === 'tiembla') { cu[2] = Math.sin(t * 42) * .02; br = [-.3, -.3]; ba = [-.9, -.9]; ca[0] = .12; } else if (p === 'llora') { ca[0] = .28; br = [.05, .05]; ba = [-1.1, -1.1]; resp = Math.sin(t * 5) * .03; } else if (p === 'piensa') { ba[1] = -1.9; br[1] = -.55; ca[2] = .16; ca[0] = -.1; }
+    else if (p === 'estira') { const e = Math.sin(lim(this.tp / 1.8) * Math.PI); br = [.2 + e * 2, .2 + e * 2]; ca[0] = -.22 * e; y = e * .05; resp = -.07 * e; }
+    else if (p === 'rasca') { br[1] = 2 + Math.sin(t * 22) * .16; ca[2] = -.2 + Math.sin(t * 22) * .025; }
+    else if (p === 'huele') { ca[0] = -.24 + Math.sin(t * 14) * .035; ca[1] = Math.sin(t * 1.8) * .55; cu[0] = -.05; }
+    else if (p === 'equilibrio') { const w = Math.sin(t * 5); cu[2] = w * .12; br = [1.5 - w * .5, 1.5 + w * .5]; pi = [0, -1.1]; ca[2] = -w * .12; }
     else if (p === 'sienta') { y = -.16; pi = [-1.45, -1.45]; br = [.3, .3]; }
     const q = this.sq + resp, S = [1 + q * .7, 1 - q, 1 + q * .7]; y += this.y; const gi = (x, yy, z, rx, ry, rz) => M.por(M.trs(x, yy, z, rx, ry, rz), M.trs(-x, -yy, -z));
     const raiz = M.por(M.trs(this.x, y + (acu ? .52 * m.w : 0), this.z, 0, this.yaw, cu[2] + this.ladeo), M.trs(acu ? 0 : 0, acu ? -.6 : 0, 0, cu[0], 0, 0, ...S)); this.raiz = raiz;

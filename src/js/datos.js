@@ -23,7 +23,7 @@ const HABLA = 'ooooooomoo' + 'ovvomvomvm' + 'oomomomvom' + 'ooommovggo' + 'movom
 const GESTO = 'dcfdrfasfd' + 'dsfdfdlfss' + 'rdsfrdfars' + 'dbcsfrfsda' + 'scdrftdfdf' + 'dafdfrafdf' + 'sadctrddsf' + 'tbtadbtffd' + 'sdfradatfs' + 'dadrdsadaf';
 const GLETRA = { d: 'duda', c: 'come', f: 'feliz', r: 'risa', a: 'amor', s: 'susto', b: 'bravo', t: 'triste', l: 'canta' };
 /** Cada decisión inclina dos rasgos: c curiosa, v valiente, s serena, t tierna. */
-const RASGO_D = ['vc', 'vs', 'ct', 'st', 'tc', 'tc', 'st', 'vt', 'cs', 'vs'], RASGO_P = ['tc', 'ts', 'vs', 'st', 'vs', 'ts', 'vt', 'st', 'sc', 'cs', 'vt', 'vt'];
+const RASGO_D = ['vc', 'vs', 'ct', 'st', 'tc', 'tc', 'st', 'vt', 'cs', 'vs'], RASGO_P = ['tc', 'ts', 'vs', 'st', 'vs', 'ts', 'vt', 'st', 'sc', 'cs', 'vt', 'vt', 'tv', 'vs', 'ts', 'cs'];
 /** Los primeros diez niveles enseñan una cosa cada uno; de ahí en adelante se arman con semilla. */
 const INICIO = [['mimar:5'], ['comer:2'], ['banar:1', 'mimar:5'], ['dormir:1', 'comer:1'], ['jugar:1', 'mimar:5'], ['sembrar:1', 'cosechar:1'], ['vestir:1', 'comer:1'], ['pasear:1', 'jugar:1'], ['cantar:1', 'banar:1'], ['foto:1', 'record:cosecha', 'comer:2']];
 const PESOS = ['', 'cantar cantar record:eco vestir', 'sembrar cosechar record:savia foto', 'pasear pasear record:vuelo record:cosecha', 'jugar record:bosque record:rama vestir', 'decorar vestir foto record:savia', 'dormir mimar comer record:bosque', 'mimar pasear sembrar record:vuelo', 'cantar pasear record:savia record:eco', 'mimar cantar foto pasear record:rama'];
