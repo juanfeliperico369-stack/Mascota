@@ -1,0 +1,12 @@
+{
+  "name": "mascota",
+  "version": "1.0.0",
+  "nombre": "Mascot",
+  "private": true,
+  "type": "module",
+  "description": "Cuida a Ocobo, la semilla del Árbol Infinito: una mascota 3D con cien anillos de historia.",
+  "scripts": {
+    "construir": "node tools/construir.mjs",
+    "prueba": "node --test pruebas/unidad.mjs"
+  }
+}

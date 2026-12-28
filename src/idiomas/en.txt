@@ -1,0 +1,475 @@
+@ui
+lema=the seed of the Infinite Tree
+intro=A seed let go of the Infinite Tree. It landed in your hands.
+vuelve={n} was waiting for you.
+empezar=Take it in
+seguir=Continue
+volver=Back
+salir=Leave
+cerrar=Close
+sunombre=Its name
+nivel=Ring
+hojas=leaves
+crecer=Grow!
+listo=All set. {n} can grow.
+cuento=Story
+ajustes=Settings
+foto=Photo
+lejos=See the whole branch
+hambre=Hunger
+limpio=Cleanliness
+energia=Energy
+animo=Mood
+nido=Nest
+cocina=Kitchen
+poza=Pool
+hamaca=Hammock
+huerta=Garden
+taller=Studio
+claro=Clearing
+camino=Path
+verla={n} is at: {z}. Looks {a}.
+g_calma=calm
+g_feliz=happy
+g_risa=in fits of laughter
+g_triste=sad
+g_sueno=sleepy
+g_duerme=asleep
+cosquillas=Tickle
+cantar=Sing
+saberes=True things
+jabon=Soap
+agua=Water
+ahoraagua=Plenty of suds. Now, water.
+dormir=Sleep
+despertar=Wake up
+sembrar=Plant
+regar=Water
+cosechar=Harvest
+minutos={x} min
+ropa=Outfits
+cuerpo=Body
+estilos=Styles
+casa=Home
+pasear=Go for a walk
+paseo=Walk
+jugar=Play
+otravez=Again
+record=Best
+nuevorecord=New best!
+calma=Calm mode
+j_cosecha=Harvest
+j_rama=Branch Up
+j_eco=Echo
+j_savia=Sap
+j_vuelo=Samara
+j_bosque=Forest
+ji_cosecha=Catch the fruit. Following the order above is worth more. Rocks are not food.
+ji_rama=Tap left or right to climb. Dodge the dry branches.
+ji_eco=Listen to the tune and play it back. It grows by one note each time.
+ji_savia=Turn the pieces until sap reaches every flower. No rush.
+ji_vuelo=Hold to rise, let go to fall. Gather the lights.
+ji_bosque=Put three alike together and they become something bigger. It ends when nothing else fits.
+t_mimar=Pet {x} times
+t_comer=Give food ({x})
+t_banar=Give a full bath
+t_dormir=Get a good sleep
+t_jugar=Play in the Clearing ({x})
+t_sembrar=Plant in the garden ({x})
+t_cosechar=Harvest ({x})
+t_vestir=Change something in the Studio
+t_pasear=Go for a walk
+t_cantar=Sing together in the Nest
+t_foto=Take a photo
+t_decorar=Change something at home
+t_record={j}: reach {x}
+baul=The Studio
+s_crear=Shape
+s_cabeza=Head
+s_cara=Face
+s_cuello=Neck
+s_espalda=Back
+s_copa=Crown
+s_piel=Skin
+s_ojos=Eyes
+s_estilo=Style
+s_deco=Home
+c_tono=Colour
+c_sat=Intensity
+c_luz=Lightness
+c_ancho=Width
+c_alto=Height
+nada=Nothing
+llega=Comes with ring {x}, “{c}”. You can also get it early with leaves.
+faltan={x} leaves to go. Earn them by playing, walking and growing.
+b_comida=Apple
+b_copa=Ocobo
+b_piel=Plain
+b_ojos=Walnut
+b_estilo=Ink
+cuentop=Every ring keeps a page. Tap one to read it again.
+regalo=Yours to keep
+ponerselo=Put it on
+p_m=Miga
+p_v=Vela
+p_l=Old Lichen
+p_g=Gris
+p_r=The Root
+saberesp=True things about trees. Another arrives every six rings.
+cantarp=Play a tune. When you stop, {n} gives it back its own way.
+tararear=Hum
+micp=The microphone only hears pitch. Nothing is recorded or leaves your device.
+responde=It answered you!
+oyendo=Listening…
+nadaoi=That was hard to hear. Try a bit closer.
+sinmic=The microphone is off for this page. The keys sing too.
+idioma=Language
+a_musica=Music
+a_sonido=Sounds
+a_vibra=Vibration
+paratodos=For everyone
+a_letra=Text size
+a_contraste=Higher contrast
+a_lectura=Wider letter spacing
+a_quieto=Less motion
+a_calma=Calm games: no losing, no rushing
+a_zurda=Buttons on the other side
+a_boton=Play with a single button
+teclas=Keyboard: 1 to 8 change place, arrows move, up pets, Esc closes. With a single button, the pink frame moves around the screen and space selects.
+todoabierto=Everything open
+todoabiertop=In this version everything is open from day one. If you would rather discover it, earn it by playing.
+a_ganar=I want to earn it by playing
+saltar=Skip this ring
+abrirtodo=Open everything
+abrirtodop=Once only: no ads and everything open forever. You can also earn it all by playing.
+restaurar=I already bought it
+partida=Your game
+partidap=It lives only on this device. Copy it to take it to another.
+copiar=Copy game
+copiado=Copied
+traer=Bring a game
+pegar=Paste your game here
+nosirve=That text is not a saved game. Copy all of it and try again.
+borrar=Start over
+seguro=This erases everything you two have lived and cannot be undone.
+acerca=About
+creditos=A game by OneZero for Infinite Tree.
+privacidad=No account, no personal data. What happens here stays on your device.
+pagina=Official page
+descargar=Downloads
+donar=Donate
+gracias=Thank you. It is yours now.
+anuncio=Ad
+hermano=Another branch of the same tree.
+conocer=Take a look
+sin3d=This browser cannot draw in 3D. Update it or try another one.
+@ramas
+The Seed
+The Branch That Sings
+The Branch of Elements
+The Branch of Wheels
+The Branch of Chaos
+The Branch of Crafts
+The Sleeping Branch
+The Cut Branch
+The Root
+The Next Tree
+@historia
+Something Falls from the Sky|A seed fell into your hands. It weighs almost nothing. It is warm, as if it had been running.|Am I here yet? Or am I still falling?
+The First Bite|{n} eats half an apple, saves the other half and forgets where. Some forests start that way.|There was a hole inside me. And it was making noise.
+Mud|{n} gets dirty out of curiosity. You wash off the mud; the curiosity stays.|Mud isn't dirty. It's earth that wanted to come along.
+The First Night|{n} had never seen the light leave. You are asked whether the sun is broken.|Stay until I fall asleep. Afterwards too.
+An Enormous Book|A book bigger than {n} falls from another branch. It gets opened upside down and enjoyed all the same.|It says here somebody was sad and wrote it beautifully.
+To Plant Is to Wait|{n} buries a pip and sits down to watch it. A minute goes by. Then another.|What if we thank it now, just in case?
+The Shell|{n} finds the old broken shell and wears it as a hat. It no longer works as a house.|I used to fit in here. Remembering is so odd.
+Miga, Mapmaker|An ant arrives with a map bigger than she is. She says the Infinite Tree has a problem.|The branches are drying up. No one looks after them. I only take notes.
+My Name|{n} practises a name in front of the water. The reflection says it at the same time, which feels like good company.|If somebody knows what I'm called, I'm not lost any more.
+The First Decision|Miga folds the map. There is a path to the branch that sings. {n} looks at you before taking a step.|Are you coming? I'm not asking because I'm scared. Well, a little.
+The Silence of the Branch|On the branch that sings, nothing sounds any more. {n} tiptoes so as not to wake the silence.|Is silence a song that lost its words?
+Vela|A light hides behind a leaf. It is a firefly who is afraid of the dark.|Don't look at me. When I go out, it shows.
+To Each Their Own Beat|Vela blinks off the beat. {n} follows with a foot. Suddenly the two mistakes sound like a dance.|Did we do that?
+What Sounds Inside|{n} puts an ear to the bark. Water climbs inside, slowly, the way it did two hundred years ago.|The tree isn't quiet. It just speaks softly.
+The Record Player|In a hollow there is a record player. The needle goes round and round, like someone reading a trunk.|A record is a tree that remembers one song.
+The Missing Note|The song is missing a note. They search everywhere. Vela knows it and is too shy to say so.|I thought it would sound wrong if it came from me.
+Singing Scared|Vela sings, trembling. The note comes out crooked, and it is exactly the right one.|She was scared and she sang. Not “but”. “And”.
+An Audience|Crickets come out, frogs, an owl. Nobody claps: everybody answers.|Noted: a song is a place with room for several.
+Blackout|The lights go out at once. Vela trembles, breathes and lights up. It is the only light, and it is enough.|The fear didn't go away. The loneliness did.
+New Growth|The branch that sings puts out a new leaf. Far off there is another sound: the click of shears.|That is not music. Let's go.
+Do Not Touch|Everything here bubbles. A sign says “Do not touch”. {n} already has.|The sign got here late.
+What I'm Made Of|Carbon, water, a little iron. The same as a lulo fruit, as Miga and as you, in a different order.|So the lulo is family? Sorry, lulo.
+First Try|They want to wake the branch with a mixture. Out come green smoke and a smell of socks.|Attempt one: useful for knowing it isn't that.
+Ninth Try|Every mistake closes off a false path. By the ninth, the good one is almost in sight.|We are getting better and better at being wrong.
+The Flask|Someone left a flask with a note: “If it explodes, write it down. If it doesn't, write that down too”.|At last, someone serious.
+What Can't Be Seen|Almost all the weight of a tree was once a gas nobody could see. {n} blows on one hand, to check.|So breathing is lending each other things.
+Neighbours|Miga introduces her cousins, who live inside a cecropia tree. It gives them home and food; they defend it.|It isn't love. Well. Depends how you measure it.
+Vela's Question|Vela asks what happens if the branch never wakes. {n} thinks for a long time and sits down beside her.|Thank you for not making up an answer.
+Reaction|They warm the mixture with all their hands. One drop falls on the branch. Nothing happens. Then everything does.|It exploded upwards! Into flowers!
+A Clean Cut|Among the new leaves there is a fresh cut, made with care.|Whoever cuts like this doesn't hate the Tree. That worries me more.
+The Branch of Wheels|A valley ringed by mountains, and a city climbing up their sides. Everybody is going somewhere.|And where is “somewhere”?
+Learning to Fall|{n} rides a bicycle. Falls to the right, to the left and, for variety, forwards.|The ground is always there for me.
+Mango with Salt|A man gives them mango. He asks nothing. He says “go carefully”, and that is enough.|Someone who doesn't know my name took care of me.
+Rush Hour|Five trains, a thousand hurries. {n} loses Miga among all the shoes.|Down here! Same as always!
+The Train|They find a little train nobody was using. When it moves, the whole branch creaks, like someone stretching.|A path nobody walks fades away. That is the Tree's problem.
+The Race|A runner challenges them. {n} is winning, sees a flower on the pavement and brakes.|I lost the race and won the flower. That's one all.
+The Climb|The hill never ends. They count trees instead of steps, and that makes it shorter.|From up here the lights below look like my family.
+Late|They reach the station late. Gris is there, putting away his shears.|Good evening. I don't cut what is alive. I cut what weighs.
+What Gris Said|He says the Tree has grown too much and will split. {n} doesn't know whether to believe him.|To care is also to decide. Your turn will come.
+Arriving|The branch of wheels moves again, unhurried. {n} isn't looking at the map. {n} is looking at you.|With you I don't mind if it's still far.
+Tuesday|On the branch of chaos it rains upwards on Tuesdays. Today is Tuesday.|My map says “I don't know”. It has never said that before.
+Lose a Turn|Some cards deal out luck. {n} draws “Lose a turn” and uses it to have a snack.|I didn't get a good card. I got a good snack.
+New Rules|The rules change every minute. Whoever shouts loudest thinks they are winning.|What if we play that nobody wins?
+Spicy|{n} bets the chilli isn't hot. It is. Chaos laughs; so does {n}, in tears.|I chose this! All by myself!
+Shuffle|Everyone is dealt the same cards. It is perfect and terribly dull. Someone shuffles, and the laughter returns.|What's fair is the deck. What's fun is not knowing.
+Blame|A bridge breaks. {n} thinks it was because of wishing something would happen. It wasn't.|Two things happening together doesn't mean one brought the other.
+Two Ideas|{n} wants to stay and wants to go, at the same time. It turns out both things fit.|I'm not confused. I'm whole, and arguing.
+Purple Rain|It rains jacaranda flowers. Nobody planned it. Nobody could have planned it so well.|Sometimes chaos gets it right.
+The Crooked Crown|Chaos offers to let them rule. {n} tries on the crown: it sits crooked, and it is heavy.|I can't look up with this on.
+Halfway|The branch of chaos turns green, crooked and content. Miga counts the rings twice.|Fifty. I didn't think we'd make it. I was too polite to say.
+The Branch of Crafts|Brushes, needles, a clock with no back. Everything is half made, and it smells good.|Where do you learn to begin?
+Scraps|A dressmaker sews with leftovers. She says a quilt is a pile of goodbyes that keep you warm.|I want one with a little piece of today.
+Three Ends|{n} knits a scarf. It comes out with three ends. Everyone swears that's how they are worn.|I live in the third end. It's cosy.
+With the Grain|The carpenter lost a finger but not his patience. He teaches sanding: with the grain, never against it.|Like combing someone who's angry.
+The Portrait|{n} paints Vela. It comes out as a yellow blot. Vela cries, and not because it's ugly.|That is how I feel inside. How did you know?
+What Is It For?|An accountant asks what each thing is for. Nobody answers. A child paints a moustache on him.|That's what it's for.
+The Button|A doll is missing an eye. {n} sews on a button. It looks different, and it stays.|Mended isn't the same as new. It's more.
+Two Weeks a Year|The cherry tree blooms two weeks a year. The rest of the time it is working on it.|I'm blooming too. It just doesn't show.
+Draft|Gris walks into the workshop. He looks at a bad drawing for a long while. He doesn't cut it.|I used to make things too. Before I learned to take them away.
+Signing|The branch of crafts sprouts again. {n} signs the scarf with a footprint.|I made it badly and I made it myself. I like both.
+Cold|The wind puts out the colours. Three leaves fall off {n}, who runs to stick them back on.|I'm running out of me!
+The Ruana|A lady lends them her ruana, a big wool wrap. “Bring it back when the sun's out,” she says, and doesn't ask when.|There's room for everyone in here. Even the lady.
+Saving Up|Trees don't die in winter: they save up. They let the leaf go to keep the branch.|Letting go is a strategy. It has been proven.
+Soup|There are three potatoes and five mouths. It makes soup for seven.|The numbers don't add up. Seconds, please.
+Grey Days|{n} doesn't want to play. Nothing hurts. You sit down close by and don't say “cheer up”.|Thank you for not turning the light on in my face.
+A Bad Joke|Miga tells a joke. It is dreadful. {n} laughs a little, for the first time in three days.|I have forty more. That's a threat.
+The Longest Night|It is the longest night of the year. Vela does the sums: from tomorrow, each day brings a little more light.|A little. I can start with that.
+The Araucaria|The araucaria doesn't drop its leaves: it stands and bears it. Not better, not worse. Its own way.|Some people cry and some people do the dishes.
+Under the Snow|{n} digs. Under the snow the earth is less cold, and full of roots wide awake.|It was working! And nobody believed it.
+Thaw|The first drop falls. The sleeping branch yawns. A green bud shows on {n}'s head.|I didn't go back to how I was. I went back to being.
+The Cut|Where the path went on there is air. Gris has cut the whole branch.|You came too late. So did I.
+Rage|{n} shouts until there is no voice left. You don't say “calm down”.|I don't want to understand it yet!
+What Was There|Miga reads aloud everything that lived on that branch. It takes all night.|Forty nests. A swing. A bakery.
+Scar|A tree doesn't heal its wounds: it seals them in and grows around them. The mark stays inside.|So it isn't erased. It's hugged.
+The Shears|Gris lays his shears on the ground. His hands shake. His home was on that branch.|It was diseased. It would have fallen on the others. Nobody else would do it.
+Half|{n} doesn't say “it's all right”, because it isn't. {n} offers Gris half a snack.|I'm not over it. But you're hungry.
+The Willow|Under the willow everyone says a name they miss. The wind doesn't take any of them.|I thought saying it hurt more than keeping quiet. It was the other way round.
+Seeds with Wings|The fallen branch was keeping winged seeds. {n} lets them go one by one. They spin to travel further.|The branch is over, and look at it travel!
+Gris Learns|{n} teaches Gris to sow. It's hard for him: you have to open your hand.|Years of closing it. I didn't know it was good for this.
+The Edge|A shoot comes out of the cut, small and stubborn. The path goes on, but downwards: to the root.|The map ends here. From now on, I draw it.
+Below|There is no sky below: there is a ceiling of earth. Vela goes first. Nobody asked her to.|I'm scared. Follow me.
+Old Lichen|Something speaks with two voices. It is a fungus and an alga that long ago decided to be one.|I am Lichen. We are. It's a long story.
+The Network|Roots touch through very fine threads of fungus. Water and sugar pass along them and, some say, news.|People do exaggerate about this. But something passes. That much is so.
+Masks|Everyone finds a mask of bark. {n}'s is identical to {n}'s face.|I checked. I'm me on both sides.
+Good Night, Snail|In the stone there is a snail a hundred million years old. {n} wishes it good night.|Nothing is lost. It changes handwriting.
+Who Planted the Tree?|{n} finally asks. Lichen laughs with one voice and weeps with the other.|It wasn't planted once. It is planted every day.
+Amber|Inside the amber there is a picture: a pair of hands receiving a seed. They are your hands.|I was waiting for you since before I fell.
+The Secret|The Tree isn't drying up from age. A story nobody looks after turns into dead wood.|I don't need saving. I need company.
+Slowly|A snail goes with them for a stretch. They take three times as long and see three times as much.|Hurry has never made a tree grow.
+What You Are|The Root says it plainly: {n} is not just another seed. {n} is the seed of the next tree.|Every infinite tree once fitted in a hand.
+Counting Stars|Nobody talks on the way up. {n} counts stars and, when that gets tiring, counts them backwards.|If I take root, do I stay still forever?
+Vela Answers|Vela thinks it over. A lantern doesn't travel, she says, but look how many people it walks home.|Staying isn't going out.
+Gifts, Just in Case|Everyone arrives with gifts. {n} doesn't see why they talk as if it were already goodbye.|I'm not crying. I'm an ant. It's the dust.
+The Dinner|Dinner lasts four hours. Nobody will remember the food. Everybody will remember the laughing.|It had been a long time since anyone saved me a seat.
+The Place|Miga finds the spot. Not the highest, not the prettiest. The one where it's needed.|I measured it three times. It's here, right in the middle of life.
+Fear and Flowers|{n} is afraid. The flowers come out anyway. It turns out they don't take turns.|Can you be ready and shaking?
+The Question|{n} looks at you for a long time, and doesn't ask whether you'll remember.|And who looks after you?
+The Tree Bends Down|The Tree lowers a branch to see {n} up close. Every leaf goes quiet at once.|Someone looked after you without knowing all that you were. That is how it's done.
+The Night Before|Everybody sleeps together in the nest. Miga snores. Vela leaves a small light on.|Stay until I fall asleep. Afterwards too.
+The Next Tree|{n} doesn't take root: {n} plants the seed carried in that chest since the first day. It sprouts. And {n} is still beside you, with a hundred rings and the same tooth.|A tree never stops being a seed. It carries it inside. What shall we do tomorrow?
+@decisiones
+Go right now and see what's there|Ask Miga first
+Follow the sound of the shears|Stay one more night singing
+Keep a sample of the cut|Cover it with a leaf
+Let Gris go|Invite Gris along
+Celebrate with everyone|Study the map
+Give the scarf away|Teach how to knit it
+Return the ruana neatly folded|Hug the lady
+Go down first|Go down hand in hand
+Ask a thousand questions|Listen in silence
+Make the first jump|Water it slowly
+@finales
+The new tree grows full of doors. {n} doesn't know what is behind any of them, and thinks that's perfect.
+The new tree grows towards the wind. {n} laughs: wonder who it takes after.
+The new tree grows slow and even. Nobody hurries in its shade.
+The new tree grows wide, with low branches, so that anyone can climb. That's how {n} wanted it.
+@regalos
+Blackberry
+Red kerchief
+Moss skin
+Nightcap
+The enormous book
+Tomato
+Its own shell
+Travel satchel
+Star eyes
+Watercolour style
+Headphones
+Corn
+Guayacán crown
+Jingle bell
+The record player
+Ripple skin
+Round glasses
+Dreamy eyes
+Firefly wings
+Neon style
+Lab goggles
+Lulo fruit
+Crystal skin
+Funnel hat
+The flask
+Pocket atom
+Cecropia crown
+Spiral eyes
+Bubble tanks
+Engraving style
+Whistle
+Helmet
+Mango
+Striped skin
+The train
+Racing visor
+Maple crown
+Cape
+Propeller cap
+Riso style
+Top hat
+Eye mask
+Diamond skin
+Chilli
+The cards
+Bow tie
+Mismatched eyes
+Jacaranda crown
+Crooked crown
+Noir style
+Beret
+Patchwork skin
+Three-ended scarf
+Pumpkin
+The easel
+Painted moustache
+Button eyes
+Cherry crown
+Brush quiver
+Crayon style
+Woolly hat
+Ruana
+Frost skin
+Potato
+The stove
+Red nose
+Moon eyes
+Araucaria crown
+Rolled blanket
+Pixel style
+Polka-dot skin
+Medallion
+Flower behind the ear
+Golden scar skin
+Gris's shears
+Beans
+Willow crown
+Samara wings
+Deep eyes
+Stained-glass style
+Lantern
+Mycelium skin
+Mushroom hat
+Bark mask
+The fossil
+Spiral charm
+Amber eyes
+Baobab crown
+Snail shell
+Manuscript style
+Galaxy skin
+Freckles of light
+Miga's map
+Pomegranate
+The sapling
+Garland
+Infinite eyes
+Infinite crown
+Goldenberry
+Crown of rings
+@lugares
+A stone bridge, with mist up to the knees.
+A market that is closing.
+A riverbank that sounds like conversation.
+A park with a swing that moves by itself.
+A hill from which you can see the whole valley.
+A train station at midnight.
+A wood of silvery cecropias.
+A street just after rain, with the sky in the puddles.
+@paseos
+A child is selling “magic” stones picked up right there.|Buy one|Explain what they're made of|{n} keeps the stone all week. It does no magic. But the child skipped all the way home.|{n} explains that the white line is quartz and took millions of years. Now the child charges double.
+Two birds are fighting over the same spot.|Find another for one of them|Wait for them to sort it out|{n} finds a better one. Now they fight over that. A lesson about birds, and perhaps about helping.|Half an hour later they're asleep side by side. Not every quarrel needs a judge.
+There is a wallet on the ground, with money and a photo of a dog.|Take it to the address|Leave it with someone nearby|The dog in the photo opens the door. The owner cries over the photo, not the money.|The lady on the corner keeps it safe. By evening it's gone, and there's a “thank you” stuck to the wall.
+Someone is crying on a bench.|Sit down beside them|Ask what happened|Nobody speaks for ten minutes. On leaving, they say: “That is just what I needed”.|“Nothing,” they answer. And then they tell the whole story.
+There are two ways: a dark shortcut and a long one with lanterns.|The shortcut|The long one|It was dark and short, and there was a cat who was scared too. They crossed together.|It takes twice as long. They see three moons: one in the sky and two in the puddles.
+A plant is growing in a crack in the concrete.|Transplant it|Leave it there|It takes a while to settle. After a week it has a new leaf and looks like someone else.|Every day there is more crack and more plant. The plant is winning.
+A friend says something that isn't true, and everyone believes it.|Correct it in front of everyone|Tell them privately|{n} was right, and the friend didn't speak all afternoon. Being right wasn't enough.|“Really?” asks the friend, and a little later clears it up in front of everybody.
+There is one cake left and two of them.|Split it|Give it to the other|One cuts and the other chooses. Never was a cut so exact.|The other eats half and saves the rest for {n}. It happens more often than you'd think.
+An old man tells the same story for the third time.|Hear it again|Ask him something new|This time a detail comes out that he had never told: her name.|“Nobody ever asked me that,” he says. And he starts another story.
+The wind is dragging a broken kite.|Mend it|Let it go|With two sticks and a bag it flies again, a little sideways, like someone who limps and dances.|It goes spinning round the bend. Maybe there's someone over there who knows how to mend kites.
+{n} breaks someone's flowerpot by accident.|Knock and own up|Leave a note and another pot|“It was hideous,” says the owner. “Thank you.” And gives {n} a cutting of the plant.|Next day there's another note: “You didn't have to. But how pretty”.
+There's a jumping contest, and {n} is coming last.|Keep going to the end|Cheer the others on|{n} finishes last with both arms up. Someone in the crowd raises theirs too.|{n} shouts everyone's name so loudly that the prize for best supporter is awarded on the spot.
+@reflexiones
+To care is to pay attention twice.
+Nobody sees their own tree whole.
+Small things, repeated, become a forest.
+You can not know and still do good.
+The path remembers who walks it.
+Sometimes helping is not getting in the way.
+The opposite of fear isn't courage. It's company.
+To grow is to change the size of your questions.
+@saberes
+The ocobo usually drops its leaves before it blooms: that's why it looks entirely pink.
+Where there are seasons, each ring is usually a year. In the tropics many trees don't mark them clearly.
+Almost all wood comes from the air: a tree builds it from carbon dioxide and water.
+The cecropia has a hollow trunk. Ants live inside and defend it in exchange for home and food.
+A lichen isn't a plant: it's a fungus living together with an alga or with cyanobacteria.
+In Utah there is an aspen forest called Pando that is a single living thing, joined at the root.
+In Israel a date palm sprouted from a seed about two thousand years old.
+The maple's samara spins as it falls, like a helicopter. So it falls slowly and the wind takes it further.
+The heart of the trunk is dead wood, and even so it helps hold up the living tree.
+Trees don't heal a wound: they seal it in with new wood.
+In autumn some leaves turn red because they lose chlorophyll and make another pigment.
+A large baobab can store thousands of litres of water in its trunk.
+Squirrels forget some of the nuts they bury. Trees grow from them.
+The araucaria family already existed in the time of the dinosaurs.
+The jacaranda is from South America and today paints cities purple on several continents.
+There is a pine in California that is more than 4,800 years old.
+@frases
+My tummy is talking. It's saying your name.
+Is there anything to eat? Asking for a friend. It's me.
+I smell of adventure. A lot.
+I think something is growing on me.
+My eyes keep falling.
+Does sleep get sleepy too?
+My day is a bit grey today.
+Will you keep me company?
+A cloud said hello to me.
+I'm thinking about nothing. It's hard.
+I like it when nothing happens with you.
+Did you hear that? It was the wind, showing off.
+Why doesn't water have corners?
+Shall we go and see what's behind what's behind?
+Today I got scared three times and won four.
+If we have to jump, we jump.
+Breathe. I'll wait for you.
+No hurry. Leaves are never late.
+Have you eaten?
+I saved you the prettiest little piece.
+I couldn't fit another pip.
+And now? Now, everything.
+I can feel a new ring. It tickles.
+Not yet. Just a little longer.
+You're back! I counted every minute. I got lost at seven.
+Hello. Are you my who?
+@gritos
+BOING!
+YUM!
+SPLASH!
+YAY!
+HOT!
