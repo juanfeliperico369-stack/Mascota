@@ -1,475 +1,475 @@
 @ui
-lema=la semilla del Árbol Infinito
-intro=Del Árbol Infinito se soltó una semilla. Cayó en tus manos.
-vuelve={n} te estaba esperando.
-empezar=Recibirla
-seguir=Seguir
-volver=Volver
-salir=Salir
-cerrar=Cerrar
-sunombre=Su nombre
-nivel=Anillo
-hojas=hojas
-crecer=¡Crecer!
-listo=Todo listo. {n} puede crecer.
-cuento=Cuento
-ajustes=Ajustes
-foto=Foto
-lejos=Ver toda la rama
-hambre=Hambre
-limpio=Limpieza
-energia=Energía
-animo=Ánimo
-nido=Nido
-cocina=Cocina
-poza=Poza
-hamaca=Hamaca
-huerta=Huerta
-taller=Taller
-claro=Claro
-camino=Camino
-verla={n} está en: {z}. Se ve {a}.
-g_calma=en calma
-g_feliz=feliz
-g_risa=muerto de risa
-g_triste=triste
-g_sueno=con sueño
-g_duerme=dormido
-cosquillas=Cosquillas
-cantar=Cantar
-saberes=Saberes
-jabon=Jabón
-agua=Agua
-ahoraagua=Ya tiene espuma. Ahora, agua.
-dormir=Dormir
-despertar=Despertar
-sembrar=Sembrar
-regar=Regar
-cosechar=Cosechar
-minutos={x} min
-ropa=Ropa
-cuerpo=Cuerpo
-estilos=Estilos
-casa=Casa
-pasear=Pasear
-paseo=Paseo
-jugar=Jugar
-otravez=Otra vez
-record=Récord
-nuevorecord=¡Récord nuevo!
-calma=Modo tranquilo
-j_cosecha=Cosecha
-j_rama=Rama arriba
-j_eco=Eco
-j_savia=Savia
-j_vuelo=Sámara
-j_bosque=Bosque
-ji_cosecha=Atrapa la fruta. Si sigues el pedido de arriba, vale más. Las piedras no se comen.
-ji_rama=Toca izquierda o derecha para trepar. Las ramas secas se esquivan.
-ji_eco=Oye la melodía y repítela. Cada vez crece una nota.
-ji_savia=Gira los pedazos hasta que la savia llegue a todas las flores. Sin afán.
-ji_vuelo=Mantén el dedo para subir, suelta para bajar. Recoge las luces.
-ji_bosque=Junta tres iguales y se vuelven algo mayor. El bosque se acaba cuando no cabe nada más.
-t_mimar=Mímala {x} veces
-t_comer=Dale de comer ({x})
-t_banar=Dale un baño completo
-t_dormir=Que duerma bien
-t_jugar=Jueguen en el Claro ({x})
-t_sembrar=Siembra en la huerta ({x})
-t_cosechar=Cosecha ({x})
-t_vestir=Cámbiale algo en el Taller
-t_pasear=Salgan a pasear
-t_cantar=Canten juntos en el Nido
-t_foto=Tómale una foto
-t_decorar=Cambia algo de la casa
-t_record={j}: llega a {x}
-baul=El Taller
-s_crear=Forma
-s_cabeza=Cabeza
-s_cara=Cara
-s_cuello=Cuello
-s_espalda=Espalda
-s_copa=Copa
-s_piel=Piel
-s_ojos=Ojos
-s_estilo=Estilo
-s_deco=Casa
-c_tono=Color
-c_sat=Intensidad
-c_luz=Claridad
-c_ancho=Ancho
-c_alto=Alto
-nada=Nada
-llega=Llega con el anillo {x}, «{c}». También puedes adelantarlo con hojas.
-faltan=Faltan {x} hojas. Se ganan jugando, paseando y creciendo.
-b_comida=Manzana
-b_copa=Ocobo
-b_piel=Lisa
-b_ojos=Nuez
-b_estilo=Tinta
-cuentop=Cada anillo guarda una página. Toca una para volver a leerla.
-regalo=Llega contigo
-ponerselo=Ponérselo
-p_m=Miga
-p_v=Vela
-p_l=Don Líquen
-p_g=Gris
-p_r=La Raíz
-saberesp=Cosas ciertas sobre los árboles. Cada seis anillos llega otra.
-cantarp=Toca una melodía. Cuando pares, {n} te la devuelve a su manera.
-tararear=Tararear
-micp=El micrófono solo oye el tono. Nada se graba ni sale de tu equipo.
-responde=¡Te respondió!
-oyendo=Te oye…
-nadaoi=No se oyó bien. Prueba más cerca.
-sinmic=El micrófono está apagado para esta página. Las teclas también cantan.
-idioma=Idioma
-a_musica=Música
-a_sonido=Sonidos
-a_vibra=Vibración
-paratodos=Para todas las personas
-a_letra=Tamaño de la letra
-a_contraste=Más contraste
-a_lectura=Letras más separadas
-a_quieto=Menos movimiento
-a_calma=Juegos tranquilos: sin perder ni correr
-a_zurda=Botones al otro lado
-a_boton=Jugar con un solo botón
-teclas=Teclado: 1 a 8 cambian de lugar, las flechas mueven, arriba mima, Esc cierra. Con un solo botón, el marco rosado recorre la pantalla y espacio escoge.
-todoabierto=Todo abierto
-todoabiertop=En esta versión todo está abierto desde el primer día. Si prefieres descubrirlo, gánalo jugando.
-a_ganar=Quiero ganarlo jugando
-saltar=Saltar este anillo
-abrirtodo=Abrirlo todo
-abrirtodop=Una sola vez: sin anuncios y con todo abierto para siempre. Jugando también se consigue todo.
-restaurar=Ya lo compré
-partida=Tu partida
-partidap=Vive solo en este equipo. Cópiala para llevarla a otro.
-copiar=Copiar partida
-copiado=Copiada
-traer=Traer partida
-pegar=Pega aquí tu partida
-nosirve=Ese texto no es una partida. Cópialo completo e intenta otra vez.
-borrar=Empezar de nuevo
-seguro=Se borra todo lo que han vivido y no se puede deshacer.
-acerca=Acerca de
-creditos=Un juego de OneZero por Infinite Tree.
-privacidad=No pide cuenta ni datos. Lo que pasa aquí se queda en tu equipo.
-pagina=Página oficial
-descargar=Descargas
-donar=Donar
-gracias=Gracias. Ya es tuyo.
-anuncio=Anuncio
-hermano=Otra rama del mismo árbol.
-conocer=Conocerla
-sin3d=Este navegador no puede dibujar en 3D. Actualízalo o prueba con otro.
+lema=семечко Бесконечного Дерева
+intro=С Бесконечного Дерева сорвалось семечко. Оно упало тебе в ладони.
+vuelve={n} ждёт тебя.
+empezar=Приютить
+seguir=Дальше
+volver=Назад
+salir=Выйти
+cerrar=Закрыть
+sunombre=Имя
+nivel=Кольцо
+hojas=листья
+crecer=Расти!
+listo=Всё готово. {n} может расти.
+cuento=История
+ajustes=Настройки
+foto=Фото
+lejos=Увидеть всю ветку
+hambre=Сытость
+limpio=Чистота
+energia=Силы
+animo=Настроение
+nido=Гнездо
+cocina=Кухня
+poza=Купальня
+hamaca=Гамак
+huerta=Огород
+taller=Мастерская
+claro=Поляна
+camino=Тропа
+verla={n} сейчас здесь: {z}. Настроение: {a}.
+g_calma=спокойствие
+g_feliz=радость
+g_risa=хохот
+g_triste=грусть
+g_sueno=клонит в сон
+g_duerme=сон
+cosquillas=Щекотать
+cantar=Петь
+saberes=Знания
+jabon=Мыло
+agua=Вода
+ahoraagua=Пены достаточно. Теперь вода.
+dormir=Спать
+despertar=Разбудить
+sembrar=Сажать
+regar=Полить
+cosechar=Собрать
+minutos={x} мин
+ropa=Наряды
+cuerpo=Облик
+estilos=Стили
+casa=Дом
+pasear=Гулять
+paseo=Прогулка
+jugar=Играть
+otravez=Ещё раз
+record=Рекорд
+nuevorecord=Новый рекорд!
+calma=Спокойный режим
+j_cosecha=Урожай
+j_rama=Вверх по ветке
+j_eco=Эхо
+j_savia=Сок
+j_vuelo=Крылатка
+j_bosque=Лес
+ji_cosecha=Лови фрукты. По заказу сверху дают больше. Камни не едят.
+ji_rama=Касайся слева или справа, чтобы лезть вверх. Сухие ветки обходи.
+ji_eco=Послушай мелодию и повтори её. Каждый раз она длиннее на одну ноту.
+ji_savia=Поворачивай кусочки, пока сок не дойдёт до всех цветов. Без спешки.
+ji_vuelo=Держи палец, чтобы подниматься, отпусти, чтобы снижаться. Собирай огоньки.
+ji_bosque=Собери три одинаковых, и они станут чем-то большим. Лес кончается, когда места больше нет.
+t_mimar=Погладь: {x}
+t_comer=Покорми ({x})
+t_banar=Искупай как следует
+t_dormir=Дай хорошенько выспаться
+t_jugar=Поиграйте на Поляне ({x})
+t_sembrar=Посади в огороде ({x})
+t_cosechar=Собери урожай ({x})
+t_vestir=Смени что-нибудь в Мастерской
+t_pasear=Сходите на прогулку
+t_cantar=Спойте вместе в Гнезде
+t_foto=Сделай фото
+t_decorar=Измени что-нибудь дома
+t_record={j}: набери {x}
+baul=Мастерская
+s_crear=Форма
+s_cabeza=Голова
+s_cara=Лицо
+s_cuello=Шея
+s_espalda=Спина
+s_copa=Крона
+s_piel=Кожица
+s_ojos=Глаза
+s_estilo=Стиль
+s_deco=Дом
+c_tono=Цвет
+c_sat=Насыщенность
+c_luz=Яркость
+c_ancho=Ширина
+c_alto=Высота
+nada=Ничего
+llega=Придёт с кольцом {x}, «{c}». Можно получить раньше за листья.
+faltan=Не хватает листьев: {x}. Их дают игры, прогулки и рост.
+b_comida=Яблоко
+b_copa=Окобо
+b_piel=Гладкая
+b_ojos=Орех
+b_estilo=Тушь
+cuentop=Каждое кольцо хранит страницу. Коснись любой, чтобы перечитать.
+regalo=Теперь это ваше
+ponerselo=Надеть
+p_m=Мига
+p_v=Вела
+p_l=Дон Лишайник
+p_g=Грис
+p_r=Корень
+saberesp=Правда о деревьях. Каждые шесть колец приходит новая.
+cantarp=Сыграй мелодию. Когда замолчишь, {n} вернёт её по-своему.
+tararear=Напеть
+micp=Микрофон слышит только высоту звука. Ничего не записывается и не покидает устройство.
+responde=Тебе ответили!
+oyendo=Слушаю…
+nadaoi=Плохо слышно. Попробуй ближе.
+sinmic=Микрофон для этой страницы выключен. Клавиши тоже поют.
+idioma=Язык
+a_musica=Музыка
+a_sonido=Звуки
+a_vibra=Вибрация
+paratodos=Для всех людей
+a_letra=Размер текста
+a_contraste=Больше контраста
+a_lectura=Буквы реже
+a_quieto=Меньше движения
+a_calma=Спокойные игры: без проигрыша и спешки
+a_zurda=Кнопки с другой стороны
+a_boton=Играть одной кнопкой
+teclas=Клавиатура: 1–8 меняют место, стрелки двигают, вверх гладит, Esc закрывает. В режиме одной кнопки розовая рамка обходит экран, а пробел выбирает.
+todoabierto=Всё открыто
+todoabiertop=В этой версии всё открыто с первого дня. Если хочется открывать самостоятельно, зарабатывай игрой.
+a_ganar=Хочу заработать всё игрой
+saltar=Пропустить это кольцо
+abrirtodo=Открыть всё
+abrirtodop=Один раз: без рекламы и всё открыто навсегда. Играя, тоже можно получить всё.
+restaurar=Уже куплено
+partida=Твоя игра
+partidap=Она живёт только на этом устройстве. Скопируй, чтобы перенести на другое.
+copiar=Скопировать игру
+copiado=Скопировано
+traer=Перенести игру
+pegar=Вставь сюда свою игру
+nosirve=Этот текст не похож на сохранение. Скопируй его целиком и попробуй снова.
+borrar=Начать заново
+seguro=Сотрётся всё, что вы прожили вместе. Вернуть будет нельзя.
+acerca=Об игре
+creditos=Игра OneZero для Infinite Tree.
+privacidad=Не просит ни аккаунта, ни данных. Всё, что происходит здесь, остаётся на твоём устройстве.
+pagina=Официальная страница
+descargar=Загрузки
+donar=Поддержать
+gracias=Спасибо. Теперь это твоё.
+anuncio=Реклама
+hermano=Ещё одна ветка того же дерева.
+conocer=Познакомиться
+sin3d=Этот браузер не умеет рисовать в 3D. Обнови его или попробуй другой.
 @ramas
-La semilla
-La rama que canta
-La rama de los elementos
-La rama de las ruedas
-La rama del caos
-La rama de los oficios
-La rama dormida
-La rama cortada
-La raíz
-El árbol siguiente
+Семечко
+Поющая ветка
+Ветка элементов
+Ветка колёс
+Ветка хаоса
+Ветка ремёсел
+Спящая ветка
+Срезанная ветка
+Корень
+Следующее дерево
 @historia
-Algo cae del cielo|Una semilla te cayó en las manos. Pesa poco. Está tibia, como si viniera corriendo.|¿Ya llegué? ¿O todavía me estoy cayendo?
-El primer bocado|{n} come media manzana, guarda la otra media y olvida dónde. Así nacen algunos bosques.|Tenía un hueco adentro. Y sonaba.
-Barro|Se ensucia por curiosidad. Tú limpias el barro; la curiosidad se queda.|El barro no es sucio. Es tierra que quiso venir.
-La primera noche|Nunca había visto irse la luz. Te pregunta si el sol se rompió.|Quédate hasta que me duerma. Después también.
-Un libro enorme|De otra rama cae un libro más grande que {n}. Lo abre al revés y se ríe igual.|Aquí dice que alguien estuvo triste y lo escribió bonito.
-Plantar es esperar|Entierra una pepita y se sienta a mirarla. Pasa un minuto. Pasa otro.|¿Y si le damos las gracias antes, por si acaso?
-La cáscara|Encuentra su cáscara rota. Se la pone de sombrero: de casa ya no le sirve.|Yo cabía aquí. Qué raro es acordarse.
-Miga, la cartógrafa|Llega una hormiga con un mapa más grande que ella. Dice que el Árbol Infinito tiene un problema.|Las ramas se están secando. Nadie las cuida. Yo solo tomo nota.
-Mi nombre|{n} practica su nombre frente al agua. El reflejo lo dice al mismo tiempo, y eso le parece buena compañía.|Si alguien sabe cómo me llamo, ya no estoy perdido.
-La primera decisión|Miga dobla el mapa. Hay un camino hacia la rama que canta. {n} te mira antes de dar el paso.|¿Vienes? No pregunto por miedo. Bueno, un poquito.
-El silencio de la rama|En la rama que canta ya no suena nada. {n} camina en puntas, para no despertar al silencio.|¿El silencio es una canción que perdió la letra?
-Vela|Una luz se esconde detrás de una hoja. Es una luciérnaga que le teme a la oscuridad.|No me mires. Si me apago, se nota.
-Cada quien su compás|Vela parpadea sin ritmo. {n} la sigue con el pie. De pronto, los dos errores suenan a baile.|¿Eso lo hicimos nosotros?
-Lo que suena por dentro|{n} pone la oreja en la corteza. Adentro sube el agua, despacio, como hace doscientos años.|El árbol no está callado. Habla bajito.
-El tocadiscos|En un hueco hay un tocadiscos. La aguja recorre el disco vuelta por vuelta, como quien lee un tronco.|Un disco es un árbol que se acuerda de una canción.
-La nota que falta|A la canción le falta una nota. La buscan en todas partes. Vela la sabe y le da pena decirlo.|Pensé que iba a sonar mal si la decía yo.
-Cantar con miedo|Vela canta temblando. La nota sale torcida, y es justo la que era.|Tenía miedo y cantó. No «pero». «Y».
-Público|Salen grillos, ranas, un búho. Nadie aplaude: todos contestan.|Anoto: una canción es un lugar donde caben varios.
-Apagón|Las luces se van de golpe. Vela tiembla, respira y se prende. Es la única luz, y alcanza.|No se me quitó el miedo. Se me quitó la soledad.
-Retoña|La rama que canta echa una hoja nueva. A lo lejos suena otra cosa: el clic de unas tijeras.|Eso no es música. Vámonos.
-No tocar|Todo aquí burbujea. Un letrero dice «No tocar». {n} ya tocó.|El letrero llegó tarde.
-De qué estoy hecho|Carbono, agua, un poco de hierro. Lo mismo que el lulo, que Miga y que tú, en otro orden.|¿Entonces el lulo es pariente? Perdón, lulo.
-Primer intento|Quieren despertar la rama con una mezcla. Sale humo verde y olor a calcetín.|Intento uno: sirvió para saber que no.
-Intento nueve|Cada error tapa un camino falso. Al noveno ya casi se ve el bueno.|Nos estamos equivocando cada vez mejor.
-El matraz|Alguien dejó un matraz con una nota: «Si explota, anótalo. Si no explota, también».|Al fin, alguien serio.
-Lo que no se ve|Casi todo el peso de un árbol fue antes un gas que nadie veía. {n} sopla en su mano, a ver.|Entonces respirar es prestarse cosas.
-Vecinas|Miga presenta a sus primas: viven dentro de un yarumo. Él les da casa y comida; ellas lo defienden.|No es amor. Bueno. Depende de cómo lo midas.
-La pregunta de Vela|Vela pregunta qué pasa si la rama no despierta. {n} lo piensa mucho y se sienta a su lado.|Gracias por no inventarte una respuesta.
-Reacción|Calientan la mezcla entre todas las manos. Cae una gota en la rama. No pasa nada. Luego pasa todo.|¡Explotó para arriba! ¡En flor!
-Un corte limpio|Entre las hojas nuevas hay un corte reciente, hecho con cuidado.|Quien corta así no odia el Árbol. Eso me preocupa más.
-La rama de las ruedas|Un valle rodeado de montañas, y una ciudad que les trepa por los lados. Todos van a alguna parte.|¿Y dónde queda «alguna parte»?
-Aprender a caerse|{n} monta en bicicleta. Se cae a la derecha, a la izquierda y, por variar, hacia adelante.|El suelo siempre está pendiente de mí.
-Mango con sal|Un señor les regala mango. No pregunta nada. Dice «vayan con cuidado», y con eso basta.|Me cuidó alguien que no sabe mi nombre.
-Hora pico|Cinco trenes, mil afanes. {n} pierde a Miga entre tantos zapatos.|¡Aquí abajo! ¡Como toda la vida!
-El tren|Encuentran un tren pequeño que nadie usaba. Al moverlo, la rama entera cruje, como quien se estira.|Un camino que nadie recorre se borra. Ese es el problema del Árbol.
-La carrera|Un corredor los reta. {n} va ganando, ve una flor en el andén y frena.|Perdí la carrera y gané la flor. Voy uno a uno.
-La subida|La loma no se acaba. Suben contando árboles en vez de pasos, y así se acorta.|Desde aquí, las luces de abajo parecen mi familia.
-Tarde|Llegan tarde a la estación. Ahí está Gris, guardando sus tijeras.|Buenas noches. Yo no corto lo que vive. Corto lo que pesa.
-Lo que dijo Gris|Dice que el Árbol creció demasiado y se va a partir. {n} no sabe si creerle.|Cuidar también es decidir. Ya te va a tocar.
-Llegar|La rama de las ruedas vuelve a moverse, sin afán. {n} no mira el mapa. Te mira a ti.|Contigo no importa si falta mucho.
-Martes|En la rama del caos llueve hacia arriba los martes. Hoy es martes.|Mi mapa dice «no sé». Nunca había dicho eso.
-Pierde un turno|Unas cartas reparten la suerte. A {n} le sale «Pierde un turno», y aprovecha para merendar.|No me tocó buena carta. Me tocó buena merienda.
-Reglas nuevas|Las reglas cambian cada minuto. El que grita más cree que gana.|¿Y si jugamos a que no gana nadie?
-Picante|{n} apuesta a que el ají no pica. Pica. El caos se ríe; {n} también, llorando.|¡Yo escogí esto! ¡Yo solito!
-Barajar|Reparten cartas iguales para todos. Es perfecto y aburridísimo. Alguien baraja, y vuelve la risa.|Lo justo es la baraja. Lo divertido, no saber.
-La culpa|Se rompe un puente. {n} cree que fue por haber deseado que pasara algo. No fue.|Que dos cosas pasen juntas no quiere decir que una trajo la otra.
-Dos ideas|{n} quiere quedarse y quiere irse, al mismo tiempo. Descubre que las dos cosas caben.|No estoy confundido. Estoy completo y discutiendo.
-Lluvia morada|Llueven flores de jacaranda. Nadie lo planeó. Nadie lo habría planeado tan bien.|A veces el caos acierta.
-La corona torcida|El caos les ofrece mandar. {n} se prueba la corona: le queda torcida y le pesa.|Con esto no puedo mirar para arriba.
-Mitad del camino|La rama del caos reverdece, torcida y contenta. Miga cuenta los anillos dos veces.|Cincuenta. No creí que llegáramos. No lo dije por educación.
-La rama de los oficios|Pinceles, agujas, un reloj sin tapa. Todo está a medio hacer, y huele bien.|¿Dónde se aprende a empezar?
-Retazos|Una modista cose con sobras. Dice que una colcha es un montón de adioses que abrigan.|Quiero una que tenga un pedacito de hoy.
-Tres puntas|{n} teje una bufanda. Le salen tres puntas. Todos juran que así se usan.|Yo vivo en la tercera punta. Hace calorcito.
-A favor de la veta|El carpintero perdió un dedo y no la paciencia. Enseña a lijar: a favor de la veta, nunca en contra.|Como peinar a alguien que está bravo.
-El retrato|{n} pinta a Vela. Le queda un manchón amarillo. Vela llora, y no es por lo feo.|Así me siento por dentro. ¿Cómo supiste?
-¿Para qué sirve?|Un contador pregunta para qué sirve cada cosa. Nadie contesta. Un niño le pinta un bigote.|Sirvió.
-El botón|A un muñeco le falta un ojo. {n} le cose un botón. Quedó distinto, y quedó.|Arreglado no es igual que nuevo. Es más.
-Dos semanas al año|El cerezo florece dos semanas al año. El resto del tiempo trabaja en eso.|Yo también estoy floreciendo. Solo que no se ve.
-Borrador|Gris entra al taller. Mira un dibujo malo durante mucho rato. No lo corta.|Yo también hacía cosas. Antes de aprender a quitarlas.
-Firmar|La rama de los oficios retoña. {n} firma su bufanda con una huella.|Lo hice mal y lo hice yo. Las dos cosas me gustan.
-Frío|El viento apaga los colores. A {n} se le caen tres hojas y corre a pegárselas.|¡Se me está acabando el yo!
-La ruana|Una señora les presta su ruana. «Me la devuelven cuando haya sol», dice, y no pregunta cuándo.|Aquí adentro cabemos todos. Hasta la señora.
-Guardar|En invierno los árboles no mueren: guardan. Sueltan la hoja para salvar la rama.|Soltar es una estrategia. Está comprobado.
-Sopa|Hay tres papas y cinco bocas. Sale sopa para siete.|No me dan las cuentas. Repite, por favor.
-Días grises|{n} no quiere jugar. No le duele nada. Te sientas a su lado y no dices «anímate».|Gracias por no prenderme la luz en la cara.
-Un chiste malo|Miga cuenta un chiste. Es malísimo. {n} se ríe un poquito, por primera vez en tres días.|Tengo cuarenta más. Es una amenaza.
-La noche más larga|Es la noche más larga del año. Vela hace cuentas: desde mañana, cada día trae un poquito más de luz.|Un poquito. Con eso arranco.
-La araucaria|La araucaria no bota sus hojas: aguanta de pie. No es mejor ni peor. Es su manera.|Hay gente que llora y gente que lava los platos.
-Debajo de la nieve|{n} escarba. Bajo la nieve, la tierra está menos fría y llena de raíces despiertas.|¡Estaba trabajando! Y nadie le creía.
-Deshielo|Cae la primera gota. La rama dormida bosteza. En la cabeza de {n} asoma una yema verde.|No volví a ser como antes. Volví a ser.
-El corte|Donde seguía el camino hay aire. Gris cortó la rama entera.|Llegaron tarde. Yo también.
-Rabia|{n} grita hasta quedarse sin voz. Tú no le pides que se calme.|¡Todavía no quiero entenderlo!
-Lo que había|Miga lee en voz alta todo lo que vivía en esa rama. Tarda la noche entera.|Cuarenta nidos. Un columpio. Una panadería.
-Cicatriz|Un árbol no cura sus heridas: las encierra y crece alrededor. La marca se queda adentro.|Entonces no se borra. Se abraza.
-Las tijeras|Gris deja las tijeras en el suelo. Le tiemblan las manos. Su casa quedaba en esa rama.|Estaba enferma. Iba a caer sobre las demás. Nadie más quiso hacerlo.
-La mitad|{n} no dice «no importa», porque sí importa. Le ofrece a Gris la mitad de su merienda.|No se me ha pasado. Pero tienes hambre.
-El sauce|Bajo el sauce, cada quien dice un nombre que extraña. El viento no se lleva ninguno.|Creí que decirlo dolía más que callarlo. Era al revés.
-Semillas con alas|La rama caída guardaba semillas con alas. {n} las suelta una por una. Giran para llegar más lejos.|¡Se acabó la rama, y mírala cómo viaja!
-Gris aprende|{n} le enseña a Gris a sembrar. Le cuesta: hay que abrir la mano.|Años cerrándola. No sabía que servía para esto.
-El borde|Del corte nace un brote, pequeño y terco. El camino sigue, pero hacia abajo: a la raíz.|El mapa se acabó. De aquí en adelante dibujo yo.
-Abajo|Abajo no hay cielo: hay techo de tierra. Vela va adelante. Nadie se lo pidió.|Tengo miedo. Síganme.
-Don Líquen|Algo habla con dos voces. Es un hongo y es un alga, que hace mucho decidieron ser uno.|Soy Líquen. Somos. Es largo de explicar.
-La red|Las raíces se tocan por hilos de hongo finísimos. Por ahí pasan agua, azúcar y, según algunos, noticias.|Hay quien exagera con esto. Pero algo pasa. Eso sí.
-Máscaras|Cada quien encuentra una máscara de corteza. La de {n} es igual a su cara.|Revisé. Soy yo por los dos lados.
-Buenas noches, caracol|En la piedra hay un caracol de hace cien millones de años. {n} le da las buenas noches.|Nada se pierde. Cambia de letra.
-¿Quién plantó el Árbol?|{n} por fin lo pregunta. Líquen se ríe con una voz y llora con la otra.|No lo plantaron una vez. Lo plantan todos los días.
-Ámbar|Dentro del ámbar hay una imagen: unas manos que reciben una semilla. Son tus manos.|Te estaba esperando desde antes de caerme.
-El secreto|El Árbol no se seca por viejo. Una historia que nadie cuida se vuelve madera muerta.|No necesito que me salven. Necesito compañía.
-Despacio|Un caracol los acompaña un tramo. Tardan el triple y ven el triple.|El afán nunca ha hecho crecer un árbol.
-Lo que eres|La Raíz lo dice sin rodeos: {n} no es una semilla más. Es la semilla del árbol que sigue.|Todo árbol infinito empezó cabiendo en una mano.
-Contar estrellas|Nadie habla en la subida. {n} cuenta estrellas, y cuando se cansa las cuenta al revés.|Si me planto, ¿me quedo quieto para siempre?
-Vela responde|Vela lo piensa. Un farol no viaja, dice, pero hay que ver a cuánta gente acompaña.|Quedarse no es apagarse.
-Regalos por si acaso|Todos llegan con regalos. {n} no entiende por qué le hablan como si ya se hubiera ido.|No estoy llorando. Soy una hormiga. Es el polvo.
-La cena|Cenan durante cuatro horas. Nadie recordará qué comieron. Todos recordarán la risa.|Hacía mucho no me guardaban puesto.
-El lugar|Miga encuentra el sitio. No es el más alto ni el más bonito. Es donde hace falta.|Lo medí tres veces. Es aquí, en todo el medio de la vida.
-Miedo y flores|{n} tiene miedo. Le salen flores igual. Resulta que no hacen turnos.|¿Se puede estar listo y temblando?
-La pregunta|{n} te mira largo rato. No te pregunta si te vas a acordar.|¿Y a ti quién te cuida?
-El Árbol se agacha|El Árbol baja una rama para ver a {n} de cerca. Todas las hojas se callan a la vez.|Alguien te cuidó sin saber todo lo que eras. Así se hace.
-La noche antes|Duermen todos juntos en el nido. Miga ronca. Vela deja una lucecita prendida.|Quédate hasta que me duerma. Después también.
-El árbol siguiente|{n} no se planta: planta la semilla que llevaba en el pecho desde el primer día. Brota. Y {n} sigue a tu lado, con cien anillos y el mismo diente.|Un árbol nunca deja de ser semilla. La lleva por dentro. ¿Qué hacemos mañana?
+Что-то падает с неба|Тебе в ладони упало семечко. Почти ничего не весит. Тёплое, будто бежало со всех ног.|Я уже здесь? Или всё ещё падаю?
+Первый кусочек|{n} съедает пол-яблока, прячет вторую половину и забывает где. Так рождаются некоторые леса.|Внутри меня была дырка. И она урчала.
+Грязь|{n} пачкается из любопытства. Грязь ты отмываешь; любопытство остаётся.|Грязь не грязная. Это земля, которая захотела пойти с нами.
+Первая ночь|{n} впервые видит, как уходит свет. И спрашивает тебя, не сломалось ли солнце.|Побудь, пока я не усну. И потом тоже.
+Огромная книга|С другой ветки падает книга больше, чем {n}. Открыли её вверх ногами, а всё равно смешно.|Тут сказано, что кому-то было грустно и он красиво это записал.
+Сажать значит ждать|{n} закапывает косточку и садится смотреть. Проходит минута. Потом ещё одна.|А может, скажем спасибо заранее, на всякий случай?
+Скорлупка|{n} находит свою разбитую скорлупку и надевает её как шляпу. Домом ей уже не быть.|Я тут помещался. Как странно вспоминать.
+Мига, картограф|Приходит муравьишка по имени Мига с картой больше себя. Говорит, что у Бесконечного Дерева беда.|Ветки сохнут. Никто о них не заботится. Я только записываю.
+Моё имя|{n} повторяет своё имя у воды. Отражение говорит его одновременно, и это хорошая компания.|Если кто-то знает, как меня зовут, я уже не потерялся.
+Первое решение|Мига складывает карту. Есть тропа к поющей ветке. {n} смотрит на тебя, прежде чем сделать шаг.|Ты со мной? Я не от страха спрашиваю. Ну, чуть-чуть.
+Тишина ветки|На поющей ветке больше ничего не звучит. {n} идёт на цыпочках, чтобы не разбудить тишину.|Тишина — это песня, которая потеряла слова?
+Вела|За листом прячется огонёк. Это Вела, светлячок, который боится темноты.|Не смотри на меня. Когда я гасну, это видно.
+У каждого свой такт|Вела мигает не в ритм. {n} притопывает следом. И вдруг две ошибки звучат как танец.|Это мы сделали?
+Что звучит внутри|{n} прикладывает ухо к коре. Внутри поднимается вода, медленно, как двести лет назад.|Дерево не молчит. Оно говорит шёпотом.
+Проигрыватель|В дупле стоит проигрыватель. Игла обходит пластинку круг за кругом, как будто читает ствол.|Пластинка — это дерево, которое помнит одну песню.
+Недостающая нота|В песне не хватает ноты. Её ищут повсюду. Вела её знает и стесняется сказать.|Мне казалось, у меня она прозвучит плохо.
+Петь со страхом|Вела поёт и дрожит. Нота выходит кривая, и именно она и нужна.|Было страшно, и она спела. Не «но». «И».
+Публика|Выходят сверчки, лягушки, сова. Никто не хлопает: все отвечают.|Записываю: песня — это место, где помещаются многие.
+Темнота|Свет гаснет разом. Вела дрожит, вдыхает и зажигается. Это единственный огонёк, и его хватает.|Страх не прошёл. Прошло одиночество.
+Новый побег|Поющая ветка пускает новый лист. Вдалеке слышно другое: щёлканье ножниц.|А вот это не музыка. Пойдём.
+Не трогать|Здесь всё бурлит. На табличке написано «Не трогать». Поздно: {n} уже всё потрогал.|Табличка опоздала.
+Из чего я сделан|Углерод, вода, немного железа. То же, что в луло, фрукте из Анд, что в Миге и в тебе, но в другом порядке.|Так луло мне родственник? Прости, луло.
+Первая попытка|Они хотят разбудить ветку смесью. Выходит зелёный дым и запах носка.|Попытка первая: теперь знаем, что не то.
+Девятая попытка|Каждая ошибка закрывает ложный путь. К девятой уже почти видно верный.|Мы ошибаемся всё лучше и лучше.
+Колба|Кто-то оставил колбу с запиской: «Взорвётся — запиши. Не взорвётся — тоже запиши».|Наконец-то серьёзный человек.
+Чего не видно|Почти весь вес дерева когда-то был газом, которого никто не видел. {n} дует себе на ладонь — проверить.|Значит, дышать — это давать друг другу взаймы.
+Соседки|Мига знакомит с двоюродными сёстрами: они живут внутри цекропии. Она даёт им дом и еду, они её защищают.|Это не любовь. Ну. Смотря как измерять.
+Вопрос Велы|Вела спрашивает, что будет, если ветка не проснётся. {n} долго думает и садится рядом.|Спасибо за то, что без выдуманных ответов.
+Реакция|Смесь греют все ладони вместе. Капля падает на ветку. Ничего не происходит. А потом происходит всё.|Взорвалось вверх! Цветами!
+Чистый срез|Среди новых листьев есть свежий срез, сделанный бережно.|Кто так режет, тот не ненавидит Дерево. Это тревожит меня сильнее.
+Ветка колёс|Долина в кольце гор, и город карабкается по их склонам. Все куда-то едут.|А где это — «куда-то»?
+Учиться падать|{n} едет на велосипеде. Падает вправо, влево и, для разнообразия, вперёд.|Земля всегда обо мне помнит.
+Манго с солью|Один сеньор угощает их манго. Ничего не спрашивает. Говорит «идите осторожно», и этого достаточно.|Обо мне позаботился тот, кто не знает моего имени.
+Час пик|Пять поездов, тысяча спешащих. {n} теряет Мигу среди стольких ботинок.|Я внизу! Как и всю жизнь!
+Поезд|Они находят маленький поезд, которым никто не пользовался. Он трогается, и вся ветка хрустит, будто потягивается.|Дорога, по которой никто не ходит, стирается. Вот в чём беда Дерева.
+Гонка|Бегун бросает им вызов. {n} впереди, видит цветок на тротуаре и тормозит.|Гонку я проиграл, а цветок выиграл. Один — один.
+Подъём|Холм никак не кончается. Они считают деревья вместо шагов, и он становится короче.|Отсюда огни внизу похожи на мою семью.
+Поздно|На станцию они приходят поздно. Там Грис убирает свои ножницы.|Добрый вечер. Я не режу то, что живёт. Я режу то, что тянет вниз.
+Что сказал Грис|Он говорит, что Дерево слишком выросло и скоро расколется. {n} не знает, верить ли ему.|Заботиться — это ещё и решать. Придёт и твой черёд.
+Прибыть|Ветка колёс снова движется, без спешки. {n} смотрит не на карту. {n} смотрит на тебя.|С тобой неважно, далеко ли ещё.
+Вторник|На ветке хаоса по вторникам дождь идёт вверх. Сегодня вторник.|Моя карта говорит «не знаю». Раньше она так не говорила.
+Пропусти ход|Удачу здесь раздают карты. {n} вытягивает «Пропусти ход» и решает перекусить.|Карта мне досталась так себе. Зато полдник отличный.
+Новые правила|Правила меняются каждую минуту. Кто громче кричит, тот думает, что выигрывает.|А давайте играть так, чтобы никто не выиграл?
+Остро|{n} спорит, что перчик не острый. Острый. Хаос смеётся; {n} тоже, сквозь слёзы.|Это мой выбор! Я сам!
+Тасовать|Всем раздали одинаковые карты. Идеально и ужасно скучно. Кто-то тасует колоду, и смех возвращается.|Честная — это колода. А весело — не знать.
+Вина|Ломается мост. {n} думает: это потому, что хотелось, чтобы что-нибудь случилось. Нет, не поэтому.|Если две вещи случились вместе, это не значит, что одна привела другую.
+Две мысли|{n} хочет остаться и хочет уйти, одновременно. Оказывается, помещается и то и другое.|Я не запутался. Я целый и спорю.
+Лиловый дождь|Идёт дождь из цветов жакаранды. Никто этого не планировал. Никто бы так хорошо и не спланировал.|Иногда хаос попадает в точку.
+Кривая корона|Хаос предлагает им править. {n} примеряет корону: сидит криво и давит.|С этой штукой не посмотреть вверх.
+Половина пути|Ветка хаоса зеленеет, кривая и довольная. Мига дважды пересчитывает кольца.|Пятьдесят. Я не верила, что дойдём. Молчала из вежливости.
+Ветка ремёсел|Кисти, иголки, часы без крышки. Всё наполовину готово, и пахнет хорошо.|А где учат начинать?
+Лоскутки|Портниха шьёт из остатков. Говорит, лоскутное одеяло — это куча прощаний, которые греют.|Хочу такое, где есть кусочек сегодня.
+Три конца|{n} вяжет шарф. У него получается три конца. Все клянутся, что так и носят.|Я живу в третьем конце. Там тепло.
+Вдоль волокон|Столяр потерял палец, но не терпение. Учит шлифовать: вдоль волокон, никогда не поперёк.|Как причёсывать того, кто сердится.
+Портрет|{n} рисует Велу. Выходит жёлтое пятно. Вела плачет, и не потому, что некрасиво.|Вот так я себя чувствую внутри. Как ты догадался?
+Для чего это нужно?|Счетовод спрашивает, для чего нужна каждая вещь. Никто не отвечает. Ребёнок рисует ему усы.|Пригодилось.
+Пуговица|У куклы не хватает глаза. {n} пришивает пуговицу. Стало по-другому, и держится.|Починенное — не то же, что новое. Это больше.
+Две недели в году|Вишня цветёт две недели в году. Остальное время она над этим работает.|Я тоже цвету. Просто пока не видно.
+Черновик|Грис входит в мастерскую. Долго смотрит на неудачный рисунок. И не режет его.|Я тоже создавал вещи. Пока не научился их отнимать.
+Подпись|Ветка ремёсел снова зеленеет. {n} подписывает шарф отпечатком.|Сделано плохо, и сделал это я. Мне нравится и то и другое.
+Холод|Ветер гасит краски. {n} теряет три листика и бежит приклеивать их обратно.|Я заканчиваюсь!
+Руана|Сеньора одалживает им руану, большую шерстяную накидку. «Вернёте, когда выйдет солнце», — говорит она и не спрашивает когда.|Здесь внутри поместимся все. Даже сеньора.
+Беречь|Зимой деревья не умирают: они берегут. Отпускают лист, чтобы спасти ветку.|Отпускать — это стратегия. Доказано.
+Суп|Есть три картофелины и пять ртов. Супа выходит на семерых.|У меня не сходится счёт. Добавки, пожалуйста.
+Серые дни|{n} не хочет играть. Ничего не болит. Ты садишься рядом и не говоришь «взбодрись».|Спасибо, что не включаешь мне свет прямо в лицо.
+Плохая шутка|Мига рассказывает шутку. Ужасную. {n} чуть-чуть смеётся, впервые за три дня.|У меня есть ещё сорок. Это угроза.
+Самая длинная ночь|Это самая длинная ночь в году. Вела подсчитывает: с завтрашнего дня света будет понемногу больше.|Понемногу. С этого и начну.
+Араукария|Араукария не сбрасывает листьев: она держится стоя. Не лучше и не хуже. По-своему.|Одни плачут, а другие моют посуду.
+Под снегом|{n} копает. Под снегом земля не такая холодная и полна проснувшихся корней.|Она работала! А ей никто не верил.
+Оттепель|Падает первая капля. Спящая ветка зевает. На макушке показалась зелёная почка: {n} снова растёт.|Я не стал прежним. Я просто снова стал.
+Срез|Там, где шла тропа, теперь воздух. Грис срезал ветку целиком.|Вы опоздали. Я тоже.
+Ярость|{n} кричит, пока не пропадает голос. Ты не просишь успокоиться.|Я пока не хочу это понимать!
+Что там было|Мига читает вслух всё, что жило на той ветке. На это уходит целая ночь.|Сорок гнёзд. Качели. Пекарня.
+Шрам|Дерево не залечивает раны: оно закрывает их внутри и растёт вокруг. След остаётся в глубине.|Значит, это не стирается. Это обнимают.
+Ножницы|Грис кладёт ножницы на землю. Руки у него дрожат. Его дом был на этой ветке.|Она болела. Она упала бы на остальные. Никто больше не захотел этого делать.
+Половина|{n} не говорит «ничего страшного», потому что это не так. И отдаёт Грису половину своего полдника.|У меня ещё не прошло. Но ты голодный.
+Ива|Под ивой каждый произносит имя, по которому скучает. Ветер не уносит ни одного.|Я думал, сказать больнее, чем молчать. А всё наоборот.
+Семена с крыльями|Упавшая ветка хранила семена с крыльями. {n} отпускает их по одному. Они кружатся, чтобы улететь дальше.|Ветки больше нет, а смотри, как она путешествует!
+Грис учится|{n} учит Гриса сеять. Ему трудно: нужно раскрыть ладонь.|Столько лет я её сжимал. Не знал, что она годится для этого.
+Край|Из среза пробивается росток, маленький и упрямый. Тропа продолжается, но вниз: к корню.|Карта кончилась. Дальше рисую я.
+Внизу|Внизу нет неба: есть потолок из земли. Вела идёт первой. Её никто не просил.|Мне страшно. Идите за мной.
+Дон Лишайник|Кто-то говорит двумя голосами. Это гриб и водоросль, которые давным-давно решили быть одним.|Я Лишайник. Мы Лишайник. Долго объяснять.
+Сеть|Корни соприкасаются через тончайшие нити гриба. По ним идут вода, сахар и, как говорят некоторые, новости.|Кое-кто тут преувеличивает. Но что-то там идёт. Это точно.
+Маски|Каждый находит маску из коры. Маска, которую нашёл {n}, точь-в-точь его лицо.|Я проверил. Я — это я с обеих сторон.
+Спокойной ночи, улитка|В камне лежит улитка, которой сто миллионов лет. {n} желает ей спокойной ночи.|Ничто не пропадает. Просто меняет почерк.
+Кто посадил Дерево?|{n} наконец спрашивает. Лишайник смеётся одним голосом и плачет другим.|Его посадили не однажды. Его сажают каждый день.
+Янтарь|Внутри янтаря картинка: ладони, которые принимают семечко. Это твои ладони.|Я ждал тебя ещё до того, как упал.
+Тайна|Дерево сохнет не от старости. История, о которой никто не заботится, становится мёртвой древесиной.|Меня не нужно спасать. Мне нужна компания.
+Медленно|Улитка провожает их часть пути. Они идут втрое дольше и видят втрое больше.|Спешка ещё не вырастила ни одного дерева.
+Кто ты есть|Корень говорит прямо: {n} не просто ещё одно семечко. Это семечко следующего дерева.|Любое бесконечное дерево когда-то помещалось в ладони.
+Считать звёзды|На подъёме все молчат. {n} считает звёзды, а когда устаёт, считает их в обратную сторону.|Если я пущу корни, я навсегда останусь на месте?
+Вела отвечает|Вела думает. Фонарь никуда не ездит, говорит она, но посмотри, скольких он провожает домой.|Остаться — не значит погаснуть.
+Подарки на всякий случай|Все приходят с подарками. {n} не понимает, почему с ним говорят как на прощание.|Я не плачу. Я муравей. Это пыль.
+Ужин|Они ужинают четыре часа. Никто не вспомнит, что ели. Все запомнят смех.|Давно мне никто не занимал место за столом.
+Место|Мига находит место. Не самое высокое и не самое красивое. Там, где дерево нужно.|Я измерила три раза. Вот здесь, в самой середине жизни.
+Страх и цветы|{n} боится. А цветы всё равно распускаются. Оказывается, они не ждут своей очереди.|Можно быть готовым и дрожать?
+Вопрос|{n} долго смотрит на тебя. И не спрашивает, будешь ли ты помнить.|А о тебе кто заботится?
+Дерево наклоняется|Дерево опускает ветку, чтобы увидеть, какой он вблизи, этот {n}. Все листья разом замолкают.|Кто-то заботился о тебе, не зная всего, чем ты был. Так это и делается.
+Ночь накануне|Все спят вместе в гнезде. Мига храпит. Вела оставляет маленький огонёк.|Побудь, пока я не усну. И потом тоже.
+Следующее дерево|{n} не пускает корни: {n} сажает семечко, которое с первого дня хранилось в груди. Оно прорастает. И {n} по-прежнему рядом с тобой, с сотней колец и всё тем же зубом.|Дерево никогда не перестаёт быть семечком. Оно носит его внутри. Что будем делать завтра?
 @decisiones
-Ir de una, a ver qué hay|Preguntarle a Miga primero
-Seguir el sonido de las tijeras|Quedarse una noche más cantando
-Guardar una muestra del corte|Taparlo con una hoja
-Dejar que Gris se vaya|Invitar a Gris a viajar
-Celebrar con todos|Estudiar el mapa
-Regalar la bufanda|Enseñar a tejerla
-Devolver la ruana doblada|Abrazar a la señora
-Bajar primero|Bajar de la mano
-Hacer mil preguntas|Escuchar en silencio
-Dar el primer salto|Regarla despacio
+Пойти сразу и посмотреть|Сначала спросить Мигу
+Идти на звук ножниц|Остаться петь ещё на одну ночь
+Сохранить образец среза|Прикрыть его листом
+Отпустить Гриса|Позвать Гриса с собой
+Отпраздновать со всеми|Изучить карту
+Подарить шарф|Научить его вязать
+Вернуть сложенную руану|Обнять сеньору
+Спуститься первыми|Спуститься за руку
+Задать тысячу вопросов|Слушать молча
+Прыгнуть первыми|Полить его не спеша
 @finales
-El árbol nuevo crece lleno de puertas. {n} no sabe qué hay detrás de ninguna, y le parece perfecto.
-El árbol nuevo crece hacia el lado del viento. {n} se ríe: a quién habrá salido.
-El árbol nuevo crece despacio y parejo. Bajo su sombra nadie tiene afán.
-El árbol nuevo crece ancho, con ramas bajas, para que cualquiera pueda subirse. {n} lo quería así.
+Новое дерево растёт, и в нём полно дверей. {n} не знает, что за ними, и считает, что это прекрасно.
+Новое дерево растёт навстречу ветру. {n} смеётся: и в кого оно такое?
+Новое дерево растёт медленно и ровно. В его тени никто не спешит.
+Новое дерево растёт широким, с низкими ветками, чтобы каждый мог забраться. {n} так и хотел.
 @regalos
-Mora
-Pañuelo rojo
-Piel de musgo
-Gorro de dormir
-El libro enorme
-Tomate
-Su propia cáscara
-Morral de viaje
-Ojos de estrella
-Estilo acuarela
-Audífonos
-Maíz
-Copa de guayacán
-Cascabel
-El tocadiscos
-Piel de ondas
-Gafas redondas
-Ojos soñadores
-Alas de luciérnaga
-Estilo neón
-Gafas de laboratorio
-Lulo
-Piel de cristal
-Sombrero embudo
-El matraz
-Átomo de bolsillo
-Copa de yarumo
-Ojos de espiral
-Tanques de burbujas
-Estilo grabado
-Silbato
-Casco
-Mango
-Piel de rayas
-El tren
-Visor de carrera
-Copa de arce
-Capa
-Gorra con hélice
-Estilo riso
-Sombrero de copa
-Antifaz
-Piel de rombos
-Ají
-Las cartas
-Corbatín
-Ojos disparejos
-Copa de jacaranda
-Corona torcida
-Estilo negro
-Boina
-Piel de retazos
-Bufanda de tres puntas
-Calabaza
-El caballete
-Bigote pintado
-Ojos de botón
-Copa de cerezo
-Carcaj de pinceles
-Estilo crayón
-Gorro de lana
-Ruana
-Piel de escarcha
-Papa
-La estufa
-Nariz roja
-Ojos de luna
-Copa de araucaria
-Cobija enrollada
-Estilo píxel
-Piel de lunares
-Medallón
-Flor en la oreja
-Piel de cicatriz dorada
-Las tijeras de Gris
-Fríjol
-Copa de sauce
-Alas de sámara
-Ojos hondos
-Estilo vitral
-Farol
-Piel de micelio
-Sombrero de hongo
-Máscara de corteza
-El fósil
-Amuleto en espiral
-Ojos de ámbar
-Copa de baobab
-Caparazón
-Estilo manuscrito
-Piel de galaxia
-Pecas de luz
-El mapa de Miga
-Granada
-El brote
-Guirnalda
-Ojos infinitos
-Copa infinita
-Uchuva
-Corona de anillos
+Ежевика
+Красный платок
+Кожица из мха
+Ночной колпак
+Огромная книга
+Помидор
+Своя скорлупка
+Дорожный рюкзак
+Глаза-звёзды
+Стиль «Акварель»
+Наушники
+Кукуруза
+Крона гуаякана
+Бубенчик
+Проигрыватель
+Волнистая кожица
+Круглые очки
+Мечтательные глаза
+Крылья светлячка
+Стиль «Неон»
+Лабораторные очки
+Луло
+Хрустальная кожица
+Шляпа-воронка
+Колба
+Карманный атом
+Крона цекропии
+Глаза-спирали
+Баллоны с пузырьками
+Стиль «Гравюра»
+Свисток
+Шлем
+Манго
+Полосатая кожица
+Поезд
+Гоночный козырёк
+Крона клёна
+Плащ
+Кепка с пропеллером
+Стиль «Ризо»
+Цилиндр
+Полумаска
+Кожица в ромбах
+Острый перчик
+Карты
+Галстук-бабочка
+Разные глаза
+Крона жакаранды
+Кривая корона
+Стиль «Нуар»
+Берет
+Лоскутная кожица
+Шарф с тремя концами
+Тыква
+Мольберт
+Нарисованные усы
+Глаза-пуговицы
+Крона вишни
+Колчан с кистями
+Стиль «Мелок»
+Шерстяная шапка
+Руана
+Кожица из инея
+Картошка
+Печка
+Красный нос
+Лунные глаза
+Крона араукарии
+Свёрнутое одеяло
+Стиль «Пиксель»
+Кожица в горошек
+Медальон
+Цветок за ухом
+Кожица с золотым шрамом
+Ножницы Гриса
+Фасоль
+Крона ивы
+Крылья крылатки
+Глубокие глаза
+Стиль «Витраж»
+Фонарь
+Кожица из мицелия
+Шляпка гриба
+Маска из коры
+Окаменелость
+Амулет-спираль
+Янтарные глаза
+Крона баобаба
+Домик улитки
+Стиль «Рукопись»
+Кожица-галактика
+Веснушки из света
+Карта Миги
+Гранат
+Росток
+Гирлянда
+Бесконечные глаза
+Бесконечная крона
+Физалис
+Корона из колец
 @lugares
-Un puente de piedra, con neblina hasta las rodillas.
-Un mercado que está cerrando.
-La orilla de un río que suena a conversación.
-Un parque con un columpio que se mueve solo.
-Una loma desde donde se ve todo el valle.
-Una estación de tren a medianoche.
-Un bosque de yarumos plateados.
-Una calle recién llovida, con el cielo en los charcos.
+Каменный мост, туман по колено.
+Рынок, который закрывается.
+Берег реки, шумящей как разговор.
+Парк с качелями, которые качаются сами.
+Холм, с которого видно всю долину.
+Железнодорожная станция в полночь.
+Роща серебристых цекропий.
+Улица после дождя, с небом в лужах.
 @paseos
-Un niño vende piedras «mágicas» que recogió ahí mismo.|Comprarle una|Contarle de qué están hechas|{n} guarda la piedra toda la semana. Magia no hace. Pero el niño volvió a su casa saltando.|Le cuenta que esa raya blanca es cuarzo y tardó millones de años. Ahora el niño cobra el doble.
-Dos pájaros pelean por el mismo sitio.|Buscarle otro a uno|Esperar a que se arreglen|Encuentra uno mejor. Ahora pelean por ese. Algo aprendió {n} sobre los pájaros, y quizá sobre ayudar.|Media hora después duermen juntos. No todo pleito necesita juez.
-Hay una billetera en el suelo, con dinero y la foto de un perro.|Llevarla a la dirección|Dejarla con alguien de la zona|Abre la puerta el perro de la foto. El dueño llora por la foto, no por el dinero.|La señora de la esquina la guarda. Por la tarde ya no está, y hay un «gracias» pegado en la pared.
-Alguien llora en una banca.|Sentarse al lado|Preguntar qué pasó|No hablan en diez minutos. Al irse, dice: «Justo eso necesitaba».|«Nada», responde. Y después lo cuenta todo.
-Hay dos caminos: un atajo oscuro y uno largo con faroles.|El atajo|El largo|Era oscuro y corto, y había un gato que también tenía miedo. Cruzaron juntos.|Tardan el doble. Ven tres lunas: una en el cielo y dos en los charcos.
-Una planta crece en una grieta del cemento.|Trasplantarla|Dejarla ahí|Tarda en acostumbrarse. A la semana saca una hoja nueva y parece otra.|Cada día hay más grieta y más planta. Va ganando ella.
-Un amigo dice algo que no es cierto, y todos le creen.|Corregirlo delante de todos|Decírselo aparte|{n} tenía razón, y el amigo no habló en toda la tarde. Tener razón no alcanzó.|«¿En serio?», pregunta. Al rato, él mismo lo aclara delante de todos.
-Queda un solo pastel y son dos.|Partirlo|Dárselo al otro|Uno parte y el otro escoge. Nunca se ha visto un corte tan exacto.|El otro se come la mitad y guarda el resto para {n}. Pasa más de lo que se cree.
-Un viejo cuenta la misma historia por tercera vez.|Oírla otra vez|Preguntarle algo nuevo|Esta vez sale un detalle que nunca había contado: el nombre de ella.|«Eso nunca me lo habían preguntado», dice. Y empieza otra historia.
-El viento arrastra una cometa rota.|Arreglarla|Dejarla ir|Con dos palitos y una bolsa vuelve a volar, un poco de lado, como quien cojea y baila.|Se va dando vueltas hasta la curva. A lo mejor allá hay alguien que sabe arreglar cometas.
-{n} rompe sin querer una maceta ajena.|Tocar la puerta y decirlo|Dejar una nota y otra maceta|«Era horrible», dice la dueña. «Gracias». Y le regala un gajo de la planta.|Al día siguiente hay otra nota: «No hacía falta. Pero qué bonita».
-Hay un concurso de saltos, y {n} va de último.|Seguir hasta el final|Animar a los demás|Llega de último y levanta los brazos. Alguien del público también los levanta.|Grita tan fuerte los nombres de todos que le dan el premio a la mejor barra.
+Ребёнок продаёт «волшебные» камни, собранные тут же.|Купить один|Рассказать, из чего они|{n} хранит камень всю неделю. Чудес он не творит. Зато ребёнок ушёл домой вприпрыжку.|{n} рассказывает, что белая полоска — это кварц и росла она миллионы лет. Теперь ребёнок просит вдвое больше.
+Две птицы дерутся за одно место.|Найти другое для одной|Подождать, пока помирятся|{n} находит место получше. Теперь дерутся за него. Урок о птицах, а может, и о помощи.|Через полчаса спят рядышком. Не каждой ссоре нужен судья.
+На земле лежит кошелёк, в нём деньги и фото собаки.|Отнести по адресу|Оставить кому-то из местных|Дверь открывает собака с фотографии. Хозяин плачет из-за фото, а не из-за денег.|Его берёт на хранение сеньора с угла. К вечеру его уже нет, а на стене приклеено «спасибо».
+Кто-то плачет на скамейке.|Сесть рядом|Спросить, что случилось|Десять минут молчат. А уходя, слышат: «Именно это мне и было нужно».|«Ничего», — звучит в ответ. А потом рассказывается всё.
+Есть два пути: тёмный короткий и длинный с фонарями.|Короткий|Длинный|Было темно и недолго, а ещё там был кот, которому тоже было страшно. Прошли вместе.|Идут вдвое дольше. Видят три луны: одну в небе и две в лужах.
+В трещине бетона растёт растение.|Пересадить|Оставить как есть|Привыкает оно не сразу. Через неделю выпускает новый лист, и его не узнать.|С каждым днём больше трещины и больше растения. Побеждает оно.
+Друг говорит неправду, и все ему верят.|Поправить при всех|Сказать ему наедине|{n} был прав, а друг молчал до самого вечера. Быть правым оказалось мало.|«Правда?» — спрашивает он. И чуть позже сам всё объясняет при всех.
+Осталось одно пирожное, а их двое.|Разделить|Отдать другому|Один режет, другой выбирает. Такого ровного разреза ещё не видели.|Другой съедает половину и бережёт остальное: пусть и {n} попробует. Так бывает чаще, чем кажется.
+Старик в третий раз рассказывает ту же историю.|Послушать ещё раз|Спросить о чём-то новом|На этот раз всплывает подробность, о которой он никогда не говорил: её имя.|«Об этом меня ещё никто не спрашивал», — говорит он. И начинает другую историю.
+Ветер тащит сломанного воздушного змея.|Починить|Отпустить|Две палочки и пакет, и он снова летит, немного боком, будто хромает и танцует.|Он улетает, кружась, за поворот. Может, там есть кто-то, кто умеет чинить змеев.
+{n} нечаянно разбивает чужой цветочный горшок.|Постучать и признаться|Оставить записку и новый горшок|«Он был ужасный, — говорит хозяйка. — Спасибо». И дарит отросток от растения.|На следующий день там другая записка: «Не стоило. Но какой красивый».
+Идёт конкурс по прыжкам, и {n} на последнем месте.|Прыгать до конца|Болеть за остальных|{n} приходит последним и поднимает руки. Кто-то в публике тоже их поднимает.|{n} так громко кричит все имена, что получает приз как лучший болельщик.
 @reflexiones
-Cuidar es poner atención dos veces.
-Nadie ve entero su propio árbol.
-Lo pequeño, repetido, se vuelve bosque.
-Se puede no saber y hacer el bien.
-El camino se acuerda de quien lo camina.
-A veces ayudar es no estorbar.
-Lo contrario del miedo no es el valor. Es la compañía.
-Crecer es cambiarles el tamaño a las preguntas.
+Заботиться — значит быть внимательным дважды.
+Никто не видит своё дерево целиком.
+Малое, если его повторять, становится лесом.
+Можно не знать и всё-таки делать добро.
+Дорога помнит тех, кто по ней идёт.
+Иногда помочь — это не мешать.
+Противоположность страха — не смелость. Это когда ты не один.
+Расти — значит менять размер вопросов.
 @saberes
-El ocobo suele botar las hojas antes de florecer: por eso se ve todo rosado.
-Donde hay estaciones, cada anillo suele ser un año. En el trópico, muchos árboles no los marcan claro.
-Casi toda la madera sale del aire: el árbol la arma con dióxido de carbono y agua.
-El yarumo tiene el tronco hueco. Ahí viven hormigas que lo defienden a cambio de casa y comida.
-Un liquen no es una planta: es un hongo que vive junto con un alga o con cianobacterias.
-En Utah hay un bosque de álamos llamado Pando que es un solo ser vivo, unido por la raíz.
-En Israel brotó una palma datilera de una semilla de unos dos mil años.
-La sámara del arce gira al caer, como un helicóptero. Así cae despacio y el viento la lleva más lejos.
-El corazón del tronco es madera muerta, y aun así ayuda a sostener al árbol vivo.
-Los árboles no curan una herida: la encierran con madera nueva.
-En otoño, algunas hojas se ponen rojas porque pierden clorofila y fabrican otro pigmento.
-Un baobab grande puede guardar miles de litros de agua en el tronco.
-Las ardillas olvidan parte de las nueces que entierran. De ahí nacen árboles.
-La familia de las araucarias ya existía en tiempos de los dinosaurios.
-La jacaranda es de Sudamérica y hoy pinta de morado ciudades de varios continentes.
-Hay un pino en California que tiene más de 4.800 años.
+Окобо обычно сбрасывает листья перед цветением: поэтому он стоит весь розовый.
+Там, где есть времена года, каждое кольцо обычно равно году. В тропиках у многих деревьев они видны нечётко.
+Почти вся древесина берётся из воздуха: дерево строит её из углекислого газа и воды.
+У цекропии полый ствол. В нём живут муравьи, которые защищают её за дом и еду.
+Лишайник — не растение: это гриб, который живёт вместе с водорослью или цианобактериями.
+В штате Юта есть осиновая роща Пандо: это одно живое существо с общим корнем.
+В Израиле финиковая пальма проросла из семени, которому около двух тысяч лет.
+Крылатка клёна вращается в падении, как вертолёт. Так она падает медленно, и ветер уносит её дальше.
+Сердцевина ствола — мёртвая древесина, и всё же она помогает держать живое дерево.
+Деревья не залечивают рану: они закрывают её новой древесиной.
+Осенью некоторые листья краснеют: они теряют хлорофилл и вырабатывают другой пигмент.
+Большой баобаб может хранить в стволе тысячи литров воды.
+Белки забывают часть закопанных орехов. Из них вырастают деревья.
+Семейство араукариевых существовало уже во времена динозавров.
+Жакаранда родом из Южной Америки, а теперь красит в лиловый города на нескольких континентах.
+В Калифорнии есть сосна, которой больше 4800 лет.
 @frases
-Me suena la barriga. Dice tu nombre.
-¿Hay algo de comer? Pregunta un amigo. Soy yo.
-Huelo a aventura. Mucho.
-Creo que algo me está creciendo encima.
-Se me están cayendo los ojos.
-¿El sueño también tiene sueño?
-Hoy tengo el día un poco gris.
-¿Me haces compañía?
-Una nube me saludó.
-Estoy pensando en nada. Es difícil.
-Me gusta cuando no pasa nada contigo.
-¿Oíste? Fue el viento, haciéndose el importante.
-¿Por qué el agua no tiene esquinas?
-¿Y si vamos a ver qué hay detrás de lo que hay detrás?
-Hoy me asusté tres veces y gané cuatro.
-Si hay que saltar, saltamos.
-Respira. Yo te espero.
-No hay afán. Las hojas nunca llegan tarde.
-¿Ya comiste tú?
-Te guardé el pedacito más bonito.
-Ya no me cabe ni una pepita.
-¿Y ahora? Ahora todo.
-Siento un anillo nuevo. Hace cosquillas.
-Todavía no. Falta un poquito.
-¡Volviste! Te conté todos los minutos. Me perdí en el siete.
-Hola. ¿Tú eres mi quién?
+У меня урчит в животе. Он говорит твоё имя.
+Есть что-нибудь поесть? Друг спрашивает. Друг — это я.
+От меня пахнет приключениями. Сильно.
+Кажется, на мне что-то растёт.
+У меня закрываются глаза.
+А сну тоже хочется спать?
+Сегодня день у меня немного серый.
+Посидишь со мной?
+Со мной поздоровалось облако.
+Я думаю ни о чём. Это трудно.
+Мне нравится, когда с тобой ничего не происходит.
+Слышишь? Это ветер важничает.
+Почему у воды нет углов?
+А пойдём посмотрим, что там за тем, что там дальше?
+Сегодня я три раза испугался и четыре раза победил.
+Надо прыгать — значит, прыгаем.
+Дыши. Я подожду.
+Спешить некуда. Листья никогда не опаздывают.
+А у тебя сегодня был обед?
+Я сберёг тебе самый красивый кусочек.
+В меня больше не влезет ни косточки.
+А теперь? Теперь — всё.
+Чувствую новое кольцо. Щекотно.
+Ещё нет. Осталось чуть-чуть.
+Это снова ты! Я считал все минуты. Сбился на седьмой.
+Привет. Ты мой кто?
 @gritos
-¡BOING!
-¡ÑAM!
-¡SPLASH!
-¡YUJU!
-¡PICA!
+БОИНГ!
+НЯМ!
+ПЛЮХ!
+УРА!
+ЖЖЁТ!

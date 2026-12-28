@@ -1,475 +1,475 @@
 @ui
-lema=la semilla del Árbol Infinito
-intro=Del Árbol Infinito se soltó una semilla. Cayó en tus manos.
-vuelve={n} te estaba esperando.
-empezar=Recibirla
-seguir=Seguir
-volver=Volver
-salir=Salir
-cerrar=Cerrar
-sunombre=Su nombre
-nivel=Anillo
-hojas=hojas
-crecer=¡Crecer!
-listo=Todo listo. {n} puede crecer.
-cuento=Cuento
-ajustes=Ajustes
-foto=Foto
-lejos=Ver toda la rama
-hambre=Hambre
-limpio=Limpieza
-energia=Energía
-animo=Ánimo
-nido=Nido
-cocina=Cocina
-poza=Poza
-hamaca=Hamaca
-huerta=Huerta
-taller=Taller
-claro=Claro
-camino=Camino
-verla={n} está en: {z}. Se ve {a}.
-g_calma=en calma
-g_feliz=feliz
-g_risa=muerto de risa
-g_triste=triste
-g_sueno=con sueño
-g_duerme=dormido
-cosquillas=Cosquillas
-cantar=Cantar
-saberes=Saberes
-jabon=Jabón
-agua=Agua
-ahoraagua=Ya tiene espuma. Ahora, agua.
-dormir=Dormir
-despertar=Despertar
-sembrar=Sembrar
-regar=Regar
-cosechar=Cosechar
-minutos={x} min
-ropa=Ropa
-cuerpo=Cuerpo
-estilos=Estilos
-casa=Casa
-pasear=Pasear
-paseo=Paseo
-jugar=Jugar
-otravez=Otra vez
-record=Récord
-nuevorecord=¡Récord nuevo!
-calma=Modo tranquilo
-j_cosecha=Cosecha
-j_rama=Rama arriba
-j_eco=Eco
-j_savia=Savia
-j_vuelo=Sámara
-j_bosque=Bosque
-ji_cosecha=Atrapa la fruta. Si sigues el pedido de arriba, vale más. Las piedras no se comen.
-ji_rama=Toca izquierda o derecha para trepar. Las ramas secas se esquivan.
-ji_eco=Oye la melodía y repítela. Cada vez crece una nota.
-ji_savia=Gira los pedazos hasta que la savia llegue a todas las flores. Sin afán.
-ji_vuelo=Mantén el dedo para subir, suelta para bajar. Recoge las luces.
-ji_bosque=Junta tres iguales y se vuelven algo mayor. El bosque se acaba cuando no cabe nada más.
-t_mimar=Mímala {x} veces
-t_comer=Dale de comer ({x})
-t_banar=Dale un baño completo
-t_dormir=Que duerma bien
-t_jugar=Jueguen en el Claro ({x})
-t_sembrar=Siembra en la huerta ({x})
-t_cosechar=Cosecha ({x})
-t_vestir=Cámbiale algo en el Taller
-t_pasear=Salgan a pasear
-t_cantar=Canten juntos en el Nido
-t_foto=Tómale una foto
-t_decorar=Cambia algo de la casa
-t_record={j}: llega a {x}
-baul=El Taller
-s_crear=Forma
-s_cabeza=Cabeza
-s_cara=Cara
-s_cuello=Cuello
-s_espalda=Espalda
-s_copa=Copa
-s_piel=Piel
-s_ojos=Ojos
-s_estilo=Estilo
-s_deco=Casa
-c_tono=Color
-c_sat=Intensidad
-c_luz=Claridad
-c_ancho=Ancho
-c_alto=Alto
-nada=Nada
-llega=Llega con el anillo {x}, «{c}». También puedes adelantarlo con hojas.
-faltan=Faltan {x} hojas. Se ganan jugando, paseando y creciendo.
-b_comida=Manzana
-b_copa=Ocobo
-b_piel=Lisa
-b_ojos=Nuez
-b_estilo=Tinta
-cuentop=Cada anillo guarda una página. Toca una para volver a leerla.
-regalo=Llega contigo
-ponerselo=Ponérselo
-p_m=Miga
-p_v=Vela
-p_l=Don Líquen
-p_g=Gris
-p_r=La Raíz
-saberesp=Cosas ciertas sobre los árboles. Cada seis anillos llega otra.
-cantarp=Toca una melodía. Cuando pares, {n} te la devuelve a su manera.
-tararear=Tararear
-micp=El micrófono solo oye el tono. Nada se graba ni sale de tu equipo.
-responde=¡Te respondió!
-oyendo=Te oye…
-nadaoi=No se oyó bien. Prueba más cerca.
-sinmic=El micrófono está apagado para esta página. Las teclas también cantan.
-idioma=Idioma
-a_musica=Música
-a_sonido=Sonidos
-a_vibra=Vibración
-paratodos=Para todas las personas
-a_letra=Tamaño de la letra
-a_contraste=Más contraste
-a_lectura=Letras más separadas
-a_quieto=Menos movimiento
-a_calma=Juegos tranquilos: sin perder ni correr
-a_zurda=Botones al otro lado
-a_boton=Jugar con un solo botón
-teclas=Teclado: 1 a 8 cambian de lugar, las flechas mueven, arriba mima, Esc cierra. Con un solo botón, el marco rosado recorre la pantalla y espacio escoge.
-todoabierto=Todo abierto
-todoabiertop=En esta versión todo está abierto desde el primer día. Si prefieres descubrirlo, gánalo jugando.
-a_ganar=Quiero ganarlo jugando
-saltar=Saltar este anillo
-abrirtodo=Abrirlo todo
-abrirtodop=Una sola vez: sin anuncios y con todo abierto para siempre. Jugando también se consigue todo.
-restaurar=Ya lo compré
-partida=Tu partida
-partidap=Vive solo en este equipo. Cópiala para llevarla a otro.
-copiar=Copiar partida
-copiado=Copiada
-traer=Traer partida
-pegar=Pega aquí tu partida
-nosirve=Ese texto no es una partida. Cópialo completo e intenta otra vez.
-borrar=Empezar de nuevo
-seguro=Se borra todo lo que han vivido y no se puede deshacer.
-acerca=Acerca de
-creditos=Un juego de OneZero por Infinite Tree.
-privacidad=No pide cuenta ni datos. Lo que pasa aquí se queda en tu equipo.
-pagina=Página oficial
-descargar=Descargas
-donar=Donar
-gracias=Gracias. Ya es tuyo.
-anuncio=Anuncio
-hermano=Otra rama del mismo árbol.
-conocer=Conocerla
-sin3d=Este navegador no puede dibujar en 3D. Actualízalo o prueba con otro.
+lema=无限之树的种子
+intro=一粒种子从无限之树上脱落，掉进了你的手心。
+vuelve={n}一直在等你。
+empezar=收下它
+seguir=继续
+volver=返回
+salir=离开
+cerrar=关闭
+sunombre=它的名字
+nivel=年轮
+hojas=叶子
+crecer=长大！
+listo=都准备好了，{n}可以长大了。
+cuento=故事
+ajustes=设置
+foto=拍照
+lejos=看看整根树枝
+hambre=饱腹
+limpio=干净
+energia=精力
+animo=心情
+nido=小窝
+cocina=厨房
+poza=水塘
+hamaca=吊床
+huerta=菜园
+taller=工坊
+claro=空地
+camino=小路
+verla={n}在{z}，现在{a}。
+g_calma=很平静
+g_feliz=很开心
+g_risa=笑个不停
+g_triste=有点难过
+g_sueno=困了
+g_duerme=睡着了
+cosquillas=挠痒痒
+cantar=唱歌
+saberes=真知识
+jabon=肥皂
+agua=水
+ahoraagua=泡泡够多了，现在冲水吧。
+dormir=睡觉
+despertar=叫醒
+sembrar=种下
+regar=浇水
+cosechar=收获
+minutos={x}分钟
+ropa=服饰
+cuerpo=身体
+estilos=画风
+casa=家
+pasear=散步
+paseo=散步
+jugar=玩耍
+otravez=再来一次
+record=最佳
+nuevorecord=新纪录！
+calma=轻松模式
+j_cosecha=收获
+j_rama=向上爬
+j_eco=回声
+j_savia=树液
+j_vuelo=翅果
+j_bosque=森林
+ji_cosecha=接住水果。按上面的订单接，得分更高。石头不能吃。
+ji_rama=点左边或右边往上爬，躲开枯枝。
+ji_eco=听旋律，然后照着弹。每次多一个音。
+ji_savia=转动小块，让树液流到每一朵花。不着急。
+ji_vuelo=按住上升，松开下降。收集光点。
+ji_bosque=把三个相同的放在一起，会变成更大的东西。放不下时，森林就完成了。
+t_mimar=抚摸{x}次
+t_comer=喂东西吃（{x}）
+t_banar=好好洗个澡
+t_dormir=让它睡个好觉
+t_jugar=在空地上玩（{x}）
+t_sembrar=在菜园里种东西（{x}）
+t_cosechar=收获（{x}）
+t_vestir=在工坊换点什么
+t_pasear=出去散步
+t_cantar=在小窝里一起唱歌
+t_foto=拍一张照片
+t_decorar=给家里换点什么
+t_record={j}：达到{x}
+baul=工坊
+s_crear=形状
+s_cabeza=头部
+s_cara=脸部
+s_cuello=脖子
+s_espalda=背部
+s_copa=树冠
+s_piel=皮肤
+s_ojos=眼睛
+s_estilo=画风
+s_deco=家
+c_tono=颜色
+c_sat=浓度
+c_luz=亮度
+c_ancho=宽度
+c_alto=高度
+nada=无
+llega=随第{x}圈年轮“{c}”到来。你也可以用叶子提前得到它。
+faltan=还差{x}片叶子。玩耍、散步和长大都能得到。
+b_comida=苹果
+b_copa=奥科波
+b_piel=素色
+b_ojos=核桃
+b_estilo=墨水
+cuentop=每圈年轮都藏着一页。点一下就能重读。
+regalo=归你们了
+ponerselo=戴上看看
+p_m=米佳
+p_v=薇拉
+p_l=地衣老先生
+p_g=格里斯
+p_r=树根
+saberesp=关于树的真事。每六圈年轮会多一条。
+cantarp=弹一段旋律。你停下来后，{n}会用自己的方式回应。
+tararear=哼唱
+micp=麦克风只听音高。不会录音，也不会传出你的设备。
+responde=它回应你了！
+oyendo=正在听……
+nadaoi=没听清楚，靠近一点再试试。
+sinmic=本页面的麦克风已关闭。琴键也会唱歌。
+idioma=语言
+a_musica=音乐
+a_sonido=音效
+a_vibra=振动
+paratodos=为每个人
+a_letra=文字大小
+a_contraste=增强对比度
+a_lectura=加宽字距
+a_quieto=减少动画
+a_calma=轻松游戏：不会输，也不用赶
+a_zurda=按钮放到另一侧
+a_boton=只用一个按钮玩
+teclas=键盘：1到8切换地点，方向键移动，向上键抚摸，Esc关闭。单按钮模式下，粉色方框会在屏幕上移动，按空格键选择。
+todoabierto=全部开放
+todoabiertop=这个版本从第一天起就全部开放。如果你更想慢慢发现，可以边玩边获得。
+a_ganar=我想边玩边获得
+saltar=跳过这圈年轮
+abrirtodo=全部解锁
+abrirtodop=只需一次：没有广告，永久全部开放。只靠玩，也能得到一切。
+restaurar=我已购买
+partida=你的存档
+partidap=它只保存在这台设备上。复制后可以带到另一台设备。
+copiar=复制存档
+copiado=已复制
+traer=导入存档
+pegar=把存档粘贴到这里
+nosirve=这段文字不是存档。请完整复制后再试一次。
+borrar=重新开始
+seguro=你们一起经历的一切都会被删除，而且无法恢复。
+acerca=关于
+creditos=OneZero为Infinite Tree制作的游戏。
+privacidad=不需要账号，也不收集数据。这里发生的一切都留在你的设备上。
+pagina=官方页面
+descargar=下载
+donar=捐助
+gracias=谢谢。它是你的了。
+anuncio=广告
+hermano=同一棵树上的另一根枝。
+conocer=去看看
+sin3d=这个浏览器无法显示3D。请更新，或换一个试试。
 @ramas
-La semilla
-La rama que canta
-La rama de los elementos
-La rama de las ruedas
-La rama del caos
-La rama de los oficios
-La rama dormida
-La rama cortada
-La raíz
-El árbol siguiente
+种子
+会唱歌的树枝
+元素之枝
+车轮之枝
+混沌之枝
+手艺之枝
+沉睡的树枝
+被剪断的树枝
+树根
+下一棵树
 @historia
-Algo cae del cielo|Una semilla te cayó en las manos. Pesa poco. Está tibia, como si viniera corriendo.|¿Ya llegué? ¿O todavía me estoy cayendo?
-El primer bocado|{n} come media manzana, guarda la otra media y olvida dónde. Así nacen algunos bosques.|Tenía un hueco adentro. Y sonaba.
-Barro|Se ensucia por curiosidad. Tú limpias el barro; la curiosidad se queda.|El barro no es sucio. Es tierra que quiso venir.
-La primera noche|Nunca había visto irse la luz. Te pregunta si el sol se rompió.|Quédate hasta que me duerma. Después también.
-Un libro enorme|De otra rama cae un libro más grande que {n}. Lo abre al revés y se ríe igual.|Aquí dice que alguien estuvo triste y lo escribió bonito.
-Plantar es esperar|Entierra una pepita y se sienta a mirarla. Pasa un minuto. Pasa otro.|¿Y si le damos las gracias antes, por si acaso?
-La cáscara|Encuentra su cáscara rota. Se la pone de sombrero: de casa ya no le sirve.|Yo cabía aquí. Qué raro es acordarse.
-Miga, la cartógrafa|Llega una hormiga con un mapa más grande que ella. Dice que el Árbol Infinito tiene un problema.|Las ramas se están secando. Nadie las cuida. Yo solo tomo nota.
-Mi nombre|{n} practica su nombre frente al agua. El reflejo lo dice al mismo tiempo, y eso le parece buena compañía.|Si alguien sabe cómo me llamo, ya no estoy perdido.
-La primera decisión|Miga dobla el mapa. Hay un camino hacia la rama que canta. {n} te mira antes de dar el paso.|¿Vienes? No pregunto por miedo. Bueno, un poquito.
-El silencio de la rama|En la rama que canta ya no suena nada. {n} camina en puntas, para no despertar al silencio.|¿El silencio es una canción que perdió la letra?
-Vela|Una luz se esconde detrás de una hoja. Es una luciérnaga que le teme a la oscuridad.|No me mires. Si me apago, se nota.
-Cada quien su compás|Vela parpadea sin ritmo. {n} la sigue con el pie. De pronto, los dos errores suenan a baile.|¿Eso lo hicimos nosotros?
-Lo que suena por dentro|{n} pone la oreja en la corteza. Adentro sube el agua, despacio, como hace doscientos años.|El árbol no está callado. Habla bajito.
-El tocadiscos|En un hueco hay un tocadiscos. La aguja recorre el disco vuelta por vuelta, como quien lee un tronco.|Un disco es un árbol que se acuerda de una canción.
-La nota que falta|A la canción le falta una nota. La buscan en todas partes. Vela la sabe y le da pena decirlo.|Pensé que iba a sonar mal si la decía yo.
-Cantar con miedo|Vela canta temblando. La nota sale torcida, y es justo la que era.|Tenía miedo y cantó. No «pero». «Y».
-Público|Salen grillos, ranas, un búho. Nadie aplaude: todos contestan.|Anoto: una canción es un lugar donde caben varios.
-Apagón|Las luces se van de golpe. Vela tiembla, respira y se prende. Es la única luz, y alcanza.|No se me quitó el miedo. Se me quitó la soledad.
-Retoña|La rama que canta echa una hoja nueva. A lo lejos suena otra cosa: el clic de unas tijeras.|Eso no es música. Vámonos.
-No tocar|Todo aquí burbujea. Un letrero dice «No tocar». {n} ya tocó.|El letrero llegó tarde.
-De qué estoy hecho|Carbono, agua, un poco de hierro. Lo mismo que el lulo, que Miga y que tú, en otro orden.|¿Entonces el lulo es pariente? Perdón, lulo.
-Primer intento|Quieren despertar la rama con una mezcla. Sale humo verde y olor a calcetín.|Intento uno: sirvió para saber que no.
-Intento nueve|Cada error tapa un camino falso. Al noveno ya casi se ve el bueno.|Nos estamos equivocando cada vez mejor.
-El matraz|Alguien dejó un matraz con una nota: «Si explota, anótalo. Si no explota, también».|Al fin, alguien serio.
-Lo que no se ve|Casi todo el peso de un árbol fue antes un gas que nadie veía. {n} sopla en su mano, a ver.|Entonces respirar es prestarse cosas.
-Vecinas|Miga presenta a sus primas: viven dentro de un yarumo. Él les da casa y comida; ellas lo defienden.|No es amor. Bueno. Depende de cómo lo midas.
-La pregunta de Vela|Vela pregunta qué pasa si la rama no despierta. {n} lo piensa mucho y se sienta a su lado.|Gracias por no inventarte una respuesta.
-Reacción|Calientan la mezcla entre todas las manos. Cae una gota en la rama. No pasa nada. Luego pasa todo.|¡Explotó para arriba! ¡En flor!
-Un corte limpio|Entre las hojas nuevas hay un corte reciente, hecho con cuidado.|Quien corta así no odia el Árbol. Eso me preocupa más.
-La rama de las ruedas|Un valle rodeado de montañas, y una ciudad que les trepa por los lados. Todos van a alguna parte.|¿Y dónde queda «alguna parte»?
-Aprender a caerse|{n} monta en bicicleta. Se cae a la derecha, a la izquierda y, por variar, hacia adelante.|El suelo siempre está pendiente de mí.
-Mango con sal|Un señor les regala mango. No pregunta nada. Dice «vayan con cuidado», y con eso basta.|Me cuidó alguien que no sabe mi nombre.
-Hora pico|Cinco trenes, mil afanes. {n} pierde a Miga entre tantos zapatos.|¡Aquí abajo! ¡Como toda la vida!
-El tren|Encuentran un tren pequeño que nadie usaba. Al moverlo, la rama entera cruje, como quien se estira.|Un camino que nadie recorre se borra. Ese es el problema del Árbol.
-La carrera|Un corredor los reta. {n} va ganando, ve una flor en el andén y frena.|Perdí la carrera y gané la flor. Voy uno a uno.
-La subida|La loma no se acaba. Suben contando árboles en vez de pasos, y así se acorta.|Desde aquí, las luces de abajo parecen mi familia.
-Tarde|Llegan tarde a la estación. Ahí está Gris, guardando sus tijeras.|Buenas noches. Yo no corto lo que vive. Corto lo que pesa.
-Lo que dijo Gris|Dice que el Árbol creció demasiado y se va a partir. {n} no sabe si creerle.|Cuidar también es decidir. Ya te va a tocar.
-Llegar|La rama de las ruedas vuelve a moverse, sin afán. {n} no mira el mapa. Te mira a ti.|Contigo no importa si falta mucho.
-Martes|En la rama del caos llueve hacia arriba los martes. Hoy es martes.|Mi mapa dice «no sé». Nunca había dicho eso.
-Pierde un turno|Unas cartas reparten la suerte. A {n} le sale «Pierde un turno», y aprovecha para merendar.|No me tocó buena carta. Me tocó buena merienda.
-Reglas nuevas|Las reglas cambian cada minuto. El que grita más cree que gana.|¿Y si jugamos a que no gana nadie?
-Picante|{n} apuesta a que el ají no pica. Pica. El caos se ríe; {n} también, llorando.|¡Yo escogí esto! ¡Yo solito!
-Barajar|Reparten cartas iguales para todos. Es perfecto y aburridísimo. Alguien baraja, y vuelve la risa.|Lo justo es la baraja. Lo divertido, no saber.
-La culpa|Se rompe un puente. {n} cree que fue por haber deseado que pasara algo. No fue.|Que dos cosas pasen juntas no quiere decir que una trajo la otra.
-Dos ideas|{n} quiere quedarse y quiere irse, al mismo tiempo. Descubre que las dos cosas caben.|No estoy confundido. Estoy completo y discutiendo.
-Lluvia morada|Llueven flores de jacaranda. Nadie lo planeó. Nadie lo habría planeado tan bien.|A veces el caos acierta.
-La corona torcida|El caos les ofrece mandar. {n} se prueba la corona: le queda torcida y le pesa.|Con esto no puedo mirar para arriba.
-Mitad del camino|La rama del caos reverdece, torcida y contenta. Miga cuenta los anillos dos veces.|Cincuenta. No creí que llegáramos. No lo dije por educación.
-La rama de los oficios|Pinceles, agujas, un reloj sin tapa. Todo está a medio hacer, y huele bien.|¿Dónde se aprende a empezar?
-Retazos|Una modista cose con sobras. Dice que una colcha es un montón de adioses que abrigan.|Quiero una que tenga un pedacito de hoy.
-Tres puntas|{n} teje una bufanda. Le salen tres puntas. Todos juran que así se usan.|Yo vivo en la tercera punta. Hace calorcito.
-A favor de la veta|El carpintero perdió un dedo y no la paciencia. Enseña a lijar: a favor de la veta, nunca en contra.|Como peinar a alguien que está bravo.
-El retrato|{n} pinta a Vela. Le queda un manchón amarillo. Vela llora, y no es por lo feo.|Así me siento por dentro. ¿Cómo supiste?
-¿Para qué sirve?|Un contador pregunta para qué sirve cada cosa. Nadie contesta. Un niño le pinta un bigote.|Sirvió.
-El botón|A un muñeco le falta un ojo. {n} le cose un botón. Quedó distinto, y quedó.|Arreglado no es igual que nuevo. Es más.
-Dos semanas al año|El cerezo florece dos semanas al año. El resto del tiempo trabaja en eso.|Yo también estoy floreciendo. Solo que no se ve.
-Borrador|Gris entra al taller. Mira un dibujo malo durante mucho rato. No lo corta.|Yo también hacía cosas. Antes de aprender a quitarlas.
-Firmar|La rama de los oficios retoña. {n} firma su bufanda con una huella.|Lo hice mal y lo hice yo. Las dos cosas me gustan.
-Frío|El viento apaga los colores. A {n} se le caen tres hojas y corre a pegárselas.|¡Se me está acabando el yo!
-La ruana|Una señora les presta su ruana. «Me la devuelven cuando haya sol», dice, y no pregunta cuándo.|Aquí adentro cabemos todos. Hasta la señora.
-Guardar|En invierno los árboles no mueren: guardan. Sueltan la hoja para salvar la rama.|Soltar es una estrategia. Está comprobado.
-Sopa|Hay tres papas y cinco bocas. Sale sopa para siete.|No me dan las cuentas. Repite, por favor.
-Días grises|{n} no quiere jugar. No le duele nada. Te sientas a su lado y no dices «anímate».|Gracias por no prenderme la luz en la cara.
-Un chiste malo|Miga cuenta un chiste. Es malísimo. {n} se ríe un poquito, por primera vez en tres días.|Tengo cuarenta más. Es una amenaza.
-La noche más larga|Es la noche más larga del año. Vela hace cuentas: desde mañana, cada día trae un poquito más de luz.|Un poquito. Con eso arranco.
-La araucaria|La araucaria no bota sus hojas: aguanta de pie. No es mejor ni peor. Es su manera.|Hay gente que llora y gente que lava los platos.
-Debajo de la nieve|{n} escarba. Bajo la nieve, la tierra está menos fría y llena de raíces despiertas.|¡Estaba trabajando! Y nadie le creía.
-Deshielo|Cae la primera gota. La rama dormida bosteza. En la cabeza de {n} asoma una yema verde.|No volví a ser como antes. Volví a ser.
-El corte|Donde seguía el camino hay aire. Gris cortó la rama entera.|Llegaron tarde. Yo también.
-Rabia|{n} grita hasta quedarse sin voz. Tú no le pides que se calme.|¡Todavía no quiero entenderlo!
-Lo que había|Miga lee en voz alta todo lo que vivía en esa rama. Tarda la noche entera.|Cuarenta nidos. Un columpio. Una panadería.
-Cicatriz|Un árbol no cura sus heridas: las encierra y crece alrededor. La marca se queda adentro.|Entonces no se borra. Se abraza.
-Las tijeras|Gris deja las tijeras en el suelo. Le tiemblan las manos. Su casa quedaba en esa rama.|Estaba enferma. Iba a caer sobre las demás. Nadie más quiso hacerlo.
-La mitad|{n} no dice «no importa», porque sí importa. Le ofrece a Gris la mitad de su merienda.|No se me ha pasado. Pero tienes hambre.
-El sauce|Bajo el sauce, cada quien dice un nombre que extraña. El viento no se lleva ninguno.|Creí que decirlo dolía más que callarlo. Era al revés.
-Semillas con alas|La rama caída guardaba semillas con alas. {n} las suelta una por una. Giran para llegar más lejos.|¡Se acabó la rama, y mírala cómo viaja!
-Gris aprende|{n} le enseña a Gris a sembrar. Le cuesta: hay que abrir la mano.|Años cerrándola. No sabía que servía para esto.
-El borde|Del corte nace un brote, pequeño y terco. El camino sigue, pero hacia abajo: a la raíz.|El mapa se acabó. De aquí en adelante dibujo yo.
-Abajo|Abajo no hay cielo: hay techo de tierra. Vela va adelante. Nadie se lo pidió.|Tengo miedo. Síganme.
-Don Líquen|Algo habla con dos voces. Es un hongo y es un alga, que hace mucho decidieron ser uno.|Soy Líquen. Somos. Es largo de explicar.
-La red|Las raíces se tocan por hilos de hongo finísimos. Por ahí pasan agua, azúcar y, según algunos, noticias.|Hay quien exagera con esto. Pero algo pasa. Eso sí.
-Máscaras|Cada quien encuentra una máscara de corteza. La de {n} es igual a su cara.|Revisé. Soy yo por los dos lados.
-Buenas noches, caracol|En la piedra hay un caracol de hace cien millones de años. {n} le da las buenas noches.|Nada se pierde. Cambia de letra.
-¿Quién plantó el Árbol?|{n} por fin lo pregunta. Líquen se ríe con una voz y llora con la otra.|No lo plantaron una vez. Lo plantan todos los días.
-Ámbar|Dentro del ámbar hay una imagen: unas manos que reciben una semilla. Son tus manos.|Te estaba esperando desde antes de caerme.
-El secreto|El Árbol no se seca por viejo. Una historia que nadie cuida se vuelve madera muerta.|No necesito que me salven. Necesito compañía.
-Despacio|Un caracol los acompaña un tramo. Tardan el triple y ven el triple.|El afán nunca ha hecho crecer un árbol.
-Lo que eres|La Raíz lo dice sin rodeos: {n} no es una semilla más. Es la semilla del árbol que sigue.|Todo árbol infinito empezó cabiendo en una mano.
-Contar estrellas|Nadie habla en la subida. {n} cuenta estrellas, y cuando se cansa las cuenta al revés.|Si me planto, ¿me quedo quieto para siempre?
-Vela responde|Vela lo piensa. Un farol no viaja, dice, pero hay que ver a cuánta gente acompaña.|Quedarse no es apagarse.
-Regalos por si acaso|Todos llegan con regalos. {n} no entiende por qué le hablan como si ya se hubiera ido.|No estoy llorando. Soy una hormiga. Es el polvo.
-La cena|Cenan durante cuatro horas. Nadie recordará qué comieron. Todos recordarán la risa.|Hacía mucho no me guardaban puesto.
-El lugar|Miga encuentra el sitio. No es el más alto ni el más bonito. Es donde hace falta.|Lo medí tres veces. Es aquí, en todo el medio de la vida.
-Miedo y flores|{n} tiene miedo. Le salen flores igual. Resulta que no hacen turnos.|¿Se puede estar listo y temblando?
-La pregunta|{n} te mira largo rato. No te pregunta si te vas a acordar.|¿Y a ti quién te cuida?
-El Árbol se agacha|El Árbol baja una rama para ver a {n} de cerca. Todas las hojas se callan a la vez.|Alguien te cuidó sin saber todo lo que eras. Así se hace.
-La noche antes|Duermen todos juntos en el nido. Miga ronca. Vela deja una lucecita prendida.|Quédate hasta que me duerma. Después también.
-El árbol siguiente|{n} no se planta: planta la semilla que llevaba en el pecho desde el primer día. Brota. Y {n} sigue a tu lado, con cien anillos y el mismo diente.|Un árbol nunca deja de ser semilla. La lleva por dentro. ¿Qué hacemos mañana?
+天上掉下了什么|一粒种子掉进了你的手心。它很轻，还暖暖的，好像是一路跑来的。|我到了吗？还是我还在往下掉？
+第一口|{n}吃了半个苹果，把另一半藏起来，又忘了藏在哪儿。有些森林就是这样来的。|我肚子里有个洞，还会响。
+泥巴|{n}因为好奇弄得一身泥。你洗掉了泥巴，好奇心留了下来。|泥巴不脏。它是想跟着来的土。
+第一个夜晚|{n}从没见过光离开，问你太阳是不是坏了。|陪我到睡着为止。睡着以后也要。
+一本巨大的书|从另一根树枝上掉下一本比{n}还大的书。倒着翻开，照样看得直笑。|这里写着，有人很难过，还把难过写得很美。
+种下就是等待|{n}埋下一粒果核，坐下来盯着看。过了一分钟，又过了一分钟。|要不我们先说声谢谢？以防万一。
+外壳|{n}找到了自己裂开的壳，把它当帽子戴。当房子已经太小了。|我以前装得进这里。回忆真奇怪。
+绘制地图的米佳|来了一只蚂蚁，扛着比她还大的地图。她说无限之树出了问题。|树枝在枯萎。没有人照顾它们。我只负责记录。
+我的名字|{n}对着水面练习自己的名字。倒影同时说了出来，感觉像有个好伙伴。|如果有人知道我叫什么，我就不算迷路了。
+第一个决定|米佳把地图折起来。有一条路通往会唱歌的树枝。{n}在迈步之前看了看你。|你来吗？我不是因为害怕才问的。好吧，有一点点。
+树枝的寂静|会唱歌的树枝上，什么声音都没有了。{n}踮着脚走，怕吵醒寂静。|寂静是不是一首弄丢了歌词的歌？
+薇拉|一片叶子后面藏着一点光。那是一只怕黑的萤火虫。|别看我。我一灭，大家就都看见了。
+各有各的节拍|薇拉闪得没有节奏。{n}用脚跟着打拍子。忽然，两个错误听起来像一支舞。|这是我们弄出来的吗？
+里面的声音|{n}把耳朵贴在树皮上。里面的水慢慢往上走，和两百年前一样。|树没有沉默。它只是说话很小声。
+唱机|树洞里有一台唱机。唱针一圈又一圈地走，就像在读一根树干。|唱片就是一棵记得一首歌的树。
+缺少的音符|歌里少了一个音。大家到处找。薇拉知道是哪个，却不好意思说。|我以为由我来唱会很难听。
+带着害怕唱|薇拉颤抖着唱。那个音唱歪了，却正好就是要找的那个。|她很害怕，她唱了。不是“但是”，是“而且”。
+听众|蟋蟀来了，青蛙来了，还有一只猫头鹰。没有人鼓掌，大家都用歌声回答。|记下来：一首歌，是能容下好几个人的地方。
+停电|灯一下子全灭了。薇拉发抖，吸了口气，亮了起来。只有这一点光，也够了。|害怕没有走。孤单走了。
+新芽|会唱歌的树枝长出一片新叶。远处传来另一种声音：剪刀的咔嚓声。|那可不是音乐。我们走。
+请勿触摸|这里什么都在冒泡。牌子上写着“请勿触摸”。{n}已经摸过了。|这牌子来晚了。
+我是什么做的|碳、水，还有一点铁。和安第斯的水果露露果一样，和米佳、和你也一样，只是顺序不同。|那露露果是我亲戚？对不起，露露果。
+第一次尝试|他们想用一种混合液唤醒树枝。结果冒出绿烟，还有一股袜子味。|第一次尝试：成功证明了不是这样。
+第九次尝试|每个错误都堵上一条假路。到第九次，对的那条快要看见了。|我们错得越来越好了。
+烧瓶|有人留下一个烧瓶和一张纸条：“爆炸了，记下来。没爆炸，也记下来。”|总算有个认真的人了。
+看不见的东西|一棵树的重量，几乎都来自从前谁也看不见的气体。{n}对着手心吹了口气，想看看。|原来呼吸就是互相借东西。
+邻居们|米佳介绍她的表姐妹：她们住在号角树里。树给她们房子和食物，她们保护树。|这不是爱。嗯，要看你怎么量。
+薇拉的问题|薇拉问，要是树枝醒不来会怎么样。{n}想了很久，在她身边坐下。|谢谢你没有编一个答案给我。
+反应|大家一起用手把混合液焐热。一滴落在树枝上。什么也没发生。然后，什么都发生了。|它往上爆炸了！炸成了花！
+整齐的切口|新叶之间有一道刚剪的切口，剪得很小心。|这样剪的人并不恨这棵树。这让我更担心。
+车轮之枝|群山围着一座山谷，城市顺着山坡往上爬。每个人都要去某个地方。|“某个地方”在哪儿呀？
+学会摔倒|{n}骑自行车。往右摔，往左摔，为了换换花样，又往前摔。|地面一直都在惦记我。
+撒盐的芒果|一位大叔送给他们芒果。他什么也没问，只说“路上小心”。这就够了。|一个不知道我名字的人照顾了我。
+高峰时段|五趟列车，上千个赶路的人。在那么多鞋子中间，{n}找不到米佳了。|我在下面！一直都在下面！
+小火车|他们找到一列没人用的小火车。它一开动，整根树枝都咯吱作响，像在伸懒腰。|没人走的路会消失。这就是大树的问题。
+赛跑|一位跑者来挑战。{n}本来领先，看见人行道上有朵花，就刹住了。|我输了比赛，赢了花。一比一平。
+上坡|坡好像没有尽头。他们不数步子，改数树，路就变短了。|从这里看，下面的灯光好像我的家人。
+太晚了|他们很晚才到车站。格里斯正在那里收剪刀。|晚上好。我不剪活着的。我剪太重的。
+格里斯的话|他说大树长得太大了，就要裂开。{n}不知道该不该相信。|照顾，也是做决定。早晚会轮到你。
+到达|车轮之枝又动了起来，不慌不忙。{n}没有看地图，而是看着你。|和你在一起，还有多远都没关系。
+星期二|在混沌之枝，每到星期二，雨就往上下。今天是星期二。|我的地图说“不知道”。它以前从没这么说过。
+停一回合|有一副牌负责分配运气。{n}抽到“停一回合”，正好吃点心。|我没抽到好牌，但吃到了好点心。
+新规则|规则每分钟都在变。谁喊得最响，谁就以为自己赢了。|要不我们玩一个谁也不赢的？
+辣|{n}打赌说这辣椒不辣。辣的。混沌笑了，{n}也笑了，边哭边笑。|这是我自己选的！我一个人选的！
+洗牌|每个人都分到一样的牌。很完美，也无聊极了。有人洗了牌，笑声就回来了。|公平的是整副牌。好玩的是不知道。
+是谁的错|一座桥断了。{n}以为是因为自己盼着出点事。不是的。|两件事同时发生，不代表是一件引来了另一件。
+两个想法|{n}既想留下，又想离开，在同一时刻。后来发现，两个想法都装得下。|我没有糊涂。我很完整，只是在争论。
+紫色的雨|天上下起了蓝花楹。没有人计划过。谁也计划不了这么好。|混沌有时候也会蒙对。
+歪王冠|混沌请他们来当王。{n}试了试王冠：又歪又重。|戴着这个，我就没法往上看了。
+走到一半|混沌之枝又绿了，歪歪扭扭，开开心心。米佳把年轮数了两遍。|五十圈。我没想到能走到这里。出于礼貌，我没说。
+手艺之枝|画笔、针、没盖子的钟表。什么都只做了一半，闻起来很香。|在哪里能学会开始呢？
+碎布|一位裁缝用剩布缝东西。她说，拼布被就是一堆能取暖的告别。|我想要一条，里面有一小块今天。
+三个头|{n}织了一条围巾，织出了三个头。大家都发誓说，就是这么戴的。|我住在第三个头里。暖暖的。
+顺着木纹|木匠少了一根手指，却没少了耐心。他教大家打磨：顺着木纹，绝不逆着来。|就像给正在生气的人梳头。
+画像|{n}给薇拉画像，画成了一团黄色。薇拉哭了，不是因为画得丑。|我心里就是这种感觉。你怎么知道的？
+有什么用？|一位会计挨个问每样东西有什么用。没人回答。一个孩子给他画了撇胡子。|这不就有用了。
+纽扣|一个玩偶少了只眼睛。{n}给它缝上一颗纽扣。和以前不一样了，但缝牢了。|修好的和新的不一样。它更多。
+一年两个星期|樱花树一年只开两个星期。其余的时间，它都在为此努力。|我也在开花呢。只是看不出来。
+草稿|格里斯走进工坊，盯着一幅画得不好的画看了很久。他没有剪它。|我以前也做东西。后来才学会了拿走。
+签名|手艺之枝又发芽了。{n}用一个脚印在围巾上签名。|做得不好，是我做的。这两点我都喜欢。
+冷|风熄灭了颜色。{n}掉了三片叶子，赶紧跑去粘回来。|我快要用完了！
+斗篷|一位太太借给他们她的羊毛大斗篷。“出太阳了再还我。”她说，也没问是哪天。|这里面装得下大家。连太太也行。
+储存|冬天的树没有死，它们在储存。放开叶子，是为了保住树枝。|放手是一种策略。已经得到证明。
+汤|三个土豆，五张嘴，煮出了七个人的汤。|这账算不对。请再来一碗。
+灰色的日子|{n}不想玩。哪里也不疼。你坐在旁边，没有说“打起精神来”。|谢谢你没有突然把灯照到我脸上。
+一个冷笑话|米佳讲了个笑话，难听极了。{n}笑了一点点，三天来头一回。|我还有四十个。这是威胁。
+最长的夜|这是一年中最长的夜。薇拉算了算：从明天起，每天都会多一点点光。|一点点。够我开始了。
+南洋杉|南洋杉不落叶，它站着熬过去。不是更好，也不是更差，这是它的方式。|有人会哭，有人会去洗碗。
+雪的下面|{n}往下挖。雪下面的土没那么冷，满是醒着的根。|原来它一直在干活！可谁都不信。
+解冻|第一滴水落下。沉睡的树枝打了个哈欠。{n}的头上冒出一颗绿芽。|我没有变回从前的样子。我又是我了。
+剪断|原本有路的地方，只剩下空气。格里斯把整根树枝剪掉了。|你们来晚了。我也是。
+愤怒|{n}喊到嗓子哑了。你没有说“冷静点”。|我现在还不想理解！
+那里曾有的|米佳大声念出那根树枝上住过的一切，念了整整一夜。|四十个鸟巢。一架秋千。一家面包店。
+疤|树不会治好自己的伤口：它把伤口包在里面，再绕着它长。印记留在深处。|所以它不会消失，是被抱住了。
+剪刀|格里斯把剪刀放在地上。他的手在抖。他的家就在那根树枝上。|它病了，会砸到别的树枝。没有别人愿意做这件事。
+一半|{n}没有说“没关系”，因为有关系。但还是把点心分了一半给格里斯。|我还没消气。可是你饿了。
+柳树|柳树下，每个人说出一个想念的名字。风一个也没有带走。|我以为说出来比憋着更疼。其实正相反。
+有翅膀的种子|掉下的树枝里藏着有翅膀的种子。{n}一颗一颗放飞。它们打着转，好飞得更远。|树枝没了，可你看它，正在旅行！
+格里斯在学|{n}教格里斯播种。对他来说很难，因为得把手张开。|这只手攥了好多年。我不知道它还能做这个。
+边缘|切口上长出一株嫩芽，又小又倔。路还在继续，不过是往下，通向树根。|地图到这里就没了。接下来由我来画。
+地下|下面没有天空，只有泥土做的天花板。薇拉走在最前面，没有人叫她这样做。|我害怕。跟我来。
+地衣老先生|有什么在用两种声音说话。那是真菌和藻类，很久以前就决定合成一个。|我是地衣。我们是地衣。说来话长。
+网络|树根靠极细的菌丝相连。水和糖从那里经过，有人说，还有消息。|有人说得太夸张。不过，确实有东西经过。
+面具|每个人都找到一个树皮面具。{n}的那个，和自己的脸一模一样。|我检查过了。两面都是我。
+晚安，蜗牛|石头里有一只一亿年前的蜗牛。{n}向它道了晚安。|什么都不会丢失，只是换了笔迹。
+是谁种下了大树？|{n}终于问出口。地衣用一种声音笑，用另一种声音哭。|不是种过一次。是每天都有人在种。
+琥珀|琥珀里有一幅画面：一双手接住了一粒种子。那是你的手。|在掉下来之前，我就在等你了。
+秘密|大树枯萎不是因为老。没有人照料的故事，会变成枯木。|我不需要谁来救。我需要陪伴。
+慢慢来|一只蜗牛陪他们走了一段。花了三倍的时间，看见了三倍的东西。|着急从没让哪棵树长大过。
+你是什么|树根说得很直接：{n}不是一粒普通的种子，而是下一棵树的种子。|每一棵无限之树，都曾经小得能放进手心。
+数星星|往上走时谁也没说话。{n}数着星星，累了就倒着数。|如果我扎了根，就永远不能动了吗？
+薇拉的回答|薇拉想了想。路灯不会旅行，她说，可你看它陪多少人走回了家。|留下来，不等于熄灭。
+以防万一的礼物|大家都带着礼物来了。{n}不明白，为什么他们说话像在告别。|我没有哭。我是蚂蚁。是灰尘。
+晚餐|晚餐吃了四个小时。没人会记得吃了什么，但都会记得那些笑声。|很久没有人给我留座位了。
+那个地方|米佳找到了地方。不是最高的，也不是最美的，是需要它的地方。|我量了三遍。就是这里，生活的正中间。
+害怕和花|{n}很害怕。花还是开了。原来它们并不排队。|可以一边准备好了，一边发抖吗？
+问题|{n}久久地看着你，没有问你会不会记得。|那你呢？谁来照顾你？
+大树弯下腰|大树垂下一根树枝，想近一点看看{n}。所有叶子同时安静下来。|有人照顾了你，却不知道你究竟有多了不起。本来就该这样。
+前一夜|大家一起睡在小窝里。米佳打着呼噜。薇拉留了一盏小灯。|陪我到睡着为止。睡着以后也要。
+下一棵树|{n}没有扎根，而是种下了从第一天起就放在胸口的种子。它发芽了。{n}还在你身边，有一百圈年轮，还是那颗牙。|树从来不会不再是种子。它把种子带在身体里。明天我们做什么？
 @decisiones
-Ir de una, a ver qué hay|Preguntarle a Miga primero
-Seguir el sonido de las tijeras|Quedarse una noche más cantando
-Guardar una muestra del corte|Taparlo con una hoja
-Dejar que Gris se vaya|Invitar a Gris a viajar
-Celebrar con todos|Estudiar el mapa
-Regalar la bufanda|Enseñar a tejerla
-Devolver la ruana doblada|Abrazar a la señora
-Bajar primero|Bajar de la mano
-Hacer mil preguntas|Escuchar en silencio
-Dar el primer salto|Regarla despacio
+马上去看看|先问问米佳
+跟着剪刀声走|再唱一个晚上
+留下一点切口样本|用叶子把它盖上
+让格里斯离开|邀请格里斯同行
+和大家一起庆祝|研究地图
+把围巾送出去|教别人怎么织
+把斗篷叠好还回去|抱抱那位太太
+第一个下去|手牵手下去
+问一千个问题|安静地听
+跳出第一步|慢慢给它浇水
 @finales
-El árbol nuevo crece lleno de puertas. {n} no sabe qué hay detrás de ninguna, y le parece perfecto.
-El árbol nuevo crece hacia el lado del viento. {n} se ríe: a quién habrá salido.
-El árbol nuevo crece despacio y parejo. Bajo su sombra nadie tiene afán.
-El árbol nuevo crece ancho, con ramas bajas, para que cualquiera pueda subirse. {n} lo quería así.
+新的树长满了门。{n}不知道门后面有什么，觉得这样最好。
+新的树迎着风长。{n}笑了：也不知道是像谁。
+新的树长得又慢又匀。在它的树荫下，谁也不着急。
+新的树长得很宽，枝条很低，谁都能爬上去。这是{n}想要的样子。
 @regalos
-Mora
-Pañuelo rojo
-Piel de musgo
-Gorro de dormir
-El libro enorme
-Tomate
-Su propia cáscara
-Morral de viaje
-Ojos de estrella
-Estilo acuarela
-Audífonos
-Maíz
-Copa de guayacán
-Cascabel
-El tocadiscos
-Piel de ondas
-Gafas redondas
-Ojos soñadores
-Alas de luciérnaga
-Estilo neón
-Gafas de laboratorio
-Lulo
-Piel de cristal
-Sombrero embudo
-El matraz
-Átomo de bolsillo
-Copa de yarumo
-Ojos de espiral
-Tanques de burbujas
-Estilo grabado
-Silbato
-Casco
-Mango
-Piel de rayas
-El tren
-Visor de carrera
-Copa de arce
-Capa
-Gorra con hélice
-Estilo riso
-Sombrero de copa
-Antifaz
-Piel de rombos
-Ají
-Las cartas
-Corbatín
-Ojos disparejos
-Copa de jacaranda
-Corona torcida
-Estilo negro
-Boina
-Piel de retazos
-Bufanda de tres puntas
-Calabaza
-El caballete
-Bigote pintado
-Ojos de botón
-Copa de cerezo
-Carcaj de pinceles
-Estilo crayón
-Gorro de lana
-Ruana
-Piel de escarcha
-Papa
-La estufa
-Nariz roja
-Ojos de luna
-Copa de araucaria
-Cobija enrollada
-Estilo píxel
-Piel de lunares
-Medallón
-Flor en la oreja
-Piel de cicatriz dorada
-Las tijeras de Gris
-Fríjol
-Copa de sauce
-Alas de sámara
-Ojos hondos
-Estilo vitral
-Farol
-Piel de micelio
-Sombrero de hongo
-Máscara de corteza
-El fósil
-Amuleto en espiral
-Ojos de ámbar
-Copa de baobab
-Caparazón
-Estilo manuscrito
-Piel de galaxia
-Pecas de luz
-El mapa de Miga
-Granada
-El brote
-Guirnalda
-Ojos infinitos
-Copa infinita
-Uchuva
-Corona de anillos
+黑莓
+红领巾
+苔藓皮肤
+睡帽
+巨大的书
+番茄
+自己的壳
+旅行背包
+星星眼
+水彩画风
+耳机
+玉米
+风铃木树冠
+铃铛
+唱机
+波纹皮肤
+圆框眼镜
+做梦的眼睛
+萤火虫翅膀
+霓虹画风
+实验室护目镜
+露露果
+水晶皮肤
+漏斗帽
+烧瓶
+口袋原子
+号角树树冠
+螺旋眼
+泡泡罐
+版画画风
+哨子
+头盔
+芒果
+条纹皮肤
+小火车
+竞速面罩
+枫树树冠
+披风
+螺旋桨帽
+孔版画风
+高礼帽
+眼罩
+菱格皮肤
+辣椒
+纸牌
+领结
+不对称的眼睛
+蓝花楹树冠
+歪王冠
+黑色画风
+贝雷帽
+拼布皮肤
+三头围巾
+南瓜
+画架
+画上的胡子
+纽扣眼
+樱花树冠
+画笔筒
+蜡笔画风
+毛线帽
+羊毛斗篷
+霜花皮肤
+土豆
+炉子
+红鼻子
+月亮眼
+南洋杉树冠
+卷起的毯子
+像素画风
+圆点皮肤
+圆形吊坠
+耳边的花
+金色伤疤皮肤
+格里斯的剪刀
+豆子
+柳树树冠
+翅果翅膀
+深邃的眼睛
+彩窗画风
+提灯
+菌丝皮肤
+蘑菇帽
+树皮面具
+化石
+螺旋护身符
+琥珀眼
+猴面包树树冠
+蜗牛壳
+手稿画风
+银河皮肤
+光之雀斑
+米佳的地图
+石榴
+嫩芽
+花环
+无限之眼
+无限树冠
+灯笼果
+年轮王冠
 @lugares
-Un puente de piedra, con neblina hasta las rodillas.
-Un mercado que está cerrando.
-La orilla de un río que suena a conversación.
-Un parque con un columpio que se mueve solo.
-Una loma desde donde se ve todo el valle.
-Una estación de tren a medianoche.
-Un bosque de yarumos plateados.
-Una calle recién llovida, con el cielo en los charcos.
+一座石桥，雾气漫到膝盖。
+一个正在收摊的集市。
+河边，水声像在聊天。
+一座公园，秋千自己在晃。
+一座小山，能看见整个山谷。
+午夜的火车站。
+一片银色的号角树林。
+刚下过雨的街道，水洼里装着天空。
 @paseos
-Un niño vende piedras «mágicas» que recogió ahí mismo.|Comprarle una|Contarle de qué están hechas|{n} guarda la piedra toda la semana. Magia no hace. Pero el niño volvió a su casa saltando.|Le cuenta que esa raya blanca es cuarzo y tardó millones de años. Ahora el niño cobra el doble.
-Dos pájaros pelean por el mismo sitio.|Buscarle otro a uno|Esperar a que se arreglen|Encuentra uno mejor. Ahora pelean por ese. Algo aprendió {n} sobre los pájaros, y quizá sobre ayudar.|Media hora después duermen juntos. No todo pleito necesita juez.
-Hay una billetera en el suelo, con dinero y la foto de un perro.|Llevarla a la dirección|Dejarla con alguien de la zona|Abre la puerta el perro de la foto. El dueño llora por la foto, no por el dinero.|La señora de la esquina la guarda. Por la tarde ya no está, y hay un «gracias» pegado en la pared.
-Alguien llora en una banca.|Sentarse al lado|Preguntar qué pasó|No hablan en diez minutos. Al irse, dice: «Justo eso necesitaba».|«Nada», responde. Y después lo cuenta todo.
-Hay dos caminos: un atajo oscuro y uno largo con faroles.|El atajo|El largo|Era oscuro y corto, y había un gato que también tenía miedo. Cruzaron juntos.|Tardan el doble. Ven tres lunas: una en el cielo y dos en los charcos.
-Una planta crece en una grieta del cemento.|Trasplantarla|Dejarla ahí|Tarda en acostumbrarse. A la semana saca una hoja nueva y parece otra.|Cada día hay más grieta y más planta. Va ganando ella.
-Un amigo dice algo que no es cierto, y todos le creen.|Corregirlo delante de todos|Decírselo aparte|{n} tenía razón, y el amigo no habló en toda la tarde. Tener razón no alcanzó.|«¿En serio?», pregunta. Al rato, él mismo lo aclara delante de todos.
-Queda un solo pastel y son dos.|Partirlo|Dárselo al otro|Uno parte y el otro escoge. Nunca se ha visto un corte tan exacto.|El otro se come la mitad y guarda el resto para {n}. Pasa más de lo que se cree.
-Un viejo cuenta la misma historia por tercera vez.|Oírla otra vez|Preguntarle algo nuevo|Esta vez sale un detalle que nunca había contado: el nombre de ella.|«Eso nunca me lo habían preguntado», dice. Y empieza otra historia.
-El viento arrastra una cometa rota.|Arreglarla|Dejarla ir|Con dos palitos y una bolsa vuelve a volar, un poco de lado, como quien cojea y baila.|Se va dando vueltas hasta la curva. A lo mejor allá hay alguien que sabe arreglar cometas.
-{n} rompe sin querer una maceta ajena.|Tocar la puerta y decirlo|Dejar una nota y otra maceta|«Era horrible», dice la dueña. «Gracias». Y le regala un gajo de la planta.|Al día siguiente hay otra nota: «No hacía falta. Pero qué bonita».
-Hay un concurso de saltos, y {n} va de último.|Seguir hasta el final|Animar a los demás|Llega de último y levanta los brazos. Alguien del público también los levanta.|Grita tan fuerte los nombres de todos que le dan el premio a la mejor barra.
+一个孩子在卖就地捡来的“魔法”石头。|买一块|告诉他石头是什么做的|{n}把石头留了一整个星期。它不会魔法。可那孩子是蹦蹦跳跳回家的。|{n}告诉他，那道白线是石英，花了几百万年才形成。现在孩子卖双倍的价钱。
+两只鸟在争同一个位置。|给其中一只另找地方|等它们自己和好|{n}找到了更好的位置，现在它们又争那个。这是关于鸟的一课，也许也是关于帮忙的一课。|半小时后，它们睡在了一起。不是每次吵架都需要裁判。
+地上有个钱包，里面有钱和一张狗的照片。|按地址送过去|交给附近的人|来开门的就是照片上的狗。主人为照片哭了，不是为钱。|街角的太太替人保管。傍晚钱包不见了，墙上贴着一张“谢谢”。
+有人在长椅上哭。|坐到旁边|问问怎么了|十分钟谁也没说话。离开时，那人说：“我要的就是这个。”|“没什么。”那人回答。然后把一切都说了出来。
+有两条路：一条黑黑的近路，一条有路灯的远路。|近路|远路|又黑又短，还有一只同样害怕的猫。他们一起走了过去。|花了两倍的时间。看见了三个月亮：一个在天上，两个在水洼里。
+水泥缝里长出了一株植物。|把它移走种好|让它留在那里|它花了些时间适应。一星期后长出新叶，像换了一株。|裂缝一天比一天大，植物也一天比一天大。它快赢了。
+一个朋友说了不对的事，大家都信了。|当众纠正|私下告诉他|{n}说得对，可朋友一下午都没说话。光是正确，还不够。|“真的吗？”他问。过了一会儿，他自己当着大家的面说清楚了。
+只剩一块蛋糕，却有两个人。|分成两半|让给对方|一个切，另一个选。从没见过切得这么准的。|对方吃了一半，剩下的留给{n}。这种事比想象中更常见。
+一位老人第三次讲同一个故事。|再听一遍|问他一点新的|这一次，他说出了一个从没讲过的细节：她的名字。|“从来没有人问过我这个。”他说。然后讲起了另一个故事。
+风拖着一只坏掉的风筝。|修好它|让它走|两根小棍加一个袋子，它又飞起来了，有点歪，像一瘸一拐地跳舞。|它转着圈飞过了弯道。说不定那边有人会修风筝。
+{n}不小心打碎了别人的花盆。|敲门说清楚|留下纸条和新花盆|“它丑极了。”主人说，“谢谢。”还送给{n}一根插条。|第二天多了另一张纸条：“其实不用的。不过真好看。”
+有一场跳跃比赛，{n}排在最后。|坚持到最后|给别人加油|{n}最后一个到，举起了双手。观众里有人也举起了手。|{n}把每个人的名字喊得那么响，得到了最佳啦啦队奖。
 @reflexiones
-Cuidar es poner atención dos veces.
-Nadie ve entero su propio árbol.
-Lo pequeño, repetido, se vuelve bosque.
-Se puede no saber y hacer el bien.
-El camino se acuerda de quien lo camina.
-A veces ayudar es no estorbar.
-Lo contrario del miedo no es el valor. Es la compañía.
-Crecer es cambiarles el tamaño a las preguntas.
+照顾，就是留心两次。
+没有人能看见自己的整棵树。
+小小的事，重复下去，就成了森林。
+可以不知道答案，也能做好事。
+路记得走过它的人。
+有时候，不添乱就是帮忙。
+害怕的反面不是勇敢，是陪伴。
+长大，就是问题的大小变了。
 @saberes
-El ocobo suele botar las hojas antes de florecer: por eso se ve todo rosado.
-Donde hay estaciones, cada anillo suele ser un año. En el trópico, muchos árboles no los marcan claro.
-Casi toda la madera sale del aire: el árbol la arma con dióxido de carbono y agua.
-El yarumo tiene el tronco hueco. Ahí viven hormigas que lo defienden a cambio de casa y comida.
-Un liquen no es una planta: es un hongo que vive junto con un alga o con cianobacterias.
-En Utah hay un bosque de álamos llamado Pando que es un solo ser vivo, unido por la raíz.
-En Israel brotó una palma datilera de una semilla de unos dos mil años.
-La sámara del arce gira al caer, como un helicóptero. Así cae despacio y el viento la lleva más lejos.
-El corazón del tronco es madera muerta, y aun así ayuda a sostener al árbol vivo.
-Los árboles no curan una herida: la encierran con madera nueva.
-En otoño, algunas hojas se ponen rojas porque pierden clorofila y fabrican otro pigmento.
-Un baobab grande puede guardar miles de litros de agua en el tronco.
-Las ardillas olvidan parte de las nueces que entierran. De ahí nacen árboles.
-La familia de las araucarias ya existía en tiempos de los dinosaurios.
-La jacaranda es de Sudamérica y hoy pinta de morado ciudades de varios continentes.
-Hay un pino en California que tiene más de 4.800 años.
+奥科波树通常先落叶再开花，所以看上去整棵都是粉色的。
+在四季分明的地方，一圈年轮通常是一年。在热带，许多树的年轮并不清楚。
+木材几乎全来自空气：树用二氧化碳和水把它造出来。
+号角树的树干是空心的。蚂蚁住在里面保护它，换来住处和食物。
+地衣不是植物，而是真菌和藻类或蓝细菌生活在一起。
+美国犹他州有一片叫潘多的白杨林，它是同一个生命，根连在一起。
+在以色列，一粒大约两千年前的种子长出了一棵椰枣树。
+枫树的翅果落下时像直升机一样旋转。这样落得慢，风能把它带得更远。
+树干的中心是死去的木头，却仍然帮忙支撑着活着的树。
+树不会治愈伤口，而是用新的木头把它包起来。
+秋天有些叶子变红，是因为叶绿素减少，又制造了另一种色素。
+一棵大猴面包树的树干里能储存几千升水。
+松鼠会忘记一部分埋下的坚果。树就从那里长出来。
+南洋杉家族在恐龙时代就已经存在了。
+蓝花楹来自南美洲，如今把好几个大洲的城市染成紫色。
+加利福尼亚有一棵松树，已经四千八百多岁了。
 @frases
-Me suena la barriga. Dice tu nombre.
-¿Hay algo de comer? Pregunta un amigo. Soy yo.
-Huelo a aventura. Mucho.
-Creo que algo me está creciendo encima.
-Se me están cayendo los ojos.
-¿El sueño también tiene sueño?
-Hoy tengo el día un poco gris.
-¿Me haces compañía?
-Una nube me saludó.
-Estoy pensando en nada. Es difícil.
-Me gusta cuando no pasa nada contigo.
-¿Oíste? Fue el viento, haciéndose el importante.
-¿Por qué el agua no tiene esquinas?
-¿Y si vamos a ver qué hay detrás de lo que hay detrás?
-Hoy me asusté tres veces y gané cuatro.
-Si hay que saltar, saltamos.
-Respira. Yo te espero.
-No hay afán. Las hojas nunca llegan tarde.
-¿Ya comiste tú?
-Te guardé el pedacito más bonito.
-Ya no me cabe ni una pepita.
-¿Y ahora? Ahora todo.
-Siento un anillo nuevo. Hace cosquillas.
-Todavía no. Falta un poquito.
-¡Volviste! Te conté todos los minutos. Me perdí en el siete.
-Hola. ¿Tú eres mi quién?
+我的肚子在叫。它在叫你的名字。
+有吃的吗？我替朋友问的。朋友就是我。
+我身上有冒险的味道。很浓。
+我身上好像长出什么来了。
+我的眼皮在往下掉。
+瞌睡自己也会困吗？
+我今天有点灰灰的。
+你陪陪我好吗？
+有一朵云跟我打招呼了。
+我在想“什么都不想”。好难。
+我喜欢和你在一起，什么也不发生。
+听见了吗？是风，在装大人物。
+水为什么没有角？
+要不要去看看后面的后面有什么？
+今天我吓了三次，赢了四次。
+要跳就跳吧。
+呼吸。我等你。
+不着急。叶子从来不会迟到。
+你吃过了吗？
+我把最好看的一小块留给你了。
+我连一粒籽都装不下了。
+现在呢？现在，什么都可以。
+我感觉到一圈新年轮。好痒。
+还没呢。就差一点点。
+你回来啦！我一分钟一分钟地数，数到七就乱了。
+你好。你是我的谁呀？
 @gritos
-¡BOING!
-¡ÑAM!
-¡SPLASH!
-¡YUJU!
-¡PICA!
+嘣！
+啊呜！
+哗啦！
+好耶！
+好辣！
