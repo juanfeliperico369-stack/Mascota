@@ -66,6 +66,8 @@ const CLAROS = {
     for (const [x, z] of [[-2.7, -.6], [2.6, -.5]]) { b.cil(x, 0, z, .07, .05, 1.2, TI); luzc(b, x, 1.38, z); } for (let i = 0; i < 5; i++) b.sup(-1.2 + i * .28, .04, -1.3 + i * .36, .26, .06, .2, PIE);
   }
 };
+/** Las lámparas que alumbran de noche: [x, y, z] dentro de su claro. */
+const FAROS = { hamaca: [[1.75, .75, -.7]], camino: [[-2.7, 1.4, -.5], [2.6, 1.4, -.4]], nido: [[2.15, 1.75, -1.5]], cocina: [[1.3, .6, -.9]], taller: [[0, 2.7, -1.6]], claro: [[-1.6, 1.7, -1]] };
 const PLOT = [[-1.7, -1.5], [-.55, -1.8], [.65, -1.8], [1.75, -1.4]];
 /** Los diez regalos de las otras ramas: cada uno recuerda a un proyecto hermano. [claro, x, z, dibujo] */
 const DECO = {

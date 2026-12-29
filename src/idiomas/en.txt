@@ -132,6 +132,7 @@ paratodos=For everyone
 a_letra=Text size
 a_contraste=Higher contrast
 a_lectura=Wider letter spacing
+a_efectos=Light and effects
 a_quieto=Less motion
 a_calma=Calm games: no losing, no rushing
 a_zurda=Buttons on the other side

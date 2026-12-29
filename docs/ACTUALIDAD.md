@@ -1,5 +1,5 @@
 # Reporte de actualidad · 28 de diciembre de 2026
-**Versión 1.1.0.** Se juega de principio a fin en nueve idiomas.
+**Versión 1.2.0.** Se juega de principio a fin en nueve idiomas.
 
 | Comprobado | Cómo |
 |---|---|
@@ -24,3 +24,5 @@
 | Traducciones con nativos | Falta quien las lea |
 
 **Error corregido hoy:** una partida modificada a mano podía colar un cultivo inexistente.
+
+**Luz nueva (1.2.0).** Comprobada en Chromium con un procesador gráfico simulado: diez estilos, día, tarde, noche, cerca, lejos, foto y miniaturas, sin errores. **Falta medir cuántos cuadros da en un celular real**; si no alcanza, el juego baja los efectos solo. Los reflejos, el aire y el desenfoque son lo primero que se apaga.

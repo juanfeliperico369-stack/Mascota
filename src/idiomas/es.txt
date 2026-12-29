@@ -132,6 +132,7 @@ paratodos=Para todas las personas
 a_letra=Tamaño de la letra
 a_contraste=Más contraste
 a_lectura=Letras más separadas
+a_efectos=Luz y efectos
 a_quieto=Menos movimiento
 a_calma=Juegos tranquilos: sin perder ni correr
 a_zurda=Botones al otro lado

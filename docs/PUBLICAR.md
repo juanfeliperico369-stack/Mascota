@@ -11,7 +11,7 @@
 ## Botones de descarga de la página
 La página solo muestra lo que está en `web/descargas/lista.json`. Para agregar otro archivo:
 ```json
-[{ "nombre": "Android (APK)", "url": "descargas/Mascot-1.1.0.apk", "mb": 0.4 },
+[{ "nombre": "Android (APK)", "url": "descargas/Mascot-1.2.0.apk", "mb": 0.4 },
  { "nombre": "Windows", "url": "https://…", "mb": 111 }]
 ```
 Los ZIP de PC pesan más de 100 MB y no caben en GitHub como archivos: súbelos a una **versión (Release)** del repositorio o a itch.io.

@@ -1,7 +1,7 @@
 // Une src/ en un solo HTML sin dependencias. Uso: node tools/construir.mjs [web|tienda|libre|premium|pc]  → dist/<canal>/index.html
 import { createHash } from 'node:crypto'; import { cpSync, existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 const raiz = new URL('../', import.meta.url), lee = (r) => readFileSync(new URL(r, raiz), 'utf8'), P = JSON.parse(lee('package.json')), pub = JSON.parse(lee('publico.json'));
-export const ORDEN = ['base', 'gl', 'forma', 'mundo', 'mascota', 'datos', 'estado', 'idioma', 'sonido', 'comic', 'juegos', 'ui', 'app'], IDS = ['es', 'en', 'fr', 'pt', 'it', 'ru', 'ja', 'zh', 'hi'];
+export const ORDEN = ['base', 'luz', 'gl', 'forma', 'mundo', 'mascota', 'datos', 'estado', 'idioma', 'sonido', 'comic', 'juegos', 'ui', 'app'], IDS = ['es', 'en', 'fr', 'pt', 'it', 'ru', 'ja', 'zh', 'hi'];
 const CUENTAS = { historia: [100, 3], regalos: [100, 1], ramas: [10, 1], decisiones: [10, 2], finales: [4, 1], lugares: [8, 1], paseos: [16, 5], reflexiones: [8, 1], saberes: [16, 1], frases: [26, 1], gritos: [5, 1] };
 export function palabras() {
   const D = {}; for (const i of IDS) { const d = { ui: {} }; let s = ''; for (const r of lee(`src/idiomas/${i}.txt`).split('\n')) { const l = r.trim(); if (!l || l.startsWith('//')) continue; if (l[0] === '@') { s = l.slice(1); if (s !== 'ui') d[s] = d[s] || []; continue; } if (s === 'ui') { const k = l.indexOf('='); d.ui[l.slice(0, k)] = l.slice(k + 1); } else d[s].push(l); } D[i] = d; }

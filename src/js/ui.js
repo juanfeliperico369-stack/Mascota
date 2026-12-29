@@ -66,7 +66,7 @@ const Ui = {
   // ---- Ajustes ----
   ajustes() {
     const S = App.S, s = S.set, ll = (k) => `<div class="linea"><span id="l-${k}">${T('a_' + k)}</span><button class="llave" role="switch" aria-checked="${!!s[k]}" aria-labelledby="l-${k}" data-a="llave" data-v="${k}"></button></div>`, ra = (k, a, z, p) => `<label class="linea"><span>${T('a_' + k)}</span><input type="range" data-s="${k}" min="${a}" max="${z}" step="${p}" value="${s[k]}"></label>`, todo = App.precio('todo');
-    this.hoja(T('ajustes'), `<label class="linea"><span>${T('idioma')}</span><select data-s="lang">${IDIOMAS.map((l) => `<option value="${l}" ${l === Voz.l ? 'selected' : ''}>${LENGUAS[l]}</option>`).join('')}</select></label>${ra('musica', 0, 1, .05)}${ra('sonido', 0, 1, .05)}${ll('vibra')}
+    this.hoja(T('ajustes'), `<label class="linea"><span>${T('idioma')}</span><select data-s="lang">${IDIOMAS.map((l) => `<option value="${l}" ${l === Voz.l ? 'selected' : ''}>${LENGUAS[l]}</option>`).join('')}</select></label>${ra('musica', 0, 1, .05)}${ra('sonido', 0, 1, .05)}${ll('vibra')}${ll('efectos')}
 <h3 class="seccion">${T('paratodos')}</h3>${ra('letra', .85, 1.5, .05)}${ll('contraste')}${ll('lectura')}${ll('quieto')}${ll('calma')}${ll('zurda')}${ll('boton')}<p class="chico">${T('teclas')}</p>
 ${CFG.abierto ? `<h3 class="seccion">${T('todoabierto')}</h3><p class="chico">${T('todoabiertop')}</p>${ll('ganar')}` : ''}${tieneTodo(S) ? `<div class="botones"><button data-a="saltar">${T('saltar')}</button></div>` : ''}
 ${!S.todo && todo ? `<h3 class="seccion">${T('abrirtodo')}</h3><p>${T('abrirtodop')}</p><div class="botones"><button class="gordo" data-a="pagar" data-v="todo">${esc(todo)}</button><button data-a="restaurar">${T('restaurar')}</button></div>` : ''}

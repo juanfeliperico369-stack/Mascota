@@ -132,6 +132,7 @@ paratodos=为每个人
 a_letra=文字大小
 a_contraste=增强对比度
 a_lectura=加宽字距
+a_efectos=光影效果
 a_quieto=减少动画
 a_calma=轻松游戏：不会输，也不用赶
 a_zurda=按钮放到另一侧

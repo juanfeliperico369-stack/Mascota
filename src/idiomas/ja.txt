@@ -132,6 +132,7 @@ paratodos=みんなのために
 a_letra=文字の大きさ
 a_contraste=コントラストを強く
 a_lectura=文字の間かくを広く
+a_efectos=光と演出
 a_quieto=動きをひかえめに
 a_calma=のんびりあそぶ：負けも時間切れもなし
 a_zurda=ボタンを反対側に

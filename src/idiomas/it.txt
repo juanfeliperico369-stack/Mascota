@@ -132,6 +132,7 @@ paratodos=Per tutte le persone
 a_letra=Dimensione del testo
 a_contraste=Più contrasto
 a_lectura=Lettere più distanziate
+a_efectos=Luce ed effetti
 a_quieto=Meno movimento
 a_calma=Giochi tranquilli: senza perdere né correre
 a_zurda=Pulsanti dall'altro lato

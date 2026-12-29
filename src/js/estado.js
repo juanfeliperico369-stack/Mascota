@@ -4,7 +4,7 @@ const nueva = (ahora = Date.now()) => ({
   v: 1, nombre: '', nivel: 1, tareas: encargosDe(1), hojas: 60, hambre: 62, limpio: 70, energia: 78, animo: 66, duerme: 0, sem: Math.floor(ahora % 1e9) + 1,
   yo: { tono: 28, sat: .62, luz: .66, ancho: .5, alto: .5, copa: 'ocobo', piel: 'lisa', ojos: 'nuez', cabeza: '', cara: '', cuello: '', espalda: '' },
   tengo: BASE.slice(), deco: [], estilo: 0, comida: { manzana: 3, mora: 2 }, huerta: [null, null, null, null], rasgos: { c: 0, v: 0, s: 0, t: 0 }, decis: [], records: {}, paseos: 0, saberes: 1, todo: false, t: ahora, inicio: ahora,
-  set: { lang: '', musica: .5, sonido: .8, vibra: true, letra: 1, contraste: false, quieto: false, calma: false, zurda: false, boton: false, lectura: false, ganar: false, rayos: true }
+  set: { lang: '', musica: .5, sonido: .8, vibra: true, letra: 1, contraste: false, quieto: false, calma: false, zurda: false, boton: false, lectura: false, ganar: false, rayos: true, efectos: true }
 });
 const num = (v, a, b, d) => typeof v === 'number' && isFinite(v) ? lim(v, a, b) : d;
 /** Toda partida que entra (guardada o traída de otro equipo) pasa por aquí: lista blanca, campo por campo. */
