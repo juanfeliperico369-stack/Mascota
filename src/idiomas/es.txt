@@ -81,6 +81,7 @@ t_cosechar=Cosecha ({x})
 t_vestir=Cámbiale algo en el Taller
 t_pasear=Salgan a pasear
 t_cantar=Canten juntos en el Nido
+t_cocinar=Cocina algo en la olla
 t_foto=Tómale una foto
 t_decorar=Cambia algo de la casa
 t_record={j}: llega a {x}
@@ -165,6 +166,26 @@ anuncio=Anuncio
 hermano=Otra rama del mismo árbol.
 conocer=Conocerla
 sin3d=Este navegador no puede dibujar en 3D. Actualízalo o prueba con otro.
+olla=Olla
+ollap=Escoge dos o tres cosas de la huerta. Si aciertas, queda la receta. Si no, sale sopa, que también sirve.
+cocinar=Cocinar
+recetario=Recetario
+recetanueva=Receta nueva: {x}
+seprepara=Se prepara con
+vino={x} vino de visita
+dar=Dárselo
+luego=Ahora no
+notienes=Todavía no lo tienes. Se siembra en la huerta o se cocina en la olla.
+amigos=Amistades
+amigosp=Cuando ayudas a quien te visita, te cuenta algo suyo.
+sellos=Sellos
+sellosp=Lo que han vivido juntos. Cada sello trae 30 hojas.
+sellonuevo=Sello nuevo: {x}
+reiniciar=Reiniciar
+j_estrellas=Constelación
+ji_estrellas=Une las estrellas sin levantar el trazo ni repetir una línea. Toca la última para devolverte.
+j_parejas=Parejas
+ji_parejas=Voltea dos cartas y busca las que son iguales. Cada ronda trae más.
 @ramas
 La semilla
 La rama que canta
@@ -479,3 +500,64 @@ Hola. ¿Tú eres mi quién?
 ¡SPLASH!
 ¡YUJU!
 ¡PICA!
+@platos
+Jugo de mora
+Arepa
+Lulada
+Hogao
+Mango picante
+Crema de calabaza
+Papas doradas
+Frijolada
+Ensalada de rubíes
+Mermelada de uchuva
+Sancocho
+Postre del Árbol
+Sopa de todo
+@visitas
+Caminé tres ramas para llegar. ¿Tendrás {x}?|Lo anoto en el mapa: aquí se come bien.
+Vi luz y pensé que eras tú. ¿Me compartes {x}?|Me calentó por dentro. Mira cómo brillo.
+No tenemos afán. Pero sí ganas de {x}.|A los dos nos gustó. Eso casi no pasa.
+No vengo a cortar nada. Vengo por {x}, si se puede.|Gracias. Hacía tiempo que nadie me servía un plato.
+Hasta abajo llegó el olor. ¿Me guardas {x}?|Te lo devuelvo en primavera, hecho flor.
+@recuerdos
+Mi primer mapa fue de mi propia pata. Es el único que me salió exacto.
+Los jueves me pierdo a propósito. Así sé que todavía queda mundo.
+En el mapa nuevo puse tu nido en el centro. No es ciencia. Es cariño.
+Antes contaba las horas para que amaneciera. Ahora cuento estrellas y se me olvida.
+Alguien me confundió con una estrella. No le dije nada.
+Cuando tiemblo, parpadeo. Tú lo llamaste ritmo, y desde entonces bailo.
+Somos dos: uno hace la comida y el otro la casa. Llevamos cuatrocientos años discutiendo por los platos.
+Crecemos un milímetro al año. Nunca hemos llegado tarde.
+Una vez quisimos separarnos. Duró una tarde. Hacía frío.
+En mi infancia planté un árbol. Fue el primero que tuve que podar.
+Afilo las tijeras para que duela menos. Casi nadie lo pregunta.
+Hoy no corté nada. Me senté contigo. También fue trabajo.
+Arriba hablan de la luz. Yo la conozco de oídas y la quiero igual.
+Todo lo que cae me llega. Lo guardo un tiempo y lo devuelvo verde.
+Cuando pisas fuerte, lo siento. Cuando pisas suave, también.
+@sellos
+Primer abrazo|Mímala una vez
+Trescientas caricias|Mímala 300 veces
+Buen diente|50 bocados
+Piel brillante|15 baños completos
+Almohada gastada|15 sueños
+Manos de tierra|40 cosechas
+Caminante|10 paseos
+Sin mapa|50 paseos
+Dos voces|20 canciones
+Álbum lleno|10 fotos
+Espejo contento|40 cambios de ropa
+Todo el Claro|Juega los ocho juegos
+Humo en la cocina|Descubre una receta
+Libro con manchas|Descubre las doce recetas
+Mesa puesta|Atiende 10 visitas
+Cinco sillas|Haz tres favores a cada amistad
+Diez anillos|Termina la primera rama
+Medio árbol|Llega al anillo 50
+Cien anillos|Termina la historia
+Mapa del cielo|8 constelaciones seguidas
+Buena memoria|15 parejas seguidas
+Baúl lleno|Consigue 60 regalos
+Trasnochar|Jueguen después de medianoche
+Primer rayo|Jueguen entre las 5 y las 7 de la mañana

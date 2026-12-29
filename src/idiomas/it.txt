@@ -81,6 +81,7 @@ t_cosechar=Raccogli ({x})
 t_vestir=Cambia qualcosa nell'Atelier
 t_pasear=Andate a passeggio
 t_cantar=Cantate insieme nel Nido
+t_cocinar=Cucina qualcosa nella pentola
 t_foto=Scatta una foto
 t_decorar=Cambia qualcosa in casa
 t_record={j}: arriva a {x}
@@ -165,6 +166,26 @@ anuncio=Pubblicità
 hermano=Un altro ramo dello stesso albero.
 conocer=Scoprilo
 sin3d=Questo browser non può disegnare in 3D. Aggiornalo o provane un altro.
+olla=Pentola
+ollap=Scegli due o tre cose dell'orto. Se indovini, la ricetta resta. Se no, esce una zuppa, che va bene lo stesso.
+cocinar=Cucinare
+recetario=Ricettario
+recetanueva=Ricetta nuova: {x}
+seprepara=Si prepara con
+vino={x} è in visita
+dar=Dai
+luego=Non ora
+notienes=Non ce l'hai ancora. Si semina nell'orto o si cucina nella pentola.
+amigos=Amicizie
+amigosp=Quando aiuti chi ti visita, ti racconta qualcosa di sé.
+sellos=Timbri
+sellosp=Quello che avete vissuto insieme. Ogni timbro porta 30 foglie.
+sellonuevo=Timbro nuovo: {x}
+reiniciar=Ricomincia
+j_estrellas=Costellazione
+ji_estrellas=Unisci le stelle con un solo tratto, senza ripetere una linea. Tocca l'ultima per tornare indietro.
+j_parejas=Coppie
+ji_parejas=Gira due carte e trova quelle uguali. Ogni turno ne porta di più.
 @ramas
 Il seme
 Il ramo che canta
@@ -479,3 +500,64 @@ GNAM!
 SPLASH!
 EVVIVA!
 PIZZICA!
+@platos
+Succo di more
+Arepa
+Bibita di lulo
+Salsa di pomodoro e peperoncino
+Mango piccante
+Crema di zucca
+Patate dorate
+Stufato di fagioli
+Insalata di rubini
+Marmellata di alchechengi
+Bollito dell'orto
+Dolce dell'Albero
+Zuppa di tutto
+@visitas
+Ho camminato tre rami per arrivare. Avresti {x}?|Lo segno sulla mappa: qui si mangia bene.
+Ho visto una luce e ho pensato a te. Mi dai {x}?|Mi ha scaldata dentro. Guarda come brillo.
+Non abbiamo fretta. Ma abbiamo voglia di {x}.|È piaciuto a tutti e due. Non succede quasi mai.
+Non vengo a tagliare niente. Vengo per {x}, se si può.|Grazie. Da tempo nessuno mi serviva un piatto.
+L'odore è arrivato fin quaggiù. Mi tieni da parte {x}?|Te lo rendo in primavera, fatto fiore.
+@recuerdos
+La mia prima mappa era della mia zampa. È l'unica che mi è venuta esatta.
+Il giovedì mi perdo apposta. Così so che resta ancora mondo.
+Sulla mappa nuova ho messo il tuo nido al centro. Non è scienza. È affetto.
+Prima contavo le ore fino all'alba. Ora conto le stelle e me ne dimentico.
+Qualcuno mi ha scambiata per una stella. Non ho detto niente.
+Quando tremo, lampeggio. Tu l'hai chiamato ritmo, e da allora ballo.
+Siamo in due: uno fa da mangiare e l'altro fa la casa. Da quattrocento anni discutiamo per i piatti.
+Cresciamo un millimetro all'anno. Non siamo mai arrivati tardi.
+Una volta abbiamo voluto separarci. È durata un pomeriggio. Faceva freddo.
+Da piccolo ho piantato un albero. È stato il primo che ho dovuto potare.
+Affilo le forbici perché faccia meno male. Quasi nessuno lo chiede.
+Oggi non ho tagliato niente. Mi sono seduto con te. Anche questo è stato lavoro.
+Lassù parlano della luce. Io la conosco per sentito dire, e le voglio bene lo stesso.
+Tutto quello che cade arriva a me. Lo tengo un po' e lo restituisco verde.
+Quando pesti forte, lo sento. Quando cammini piano, anche.
+@sellos
+Primo abbraccio|Coccolala una volta
+Trecento carezze|Coccolala 300 volte
+Buona forchetta|50 bocconi
+Pelle lucida|15 bagni completi
+Cuscino consumato|15 dormite
+Mani di terra|40 raccolti
+Camminatore|10 passeggiate
+Senza mappa|50 passeggiate
+Due voci|20 canzoni
+Album pieno|10 foto
+Specchio contento|40 cambi di vestito
+Tutta la Radura|Gioca a tutti e otto i giochi
+Fumo in cucina|Scopri una ricetta
+Libro macchiato|Scopri le dodici ricette
+Tavola pronta|Accogli 10 visite
+Cinque sedie|Fai tre favori a ogni amicizia
+Dieci anelli|Finisci il primo ramo
+Mezzo albero|Arriva all'anello 50
+Cento anelli|Finisci la storia
+Mappa del cielo|8 costellazioni di fila
+Buona memoria|15 coppie di fila
+Baule pieno|Ottieni 60 regali
+Fare tardi|Giocate dopo mezzanotte
+Primo raggio|Giocate tra le 5 e le 7 del mattino

@@ -21,4 +21,5 @@
 | Todo en un solo HTML | `node tools/todo.mjs` → `dist/Mascot-TODO.html` | Completado |
 | Skills compartidas | `mascota-desarrollo` en el kit del ecosistema | Completado (en ramas, sin unir) |
 | Repositorio privado | Al final, después de la auditoría | No completado, según el plan |
+| Seguir desarrollando y hacer más completo el juego (29‑dic) | Olla con doce recetas, visitas que piden algo, quince recuerdos, 24 sellos, Constelación y Parejas; `BIBLIA.md` § 4 | Completado en la 1.3.0; sigue lo que pida el autor |
 | Recursos de imagen 3D sin perder la propuesta de arte (29‑dic) | Todos aplicados; ver la tabla de `ARTE.md` | Completado; falta medir en un celular real |

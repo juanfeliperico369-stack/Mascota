@@ -81,6 +81,7 @@ t_cosechar=Colha ({x})
 t_vestir=Mude algo no Ateliê
 t_pasear=Saiam para passear
 t_cantar=Cantem juntos no Ninho
+t_cocinar=Cozinhe algo na panela
 t_foto=Tire uma foto
 t_decorar=Mude algo na casa
 t_record={j}: chegue a {x}
@@ -165,6 +166,26 @@ anuncio=Anúncio
 hermano=Outro galho da mesma árvore.
 conocer=Conhecer
 sin3d=Este navegador não consegue desenhar em 3D. Atualize ou tente outro.
+olla=Panela
+ollap=Escolha duas ou três coisas da horta. Se acertar, a receita fica. Se não, sai sopa, que também serve.
+cocinar=Cozinhar
+recetario=Livro de receitas
+recetanueva=Receita nova: {x}
+seprepara=Prepara-se com
+vino={x} veio visitar
+dar=Dar
+luego=Agora não
+notienes=Você ainda não tem isso. Planta-se na horta ou cozinha-se na panela.
+amigos=Amizades
+amigosp=Quando você ajuda quem visita, essa visita conta algo dela.
+sellos=Selos
+sellosp=O que vocês viveram juntos. Cada selo traz 30 folhas.
+sellonuevo=Selo novo: {x}
+reiniciar=Recomeçar
+j_estrellas=Constelação
+ji_estrellas=Una as estrelas num só traço, sem repetir linha. Toque na última para voltar.
+j_parejas=Pares
+ji_parejas=Vire duas cartas e ache as iguais. Cada rodada traz mais.
 @ramas
 A semente
 O galho que canta
@@ -479,3 +500,64 @@ NHAC!
 SPLASH!
 OBA!
 ARDE!
+@platos
+Suco de amora
+Arepa
+Refresco de lulo
+Molho de tomate e pimenta
+Manga picante
+Creme de abóbora
+Batatas douradas
+Feijoada da horta
+Salada de rubis
+Geleia de fisális
+Cozido da horta
+Sobremesa da Árvore
+Sopa de tudo
+@visitas
+Andei três galhos para chegar. Você teria {x}?|Anoto no mapa: aqui se come bem.
+Vi uma luz e pensei que era você. Divide {x} comigo?|Esquentou por dentro. Olha como eu brilho.
+Não temos pressa. Mas temos vontade de {x}.|Nós dois gostamos. Isso quase nunca acontece.
+Não vim cortar nada. Vim por {x}, se puder.|Obrigado. Fazia tempo que ninguém me servia um prato.
+O cheiro chegou até aqui embaixo. Guarda {x} para mim?|Devolvo na primavera, em flor.
+@recuerdos
+Meu primeiro mapa foi da minha própria pata. É o único que saiu exato.
+Às quintas eu me perco de propósito. Assim sei que ainda sobra mundo.
+No mapa novo pus o seu ninho no centro. Não é ciência. É carinho.
+Antes eu contava as horas até amanhecer. Agora conto estrelas e me esqueço.
+Alguém me confundiu com uma estrela. Eu não disse nada.
+Quando tremo, pisco. Você chamou isso de ritmo, e desde então eu danço.
+Somos dois: um faz a comida e o outro a casa. Há quatrocentos anos discutimos por causa da louça.
+Crescemos um milímetro por ano. Nunca chegamos tarde.
+Uma vez quisemos nos separar. Durou uma tarde. Fazia frio.
+Na infância plantei uma árvore. Foi a primeira que precisei podar.
+Afio a tesoura para doer menos. Quase ninguém pergunta.
+Hoje não cortei nada. Sentei com você. Também foi trabalho.
+Lá em cima falam da luz. Eu a conheço de ouvir falar, e gosto dela do mesmo jeito.
+Tudo o que cai chega a mim. Guardo um tempo e devolvo verde.
+Quando você pisa forte, eu sinto. Quando pisa leve, também.
+@sellos
+Primeiro abraço|Faça carinho uma vez
+Trezentos carinhos|Faça carinho 300 vezes
+Bom de garfo|50 bocados
+Pele brilhante|15 banhos completos
+Travesseiro gasto|15 sonos
+Mãos de terra|40 colheitas
+Andarilho|10 passeios
+Sem mapa|50 passeios
+Duas vozes|20 canções
+Álbum cheio|10 fotos
+Espelho contente|40 trocas de roupa
+A Clareira inteira|Jogue os oito jogos
+Fumaça na cozinha|Descubra uma receita
+Livro manchado|Descubra as doze receitas
+Mesa posta|Atenda 10 visitas
+Cinco cadeiras|Faça três favores a cada amizade
+Dez anéis|Termine o primeiro galho
+Meia árvore|Chegue ao anel 50
+Cem anéis|Termine a história
+Mapa do céu|8 constelações seguidas
+Boa memória|15 pares seguidos
+Baú cheio|Consiga 60 presentes
+Virar a noite|Joguem depois da meia-noite
+Primeiro raio|Joguem entre 5 e 7 da manhã

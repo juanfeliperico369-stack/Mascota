@@ -12,6 +12,7 @@ Estados: **Completado · En proceso · No completado · Del autor**. Las fases n
 | 7. Detalles | Gestos sueltos, cuatro encuentros nuevos, lluvia, grillos y pájaros, cinco marcos de foto | **En proceso**: primera ronda lista en la 1.1.0; sigue lo que pida el autor |
 | 8. Optimización | Medir en un celular modesto y ajustar | **En proceso**: calidad automática; el cuerpo se arma 2,6 veces más rápido; falta un equipo real |
 | 8b. Luz y materiales (pedido del 29‑dic) | Los recursos de imagen de `ARTE.md` | **Completado** en la 1.2.0; falta medir en un celular real |
+| 8c. Más vida (pedido del 29‑dic) | La olla con doce recetas, visitas, amistades, 24 sellos y dos juegos sin afán | **Completado** en la 1.3.0 |
 | 9. Re‑imaginar | Volver a mirar el juego entero con ojos nuevos | **No completado** |
 | 10. Estabilización total | Auditoría de otra IA → corregir → repositorio privado → tiendas | **No completado**; el prompt está en `AUDITORIA.md` |
 

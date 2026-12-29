@@ -7,7 +7,7 @@ Copia desde aquí:
 > 1. **Rendimiento:** cuadros por segundo, memoria tras 20 minutos, arranque y batería, en un celular modesto si lo tienes.
 > 2. **Optimización:** peso, trabajo por cuadro, mallas y lienzos que sobran.
 > 3. **Jugabilidad:** ¿se entiende sin ayuda?, ¿cuándo te aburriste?, ¿volverías mañana?
-> 4. **Mecánicas:** cada cuidado y cada uno de los seis juegos; dificultad del primero al último.
+> 4. **Mecánicas:** cada cuidado y cada uno de los ocho juegos, la olla, las visitas y los sellos; dificultad del primero al último.
 > 5. **Lógica:** tareas imposibles, economía, trampas con el reloj, partidas dañadas o de otra versión.
 > 6. **Verosimilitud:** los datos de naturaleza, con fuente; la coherencia de los cien capítulos.
 > 7. **Ortografía y gramática en los nueve idiomas:** cita la frase, el error y el arreglo. Di en cuáles no eres confiable.

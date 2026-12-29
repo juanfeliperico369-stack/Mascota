@@ -81,6 +81,7 @@ t_cosechar=Récolte ({x})
 t_vestir=Change quelque chose à l'Atelier
 t_pasear=Partez en promenade
 t_cantar=Chantez ensemble au Nid
+t_cocinar=Cuisine quelque chose dans la marmite
 t_foto=Prends une photo
 t_decorar=Change un objet de la maison
 t_record={j} : atteins {x}
@@ -165,6 +166,26 @@ anuncio=Publicité
 hermano=Une autre branche du même arbre.
 conocer=La découvrir
 sin3d=Ce navigateur ne peut pas dessiner en 3D. Mets-le à jour ou essaies-en un autre.
+olla=Marmite
+ollap=Choisis deux ou trois choses du potager. Si tu tombes juste, la recette est à toi. Sinon, c'est de la soupe, et c'est bien aussi.
+cocinar=Cuisiner
+recetario=Livre de recettes
+recetanueva=Nouvelle recette : {x}
+seprepara=Se prépare avec
+vino={x} est de passage
+dar=Donner
+luego=Pas maintenant
+notienes=Tu ne l'as pas encore. Ça se sème au potager ou se cuisine dans la marmite.
+amigos=Amitiés
+amigosp=Quand tu aides une visite, elle te confie quelque chose.
+sellos=Timbres
+sellosp=Ce que vous avez vécu ensemble. Chaque timbre rapporte 30 feuilles.
+sellonuevo=Nouveau timbre : {x}
+reiniciar=Recommencer
+j_estrellas=Constellation
+ji_estrellas=Relie les étoiles d'un seul trait, sans repasser sur une ligne. Touche la dernière pour revenir en arrière.
+j_parejas=Paires
+ji_parejas=Retourne deux cartes et trouve celles qui sont pareilles. Chaque manche en apporte plus.
 @ramas
 La graine
 La branche qui chante
@@ -479,3 +500,64 @@ MIAM !
 PLOUF !
 YOUPI !
 ÇA PIQUE !
+@platos
+Jus de mûre
+Arepa
+Boisson au lulo
+Sauce tomate-piment
+Mangue piquante
+Crème de courge
+Pommes de terre dorées
+Ragoût de haricots
+Salade de rubis
+Confiture de physalis
+Pot-au-feu du potager
+Dessert de l'Arbre
+Soupe de tout
+@visitas
+J'ai marché trois branches pour venir. Tu aurais {x} ?|Je le note sur la carte : ici, on mange bien.
+J'ai vu de la lumière et j'ai pensé à toi. Tu partages {x} ?|Ça m'a réchauffée dedans. Regarde comme je brille.
+Nous ne sommes pas pressés. Mais nous avons envie de {x}.|Ça nous a plu à tous les deux. Ça n'arrive presque jamais.
+Je ne viens rien couper. Je viens pour {x}, si c'est possible.|Merci. Il y a longtemps qu'on ne m'avait pas servi une assiette.
+L'odeur est arrivée jusqu'en bas. Tu me gardes {x} ?|Je te le rendrai au printemps, en fleur.
+@recuerdos
+Ma première carte était celle de ma propre patte. C'est la seule que j'ai réussie exactement.
+Le jeudi, je me perds exprès. Comme ça, je sais qu'il reste du monde.
+Sur la nouvelle carte, j'ai mis ton nid au centre. Ce n'est pas de la science. C'est de la tendresse.
+Avant, je comptais les heures jusqu'à l'aube. Maintenant je compte les étoiles et j'oublie.
+Quelqu'un m'a prise pour une étoile. Je n'ai rien dit.
+Quand je tremble, je clignote. Tu as appelé ça du rythme, et depuis je danse.
+Nous sommes deux : l'un fait à manger, l'autre fait la maison. Quatre cents ans que nous nous disputons pour la vaisselle.
+Nous grandissons d'un millimètre par an. Nous n'avons jamais été en retard.
+Une fois, nous avons voulu nous séparer. Ça a duré un après-midi. Il faisait froid.
+Dans mon enfance, j'ai planté un arbre. C'est le premier que j'ai dû tailler.
+J'aiguise les ciseaux pour que ça fasse moins mal. Presque personne ne le demande.
+Aujourd'hui, je n'ai rien coupé. Je me suis assis avec toi. C'était aussi du travail.
+Là-haut, on parle de la lumière. Je ne la connais que par ouï-dire, et je l'aime quand même.
+Tout ce qui tombe m'arrive. Je le garde un temps et je le rends vert.
+Quand tu marches fort, je le sens. Quand tu marches doucement, aussi.
+@sellos
+Premier câlin|Câline-la une fois
+Trois cents caresses|Câline-la 300 fois
+Bon appétit|50 bouchées
+Peau brillante|15 bains complets
+Oreiller usé|15 sommeils
+Mains de terre|40 récoltes
+Sur les chemins|10 promenades
+Sans carte|50 promenades
+Deux voix|20 chansons
+Album plein|10 photos
+Miroir content|40 changements de tenue
+Toute la Clairière|Joue aux huit jeux
+Fumée en cuisine|Découvre une recette
+Livre taché|Découvre les douze recettes
+Table mise|Aide 10 visites
+Cinq chaises|Rends trois services à chaque amitié
+Dix anneaux|Termine la première branche
+Demi-arbre|Atteins l'anneau 50
+Cent anneaux|Termine l'histoire
+Carte du ciel|8 constellations de suite
+Bonne mémoire|15 paires de suite
+Coffre plein|Obtiens 60 cadeaux
+Veiller tard|Jouez après minuit
+Premier rayon|Jouez entre 5 et 7 heures du matin

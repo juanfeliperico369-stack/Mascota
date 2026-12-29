@@ -81,6 +81,7 @@ t_cosechar=Harvest ({x})
 t_vestir=Change something in the Studio
 t_pasear=Go for a walk
 t_cantar=Sing together in the Nest
+t_cocinar=Cook something in the pot
 t_foto=Take a photo
 t_decorar=Change something at home
 t_record={j}: reach {x}
@@ -165,6 +166,26 @@ anuncio=Ad
 hermano=Another branch of the same tree.
 conocer=Take a look
 sin3d=This browser cannot draw in 3D. Update it or try another one.
+olla=Pot
+ollap=Pick two or three things from the garden. Get it right and you keep the recipe. If not, you get soup, which is fine too.
+cocinar=Cook
+recetario=Recipe book
+recetanueva=New recipe: {x}
+seprepara=Made with
+vino={x} came to visit
+dar=Give it
+luego=Not now
+notienes=You don't have it yet. Grow it in the garden or cook it in the pot.
+amigos=Friends
+amigosp=When you help a visitor, they tell you something of their own.
+sellos=Stamps
+sellosp=What you have lived together. Each stamp brings 30 leaves.
+sellonuevo=New stamp: {x}
+reiniciar=Start over
+j_estrellas=Constellation
+ji_estrellas=Join the stars in one stroke without repeating a line. Tap the last one to step back.
+j_parejas=Pairs
+ji_parejas=Turn over two cards and find the ones that match. Each round brings more.
 @ramas
 The Seed
 The Branch That Sings
@@ -479,3 +500,64 @@ YUM!
 SPLASH!
 YAY!
 HOT!
+@platos
+Blackberry juice
+Arepa
+Lulo cooler
+Tomato and chili sauce
+Spicy mango
+Pumpkin cream
+Golden potatoes
+Bean stew
+Ruby salad
+Goldenberry jam
+Garden stew
+Tree dessert
+Everything soup
+@visitas
+I walked three branches to get here. Would you have {x}?|I'll mark it on the map: good food here.
+I saw a light and thought it was you. Would you share {x}?|It warmed me inside. Look how I glow.
+We are in no hurry. But we do fancy {x}.|We both liked it. That hardly ever happens.
+I'm not here to cut anything. I came for {x}, if I may.|Thank you. It's been a while since anyone served me a plate.
+The smell came all the way down. Would you save me {x}?|I'll give it back in spring, as a flower.
+@recuerdos
+My first map was of my own leg. It's the only one I ever got exactly right.
+On Thursdays I get lost on purpose. That's how I know there is still world left.
+On the new map I put your nest in the middle. It isn't science. It's fondness.
+I used to count the hours until dawn. Now I count stars and lose track.
+Someone took me for a star once. I didn't say a word.
+When I tremble, I flicker. You called it rhythm, and I've been dancing since.
+We are two: one makes the food, the other makes the home. We've argued over the dishes for four hundred years.
+We grow one millimetre a year. We have never been late.
+Once we tried to part. It lasted an afternoon. It was cold.
+As a child I planted a tree. It was the first one I had to prune.
+I sharpen the shears so it hurts less. Hardly anyone asks.
+I cut nothing today. I sat with you. That was work too.
+Up there they talk about the light. I only know it by hearsay, and I love it all the same.
+Everything that falls comes to me. I keep it a while and give it back green.
+When you step hard, I feel it. When you step softly, I feel that too.
+@sellos
+First hug|Cuddle it once
+Three hundred cuddles|Cuddle it 300 times
+Good appetite|50 bites
+Shiny skin|15 full baths
+Worn-out pillow|15 sleeps
+Earthy hands|40 harvests
+Walker|10 walks
+No map|50 walks
+Two voices|20 songs
+Full album|10 photos
+Happy mirror|40 changes of clothes
+The whole Clearing|Play all eight games
+Smoke in the kitchen|Discover a recipe
+A stained book|Discover all twelve recipes
+Table set|Help 10 visitors
+Five chairs|Do three favours for every friend
+Ten rings|Finish the first branch
+Half a tree|Reach ring 50
+A hundred rings|Finish the story
+Map of the sky|8 constellations in a row
+Good memory|15 pairs in a row
+Full chest|Collect 60 gifts
+Up late|Play after midnight
+First ray|Play between 5 and 7 in the morning

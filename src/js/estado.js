@@ -3,7 +3,7 @@ const LLAVE = 'mascota.v1', NECES = ['hambre', 'limpio', 'energia', 'animo'];
 const nueva = (ahora = Date.now()) => ({
   v: 1, nombre: '', nivel: 1, tareas: encargosDe(1), hojas: 60, hambre: 62, limpio: 70, energia: 78, animo: 66, duerme: 0, sem: Math.floor(ahora % 1e9) + 1,
   yo: { tono: 28, sat: .62, luz: .66, ancho: .5, alto: .5, copa: 'ocobo', piel: 'lisa', ojos: 'nuez', cabeza: '', cara: '', cuello: '', espalda: '' },
-  tengo: BASE.slice(), deco: [], estilo: 0, comida: { manzana: 3, mora: 2 }, huerta: [null, null, null, null], rasgos: { c: 0, v: 0, s: 0, t: 0 }, decis: [], records: {}, paseos: 0, saberes: 1, todo: false, t: ahora, inicio: ahora,
+  tengo: BASE.slice(), deco: [], estilo: 0, comida: { manzana: 3, mora: 2 }, huerta: [null, null, null, null], rasgos: { c: 0, v: 0, s: 0, t: 0 }, decis: [], records: {}, paseos: 0, saberes: 1, platos: {}, recetas: [], visita: null, prox: 0, amigos: { m: 0, v: 0, l: 0, g: 0, r: 0 }, hechos: {}, sellos: [], todo: false, t: ahora, inicio: ahora,
   set: { lang: '', musica: .5, sonido: .8, vibra: true, letra: 1, contraste: false, quieto: false, calma: false, zurda: false, boton: false, lectura: false, ganar: false, rayos: true, efectos: true }
 });
 const num = (v, a, b, d) => typeof v === 'number' && isFinite(v) ? lim(v, a, b) : d;
@@ -14,10 +14,10 @@ function limpia(o, ahora = Date.now()) {
   const y = o.yo || {}; for (const k of ['sat', 'luz', 'ancho', 'alto']) s.yo[k] = num(y[k], 0, 1, d.yo[k]); s.yo.tono = num(y.tono, 0, 360, 28); for (const k of ROPERO) if (y[k] === '' && VACIOS.includes(k) || ids.has(k + ':' + y[k])) s.yo[k] = y[k];
   s.tengo = [...new Set([...BASE, ...(Array.isArray(o.tengo) ? o.tengo : []).filter((x) => ids.has(x))])]; s.deco = (Array.isArray(o.deco) ? o.deco : []).filter((k) => Object.hasOwn(DECO, k)); s.estilo = Math.floor(num(o.estilo, 0, 9, 0));
   s.comida = {}; for (const k in CULTIVOS) if (o.comida?.[k]) s.comida[k] = Math.floor(num(o.comida[k], 0, 999, 0)); s.huerta = [0, 1, 2, 3].map((i) => { const p = o.huerta?.[i]; return p && Object.hasOwn(CULTIVOS, p.k) ? { k: p.k, t: num(p.t, 0, ahora, ahora), r: num(p.r, 0, 1, 0) } : null; });
-  for (const k in s.rasgos) s.rasgos[k] = num(o.rasgos?.[k], 0, 1e5, 0); s.decis = (Array.isArray(o.decis) ? o.decis : []).slice(0, 10).map((x) => x ? 1 : 0); for (const j of JUEGOS) if (o.records?.[j]) s.records[j] = num(o.records[j], 0, 1e7, 0);
+  for (const k in s.rasgos) s.rasgos[k] = num(o.rasgos?.[k], 0, 1e5, 0); s.decis = (Array.isArray(o.decis) ? o.decis : []).slice(0, 10).map((x) => x ? 1 : 0); for (const j of TODOS) if (o.records?.[j]) s.records[j] = num(o.records[j], 0, 1e7, 0);
   s.paseos = num(o.paseos, 0, 1e6, 0); s.saberes = Math.floor(num(o.saberes, 1, 16, 1)); s.todo = o.todo === true; s.t = num(o.t, 0, ahora, ahora); s.inicio = num(o.inicio, 0, ahora, ahora);
   for (const k in s.set) if (typeof o.set?.[k] === typeof s.set[k]) s.set[k] = typeof s.set[k] === 'number' ? num(o.set[k], 0, 2, s.set[k]) : typeof s.set[k] === 'string' ? (IDIOMAS.includes(o.set[k]) ? o.set[k] : '') : o.set[k];
-  s.tareas = encargosDe(s.nivel, s.sem); if (Array.isArray(o.tareas)) s.tareas.forEach((t, i) => { if (o.tareas[i]?.k === t.k) t.h = num(o.tareas[i].h, 0, t.n, 0); }); return s;
+  limpiaVida(s, o, ahora); s.tareas = encargosDe(s.nivel, s.sem); if (Array.isArray(o.tareas)) s.tareas.forEach((t, i) => { if (o.tareas[i]?.k === t.k) t.h = num(o.tareas[i].h, 0, t.n, 0); }); return s;
 }
 const crecido = (p, ahora) => lim((ahora - p.t) / (CULTIVOS[p.k].m * 60000 * (p.r ? .5 : 1)));
 /** Pasa el tiempo. Cerrada, la app gasta poco y nunca baja de un piso: aquí nadie se muere por haber tenido un día ocupado. */

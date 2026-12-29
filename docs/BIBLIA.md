@@ -13,7 +13,7 @@ Cuidas a una semilla que cayó del Árbol Infinito. Crece un anillo a la vez y c
 ## 3. Lugares
 Nido, Cocina, Poza, Hamaca, Huerta, Taller (ropa y estilos), Claro (juegos) y Camino (paseos).
 
-## 4. Los seis juegos
+## 4. Los ocho juegos
 | Juego | Qué se hace |
 |---|---|
 | Cosecha | Atrapar lo que pide la lista |
@@ -22,6 +22,14 @@ Nido, Cocina, Poza, Hamaca, Huerta, Taller (ropa y estilos), Claro (juegos) y Ca
 | Savia | Girar las raíces hasta llevar la savia a todas las flores |
 | Vuelo | Planear entre obstáculos |
 | Bosque | Juntar tres iguales para que crezcan |
+| Constelación | Unir las estrellas de un solo trazo. Siempre tiene solución: se dibuja caminando |
+| Parejas | Memoria. Fallar con cartas nuevas no cuesta; olvidar una ya vista, sí |
+
+**De la huerta a la amistad**
+- **Olla:** dos o tres cultivos. Doce recetas por descubrir; lo demás sale sopa. El recetario muestra el primer ingrediente de pista.
+- **Visitas:** cada siete minutos, como mucho, llega alguien que ya salió en el cuento y pide algo que se puede conseguir. Si le dices que no, no pasa nada.
+- **Amistades:** tres, seis y nueve favores abren un recuerdo. Son quince.
+- **Sellos:** 24, por lo vivido. Cada uno trae 30 hojas. Ninguno pide volver a diario.
 
 ## 5. Economía
 Las hojas se ganan jugando. Precios en hojas: comida 40, adornos 160, estilos 220, copas 180, pieles 140, ojos 110, sombreros 120, cara y cuello 90, espalda 120. Todo se gana sin pagar. No hay azar pagado.
@@ -38,7 +46,7 @@ Las hojas se ganan jugando. Precios en hojas: comida 40, adornos 160, estilos 22
 Teclado completo y foco visible · nombres para lector de pantalla · letra ajustable · menos movimiento y juegos en calma · música, sonido y vibración por separado · ninguna información depende solo del color · nunca se pierde lo ganado. Falta probarlo con personas (`PREGUNTAS.md`).
 
 ## 7. Técnica
-- JavaScript sin librerías. `tools/construir.mjs` une `src/js` en este orden: base, gl, forma, mundo, mascota, datos, estado, idioma, sonido, comic, juegos, ui, app.
+- JavaScript sin librerías. `tools/construir.mjs` une `src/js` en este orden: base, luz, gl, forma, mundo, mascota, datos, vida, estado, idioma, sonido, comic, juegos, calmos, ui, app.
 - WebGL2 propio con contorno de tinta. El cuerpo sale de una función de distancia; la cara es un lienzo 2D. El sonido se sintetiza.
 - Partida en `localStorage`, llave `mascota.v1`, siempre filtrada por `limpia()`. Se copia y se trae como texto.
 - La página lleva una política que solo deja correr el código del propio juego.

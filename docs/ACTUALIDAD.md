@@ -1,9 +1,9 @@
-# Reporte de actualidad · 28 de diciembre de 2026
-**Versión 1.2.0.** Se juega de principio a fin en nueve idiomas.
+# Reporte de actualidad · 29 de diciembre de 2026
+**Versión 1.3.0.** Se juega de principio a fin en nueve idiomas.
 
 | Comprobado | Cómo |
 |---|---|
-| Diez pruebas de reglas, partidas, idiomas y acertijos | `npm run prueba` |
+| Dieciséis pruebas de reglas, partidas, idiomas, recetas, visitas, sellos y acertijos | `npm run prueba` |
 | Recorrido completo: crecer, decidir, pasear, bañar, sembrar, cantar, foto, copiar y traer partida | Chromium de escritorio, sin errores |
 | Textos en ocho idiomas sin desbordarse (inglés no entró en esa revisión) | Chromium a 412 × 860 |
 | Android: tres ediciones compiladas y firmadas | Compilador y `apksigner` |
@@ -24,5 +24,7 @@
 | Traducciones con nativos | Falta quien las lea |
 
 **Error corregido hoy:** una partida modificada a mano podía colar un cultivo inexistente.
+
+**Más vida (1.3.0).** Comprobado en Chromium, en español e hindi, a 412 y a 1280 px: cocinar, comer un plato, atender una visita, recuerdos, sellos, Constelación con dedo y teclado, y Parejas. Sin comprobar: si siete minutos entre visitas y la dificultad de los dos juegos se sienten bien; eso lo dice quien juegue.
 
 **Luz nueva (1.2.0).** Comprobada en Chromium con un procesador gráfico simulado: diez estilos, día, tarde, noche, cerca, lejos, foto y miniaturas, sin errores. **Falta medir cuántos cuadros da en un celular real**; si no alcanza, el juego baja los efectos solo. Los reflejos, el aire y el desenfoque son lo primero que se apaga.

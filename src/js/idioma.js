@@ -10,4 +10,4 @@ const Voz = {
 const T = (k, v) => Voz.llena(Voz.d.ui[k] ?? PALABRAS.es.ui[k] ?? k, v);
 /** Un renglón de una sección (historia, regalos, paseos…), ya partido por sus barras. */
 const L = (sec, i, v) => Voz.llena(Voz.d[sec][i] ?? '', v).split('|');
-const nombreDe = (id) => { const i = REGALOS.indexOf(id); return i < 0 ? T('b_' + id.split(':')[0]) : L('regalos', i)[0]; };
+const nombreDe = (id) => { if (id.startsWith('plato:')) return L('platos', PLATOS.indexOf(id.slice(6)))[0]; const i = REGALOS.indexOf(id); return i < 0 ? T('b_' + id.split(':')[0]) : L('regalos', i)[0]; };
