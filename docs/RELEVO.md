@@ -4,6 +4,8 @@ Copia esto para la IA que siga:
 > Continúas **Mascot**, el juego de mascota virtual 3D de OneZero (Infinite Tree), en `juanfeliperico369-stack/Mascota`. Lee, en orden: `PROTOCOLO-AUTOR.md`, este archivo, `docs/PLAN.md`, `docs/PEDIDOS.md`, `docs/BIBLIA.md` y la skill `mascota-desarrollo`. Contesta al autor en español de Colombia, con pocas palabras. No entregues demos: cada versión sale completa. Comprueba con `npm run construir && npm run prueba`; las pruebas largas, solo si el autor las pide. No audites a otras IA. Al terminar, actualiza el plan, los pedidos, la bitácora y este relevo.
 
 ## Dónde estamos
+**Sección cerrada el 29 de diciembre por pedido del autor.** Continúa la IA central, desde `ENTREGA-FINAL-1.3.0.md`.
+
 Versión 1.3.0 completa en la rama `claude/focused-dirac-47vjos`, sin unir con `main`. Lo comprobado y lo que falta: `ACTUALIDAD.md`. Lo que depende del autor: `PREGUNTAS.md`.
 
 ## Reglas que no cambian

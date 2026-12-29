@@ -5,7 +5,7 @@
 |---|---|
 | Dieciséis pruebas de reglas, partidas, idiomas, recetas, visitas, sellos y acertijos | `npm run prueba` |
 | Recorrido completo: crecer, decidir, pasear, bañar, sembrar, cantar, foto, copiar y traer partida | Chromium de escritorio, sin errores |
-| Textos en ocho idiomas sin desbordarse (inglés no entró en esa revisión) | Chromium a 412 × 860 |
+| Textos en ocho idiomas sin desbordarse, antes de la 1.3.0 (inglés no entró en esa revisión) | Chromium a 412 × 860 |
 | Android: tres ediciones compiladas y firmadas | Compilador y `apksigner` |
 | Cinco marcos, gestos nuevos y sonido de ambiente (arranca sin errores; no se ha escuchado) | Chromium |
 | Web sin internet: se recarga desconectada y abre | Chromium |
