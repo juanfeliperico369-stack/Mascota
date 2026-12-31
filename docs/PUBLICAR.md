@@ -1,7 +1,7 @@
 # Publicar
 | Canal | Archivo | Falta |
 |---|---|---|
-| Web | `dist/web/` | Unir con `main`: GitHub la publica sola |
+| Web | `dist/web/` | Nada: en línea. GitHub la actualiza cada vez que se une algo con `main` |
 | Google Play | `app-tienda-release.aab` | Cuenta, ficha, prueba cerrada, productos `todo` (único) y `pieza` (consumible) |
 | APK de la página | `app-libre-release.apk` | Nada: ya va en `web/descargas/`. Al cambiar de versión, se reemplaza y se corrige `lista.json` |
 | Amazon Appstore | `app-premium-release.apk` | Cuenta y ficha |

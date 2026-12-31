@@ -6,7 +6,7 @@ Copia esto para la IA que siga:
 ## Dónde estamos
 La sección la lleva la IA central desde el 30 de diciembre. El juego entero, lo medido y lo que falta: `INFORME.md`.
 
-Versión 2.0.0 completa en la rama `claude/focused-dirac-47vjos`, sin unir con `main`. Lo comprobado y lo que falta: `ACTUALIDAD.md`. Lo que depende del autor: `PREGUNTAS.md`.
+Versión 2.0.0 completa unida con `main` el 31 de diciembre con permiso del autor. Página: https://juanfeliperico369-stack.github.io/Mascota/pagina.html · juego: https://juanfeliperico369-stack.github.io/Mascota/. Lo comprobado y lo que falta: `ACTUALIDAD.md`. Lo que depende del autor: `PREGUNTAS.md`.
 
 ## Reglas que no cambian
 - Rama y luego PR cuando el autor lo pida. Nunca directo a `main`; nunca `push --force`.

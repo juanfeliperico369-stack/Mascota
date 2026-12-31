@@ -9,7 +9,7 @@
 | Todo por US$5 o pieza a precio accesible | Productos `todo` y `pieza` programados | En proceso: se crean en Play Console. El precio exacto, en `PREGUNTAS.md` |
 | Donación | Botón listo; aparece al poner el enlace en `publico.json` | Del autor |
 | Web gratis y con todo abierto | Sí; quien quiera ganarlo puede activar «ganar todo jugando» | Completado |
-| Página oficial con descargas y tiendas | `web/pagina.html`, en nueve idiomas, y privacidad | Completado; sale al unir con `main` |
+| Página oficial con descargas y tiendas | `web/pagina.html`, en nueve idiomas, y privacidad | Completado; en línea desde el 31‑dic: https://juanfeliperico369-stack.github.io/Mascota/pagina.html |
 | Versión de pago sin anuncios | Ediciones `premium` para Android y PC | Completado; firma y fichas de tienda, Del autor |
 | Diez estilos de dibujo | Tinta, acuarela, neón, grabado, riso, negro, crayón, píxel, vitral y manuscrito | Completado |
 | Nueve idiomas | es, en, fr, pt, it, ru, ja, zh, hi | Completado; falta un lector nativo por idioma |

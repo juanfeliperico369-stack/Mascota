@@ -11,5 +11,4 @@ El trabajo no se detiene por ellas: a la derecha está lo decidido mientras tant
 | ¿Qué red de anuncios? | Ninguna; avisos de los otros juegos |
 | ¿Un correo público de soporte? | «Issues» del repositorio. Las tiendas piden un correo; mejor uno que no sea el personal |
 | ¿Quién lee cada idioma? | Traducción cuidada, sin revisión de nativos |
-| ¿Unir la rama con `main`? | No se unió. La página oficial sale al hacerlo |
 | ¿Cuándo pasa a privado? | Al final. Con el plan gratuito de GitHub, un repositorio privado pierde la página: haría falta un repositorio público solo para la web |

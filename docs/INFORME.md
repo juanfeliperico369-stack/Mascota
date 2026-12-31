@@ -61,7 +61,7 @@ La idea: **se maneja tocándola a ella y a su árbol**, no a un tablero. La barr
 - **Patentes:** falta mirar las de reconocer trazos y las del género (`PATENTES.md`).
 
 ## 9. Lo que depende de ti
-Unir con `main` (saca la página oficial), precio, enlace de donación, nombre, edad del público, cuenta de Play y correo de soporte: `PREGUNTAS.md`.
+Precio, enlace de donación, nombre, edad del público, cuenta de Play y correo de soporte: `PREGUNTAS.md`.
 
 ## 10. Lo que sigue
 1. Tu partida: qué está bien y qué está mal.
