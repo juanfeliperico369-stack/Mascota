@@ -74,6 +74,7 @@ public class MainActivity extends Activity {
     }
 
     @Override public void onRequestPermissionsResult(int c, String[] p, int[] r) {
+        if (c == 3) { boolean si = r.length > 0 && r[0] == PackageManager.PERMISSION_GRANTED; Compania.nota(this).edit().putBoolean("on", si).apply(); if (si) js("Compania.va(true)"); else js("Ui.ajustes()"); return; }
         if (pedido == null) return;
         if (r.length > 0 && r[0] == PackageManager.PERMISSION_GRANTED) pedido.grant(pedido.getResources()); else pedido.deny();
         pedido = null;
@@ -97,6 +98,15 @@ public class MainActivity extends Activity {
         @JavascriptInterface public String precio(String k) { return tienda.precio(k); }
         @JavascriptInterface public void compra(String producto, String pieza) { runOnUiThread(() -> tienda.compra(producto, pieza)); }
         @JavascriptInterface public void restaura() { tienda.revisa(true); }
+        // La mascota en las notificaciones y en el recuadro de inicio (Compania.java)
+        @JavascriptInterface public boolean companiaOn() { return Compania.prendida(MainActivity.this); }
+        @JavascriptInterface public void companiaPon(boolean si) {
+            if (si && Build.VERSION.SDK_INT >= 33 && checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED) { runOnUiThread(() -> requestPermissions(new String[]{Manifest.permission.POST_NOTIFICATIONS}, 3)); return; }
+            Compania.nota(MainActivity.this).edit().putBoolean("on", si).commit(); Compania.pinta(MainActivity.this, "");
+        }
+        @JavascriptInterface public boolean companiaUsa() { return Compania.enUso(MainActivity.this); }
+        @JavascriptInterface public void compania(String j) { Compania.guarda(MainActivity.this, j); }
+        @JavascriptInterface public String recados() { return Compania.recados(MainActivity.this); }
         /** Aquí se conecta la red de anuncios cuando haya cuenta: devuelve true si mostró uno. */
         @JavascriptInterface public boolean anuncio() { return false; }
         @JavascriptInterface public void abre(String u) { runOnUiThread(() -> MainActivity.this.abre(u)); }

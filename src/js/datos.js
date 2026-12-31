@@ -17,21 +17,21 @@ const ROPERO = ['cabeza', 'cara', 'cuello', 'espalda', 'copa', 'piel', 'ojos'], 
 const PRECIO = { comida: 40, deco: 160, estilo: 220, copa: 180, piel: 140, ojos: 110, cabeza: 120, cara: 90, cuello: 90, espalda: 120 };
 /** c color, f fruto (0 racimo, 1 alargado, 2 grande), m minutos, s sacia, q ánimo */
 const CULTIVOS = { manzana: { c: '#E5484D', f: 2, m: 0, s: 14, q: 0 }, mora: { c: '#6B2A6E', f: 0, m: 1, s: 16, q: 3 }, tomate: { c: '#E8432E', f: 2, m: 1.5, s: 18, q: 2 }, maiz: { c: '#FFC21A', f: 1, m: 2, s: 24, q: 2 }, lulo: { c: '#F59A23', f: 2, m: 2, s: 16, q: 6 }, mango: { c: '#FFB02E', f: 2, m: 3, s: 20, q: 9 }, aji: { c: '#D11F2F', f: 1, m: 1.5, s: 6, q: 5 }, calabaza: { c: '#F2802B', f: 2, m: 4, s: 34, q: 3 }, papa: { c: '#C79A5B', f: 2, m: 3, s: 32, q: 2 }, frijol: { c: '#8E3B46', f: 1, m: 2.5, s: 28, q: 2 }, granada: { c: '#C2224B', f: 2, m: 5, s: 22, q: 12 }, uchuva: { c: '#FFB52E', f: 0, m: 3, s: 18, q: 14 } };
-const JUEGOS = ['cosecha', 'rama', 'eco', 'savia', 'vuelo', 'bosque'], TODOS = [...JUEGOS, 'estrellas', 'parejas'];
-const METAS = { cosecha: [120, 22], rama: [25, 6], eco: [4, .5], savia: [2, .45], vuelo: [8, 2.4], bosque: [150, 60], estrellas: [5, 1], parejas: [12, 2] };
+const JUEGOS = ['cosecha', 'rama', 'eco', 'savia', 'vuelo', 'bosque'], TODOS = [...JUEGOS, 'estrellas', 'parejas', 'trazo'];
+const METAS = { cosecha: [120, 22], rama: [25, 6], eco: [4, .5], savia: [2, .45], vuelo: [8, 2.4], bosque: [150, 60], estrellas: [5, 1], parejas: [12, 2], trazo: [40, 8] };
 const HABLA = 'ooooooomoo' + 'ovvomvomvm' + 'oomomomvom' + 'ooommovggo' + 'movommovom' + 'oovovmoogo' + 'oommomvooo' + 'gomogovogm' + 'vllollorlr' + 'ovmgmooroo';
 const GESTO = 'dcfdrfasfd' + 'dsfdfdlfss' + 'rdsfrdfars' + 'dbcsfrfsda' + 'scdrftdfdf' + 'dafdfrafdf' + 'sadctrddsf' + 'tbtadbtffd' + 'sdfradatfs' + 'dadrdsadaf';
 const GLETRA = { d: 'duda', c: 'come', f: 'feliz', r: 'risa', a: 'amor', s: 'susto', b: 'bravo', t: 'triste', l: 'canta' };
 /** Cada decisión inclina dos rasgos: c curiosa, v valiente, s serena, t tierna. */
 const RASGO_D = ['vc', 'vs', 'ct', 'st', 'tc', 'tc', 'st', 'vt', 'cs', 'vs'], RASGO_P = ['tc', 'ts', 'vs', 'st', 'vs', 'ts', 'vt', 'st', 'sc', 'cs', 'vt', 'vt', 'tv', 'vs', 'ts', 'cs'];
 /** Los primeros diez niveles enseñan una cosa cada uno; de ahí en adelante se arman con semilla. */
-const INICIO = [['mimar:5'], ['comer:2'], ['banar:1', 'mimar:5'], ['dormir:1', 'comer:1'], ['jugar:1', 'mimar:5'], ['sembrar:1', 'cosechar:1'], ['vestir:1', 'comer:1'], ['pasear:1', 'jugar:1'], ['cantar:1', 'banar:1'], ['foto:1', 'record:cosecha', 'comer:2']];
+const INICIO = [['mimar:5'], ['comer:2'], ['banar:1', 'palabra:1'], ['dormir:1', 'comer:1'], ['jugar:1', 'mimar:5'], ['sembrar:1', 'cosechar:1'], ['vestir:1', 'comer:1'], ['pasear:1', 'caso:1'], ['cantar:1', 'banar:1'], ['foto:1', 'record:cosecha', 'comer:2']];
 const PESOS = ['', 'cantar cantar record:eco vestir', 'sembrar cosechar record:savia cocinar', 'pasear cocinar record:vuelo record:cosecha', 'jugar record:bosque record:rama vestir', 'decorar vestir foto record:savia', 'dormir cocinar comer record:bosque', 'mimar pasear sembrar record:vuelo', 'cocinar pasear record:savia record:eco', 'mimar cantar foto pasear record:rama'];
 function encargosDe(n, semilla = 1) {
   if (n <= 10) return INICIO[n - 1].map(aTarea(n)); const r = azarDe(n * 7919 + (n > 100 ? semilla : 0)), t = n > 100 ? Math.floor(r() * 9) + 1 : Math.floor((n - 1) / 10);
-  const pr = revuelve(PESOS[t].split(' '), r), otros = revuelve(['comer', 'banar', 'dormir', 'mimar', 'jugar', 'cosechar', 'pasear', 'record:' + elige(JUEGOS, r)], r), l = []; for (const k of [pr[0], pr[1], ...otros]) if (l.length < 3 && !l.some((x) => x.split(':')[0] === k.split(':')[0])) l.push(k); return l.map(aTarea(n));
+  const pr = revuelve(PESOS[t].split(' '), r), otros = revuelve(['comer', 'banar', 'dormir', 'mimar', 'jugar', 'cosechar', 'pasear', 'record:' + elige(JUEGOS, r)], r), l = []; for (const k of [pr[0], pr[1], ...otros]) if (l.length < 3 && !l.some((x) => x.split(':')[0] === k.split(':')[0])) l.push(k); if (n % 3 === 0) l[2] = n % 6 ? 'palabra' : 'caso'; return l.map(aTarea(n));
 }
-const CUANTO = { mimar: 8, comer: 2, cosechar: 2, sembrar: 2, jugar: 2 };
+const CUANTO = { mimar: 8, palabra: 3, comer: 2, cosechar: 2, sembrar: 2, jugar: 2 };
 const aTarea = (n) => (x) => { const [k, v] = x.split(':'); if (k === 'record') { const m = METAS[v], g = Math.round((m[0] + m[1] * Math.min(n / 10, 9))); return { k, j: v, n: v === 'cosecha' || v === 'bosque' ? Math.round(g / 10) * 10 : g, h: 0 }; } return { k, n: n <= 10 ? +v : CUANTO[k] || 1, h: 0 }; };
 const HERMANOS = [['Like Book', 'Libros/', '#1D4E89', 'libro'], ['Like Music', 'Like-Music/', '#B2306E', 'nota'], ['Doc Element', 'doczero/', '#0F6E6E', 'matraz'], ['Nexus Caos', 'unonexus/', '#8E1F3F', 'cartas'], ['EnCicla', 'BicicletasUno/', '#1F8F5F', 'rueda'], ['Run Scooter', 'RunRunZero/', '#C2562B', 'rueda'], ['Run City', 'Run-City/', '#3C5BB8', 'camino']];
 const nivelDe = (id) => REGALOS.indexOf(id) + 1;

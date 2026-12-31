@@ -13,11 +13,11 @@ Estados: **Completado · En proceso · No completado · Del autor**. Las fases n
 | 8. Optimización | Medir en un celular modesto y ajustar | **En proceso**: calidad automática; el cuerpo se arma 2,6 veces más rápido; falta un equipo real |
 | 8b. Luz y materiales (pedido del 29‑dic) | Los recursos de imagen de `ARTE.md` | **Completado** en la 1.2.0; falta medir en un celular real |
 | 8c. Más vida (pedido del 29‑dic) | La olla con doce recetas, visitas, amistades, 24 sellos y dos juegos sin afán | **Completado** en la 1.3.0 |
-| 9. Re‑imaginar | Volver a mirar el juego entero con ojos nuevos | **No completado** |
+| 9. Re‑imaginar (pedido del 30‑dic) | Mundo híbrido, palabras de tinta, casos, contacto por partes, Trazo, controles nuevos, modo barra en PC y compañía en Android | **Completado** en la 2.0.0; falta probar notificación y recuadro en un teléfono, y la barra en Windows |
 | 10. Estabilización total | Auditoría de otra IA → corregir → repositorio privado → tiendas | **No completado**; el prompt está en `AUDITORIA.md` |
 
 ## Lo próximo, en orden
-1. El autor juega y dice qué está bien y qué está mal.
+1. El autor juega la 2.0.0 y dice qué está bien y qué está mal.
 2. Se corrige y se mide en un celular real.
 3. Auditoría con `AUDITORIA.md` y segunda estabilización.
 4. Cuentas de tienda, productos y prueba cerrada.

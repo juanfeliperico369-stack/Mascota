@@ -11,7 +11,7 @@
 ## Botones de descarga de la página
 La página solo muestra lo que está en `web/descargas/lista.json`. Para agregar otro archivo:
 ```json
-[{ "nombre": "Android (APK)", "url": "descargas/Mascot-1.3.0.apk", "mb": 0.4 },
+[{ "nombre": "Android (APK)", "url": "descargas/Mascot-2.0.0.apk", "mb": 0.4 },
  { "nombre": "Windows", "url": "https://…", "mb": 111 }]
 ```
 Los ZIP de PC pesan más de 100 MB y no caben en GitHub como archivos: súbelos a una **versión (Release)** del repositorio o a itch.io.
@@ -21,4 +21,5 @@ El juego llama a `Puente.anuncio()`; si devuelve `false`, muestra el aviso propi
 
 ## Ficha corta
 **Título:** Mascot: Ocobo. **Frase:** Una semilla cayó del Árbol Infinito. Cayó en tus manos.
+**Permisos en Android:** micrófono (solo al cantarle) y notificaciones (solo si se prende la compañía).
 **Seguridad de los datos:** no recoge ni comparte (verdadero mientras no haya red de anuncios).

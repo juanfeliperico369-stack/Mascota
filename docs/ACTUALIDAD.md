@@ -1,9 +1,9 @@
-# Reporte de actualidad · 29 de diciembre de 2026
-**Versión 1.3.0.** Se juega de principio a fin en nueve idiomas.
+# Reporte de actualidad · 31 de diciembre de 2026
+**Versión 2.0.0.** Lo comprobado de esta versión está en `INFORME.md`; esta tabla trae lo de las anteriores.
 
 | Comprobado | Cómo |
 |---|---|
-| Dieciséis pruebas de reglas, partidas, idiomas, recetas, visitas, sellos y acertijos | `npm run prueba` |
+| Veintiuna pruebas de reglas, partidas, idiomas, recetas, visitas, sellos y acertijos, signos y casos | `npm run prueba` |
 | Recorrido completo: crecer, decidir, pasear, bañar, sembrar, cantar, foto, copiar y traer partida | Chromium de escritorio, sin errores |
 | Textos en ocho idiomas sin desbordarse, antes de la 1.3.0 (inglés no entró en esa revisión) | Chromium a 412 × 860 |
 | Android: tres ediciones compiladas y firmadas | Compilador y `apksigner` |

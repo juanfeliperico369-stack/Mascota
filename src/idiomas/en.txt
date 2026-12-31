@@ -138,7 +138,7 @@ a_quieto=Less motion
 a_calma=Calm games: no losing, no rushing
 a_zurda=Buttons on the other side
 a_boton=Play with a single button
-teclas=Keyboard: 1 to 8 change place, arrows move, up pets, Esc closes. With a single button, the pink frame moves around the screen and space selects.
+teclas=Keyboard: 1 to 8 change place, arrows move, up pets, Esc closes. With a single button, the pink frame moves around the screen and space selects. H: controls.
 todoabierto=Everything open
 todoabiertop=In this version everything is open from day one. If you would rather discover it, earn it by playing.
 a_ganar=I want to earn it by playing
@@ -186,6 +186,55 @@ j_estrellas=Constellation
 ji_estrellas=Join the stars in one stroke without repeating a line. Tap the last one to step back.
 j_parejas=Pairs
 ji_parejas=Turn over two cards and find the ones that match. Each round brings more.
+pincel=Brush
+tintap=Draw a word
+sigueesto=Follow the line with your finger: {x}
+nolei=I couldn't read that one. Try again, no rush.
+sera={x}? Let me see…
+casi=Yes! I've almost got it.
+aprendio=I learned it! {x}
+frasenueva=New phrase: {x}
+cuaderno=Notebook
+cuadernop=A word sticks after being heard three times. Pet right after it and it sticks sooner.
+frases=Phrases
+frasesp=Two learned words, one after the other, make something new.
+rincon=Favourite spot: {x}
+cabeza=Head
+panza=Belly
+pies=Feet
+peloteo={x} passes in a row
+abrazo=Hug
+pista=What if you draw me something? Tap the brush.
+controles=Controls
+caso=Case
+casop=Exactly one of them is lying. Who has it?
+casom=Tap a statement to mark it. Tap a portrait to ask.
+perdido=Missing: {x}.
+acusar=Ask {x}
+noes=If it were {x}, there wouldn't be exactly one lie.
+cierto=True
+mentira=Lie
+fue=It was {x}.
+casofin=Your choice will hang on the line in the Clearing.
+perdonar=Forgive
+devolver=Ask for it back
+a_doce=Draw at twelve frames, like on paper
+barra=Taskbar mode
+barracasa=Back home
+barrasale=Close
+a_compania=In your notifications
+companiap=Feed, pet and play without opening the app. There is also a widget for your home screen.
+mimarla=Pet
+escondite=Hide and seek
+donde=Which leaf?
+aquiesta=Here it was!
+noesta=Not there. Try again.
+teacompana=Keeping you company
+mientras=What you did outside: +{x} leaves
+j_trazo=Ink Line
+ji_trazo=Draw branches underneath to bounce upwards. Ink runs out and comes back with stars.
+t_palabra=Say words with the brush ({x})
+t_caso=Solve a case in the Clearing
 @ramas
 The Seed
 The Branch That Sings
@@ -561,3 +610,67 @@ Good memory|15 pairs in a row
 Full chest|Collect 60 gifts
 Up late|Play after midnight
 First ray|Play between 5 and 7 in the morning
+First word|Teach one word
+Dictionary|Teach all twelve words
+Poet|Discover all eight phrases
+Good ear|Solve 10 cases
+Up in the air|10 ball passes in a row
+Steady hand|Reach 100 in Ink Line
+@palabras
+Ball
+Water
+Moon
+Star
+Heart
+Wind
+Lightning
+Jump
+Dance
+Laugh
+Home
+Bite
+@combos
+Bubbles|Water goes round.
+Kite|The wind learns to play.
+Flight|A jump in no hurry to land.
+Open sky|Night stays a little longer.
+Picnic|Food tastes better with someone.
+Party|Even the leaves dance.
+Rainbow|The rain laughs.
+Lullaby|Sleep comes on tiptoe.
+@cosas
+a scarf
+a jingle bell
+a blue seed
+a wooden spoon
+a map
+a golden button
+a small lamp
+an unopened letter
+@dichos
+It wasn't me.
+It was {x}.
+It wasn't {x}.
+It was {x} or {y}.
+{x} is lying.
+{x} is telling the truth.
+@motivos
+I kept it out of the rain and felt shy about saying so.
+I wanted to fix it before anyone noticed.
+It got stuck to my back. I found out today.
+It was for a surprise. Well, not any more.
+I found it and it kept me company.
+I thought nobody wanted it.
+I wanted to know what having one feels like.
+I was going to return it yesterday. Yesterday got away from me.
+@controles
+The Branch|Slide along the leaves below and the world travels with you. A tap works too.
+The world|Swipe sideways to visit the next place.
+Petting|Head, belly and feet answer differently. One is the favourite spot.
+The sprout|Pull it up and let go: lift-off. A tap makes a hop.
+Hug|Rest your finger on top. Move up to lift, let go for a happy landing.
+The brush|Draw a sign in one stroke. Every word is also a button.
+Carrying things|Drag food to the mouth, soap or water to the skin. Or just tap them.
+The ball|Tap it or throw it. Keep it in the air together.
+Game controller|D-pad: places and buttons. A taps, X brush, Y pets, B goes back.
+Keyboard|1 to 8 places, T brush, B ball, C notebook, F photo, H this sheet, up arrow pets.

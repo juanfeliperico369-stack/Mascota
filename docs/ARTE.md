@@ -45,3 +45,25 @@ La sombra real entra por la misma función que dibuja cada estilo (`pinta`): en 
 - Un adorno nuevo lleva su capítulo: aparece en la historia antes que en el ropero.
 - Íconos legibles a 24 px y con distinta silueta, no solo distinto color.
 - Portada e íconos: `node tools/iconos.mjs`.
+
+## Biblia híbrida (2.0.0)
+Cinco lenguajes en **un solo mundo**, con la misma cámara, la misma luz y la misma profundidad: nada va pegado encima.
+
+| Familia | Qué es | Contorno | Cadencia | Tamaño | Sombra |
+|---|---|---|---|---|---|
+| Cuerpo y casa, 3D | Ocobo, muebles, árbol | Tinta 0,02 a 0,03 unidades | Continua; Ocobo a 12 cuadros si se prende | Ocobo, 1,9 unidades | Real, proyectada |
+| Dibujo 2D, en lámina | La cara de Ocobo; la visita en base de madera; retratos en la cuerda | El mismo trazo | A cuadros | Lienzo 256 a 512 px | La de su base |
+| Píxel, en lámina | Mariposas y luciérnagas | Un píxel | 2 cuadros: 7 por segundo la mariposa, 1,2 la luciérnaga | 11 × 9 celdas la luciérnaga | No: vuelan |
+| Trazo vectorial | Signos, íconos, hoja de controles | 3 px | Se dibujan al ritmo de la mano | Rejilla de 24 | No |
+| Texto con cuerpo | La palabra escrita, con volumen | Tinta 0,03 | Aparece y en 1,2 s Ocobo la absorbe | 1,2 unidades | Real |
+
+**Contrato de cámara:** una sola, de frente. Encuadra un lugar y nunca gira sola; se aleja con «ver todo». El dedo la mueve por la Rama. En modo barra es la misma, más baja.
+**Contrato de la cadencia:** «Dibujo a doce cuadros» escalona solo la pose. Las reglas, el dedo y la cámara siguen a la velocidad de la pantalla.
+
+| Decisión | Por qué | Coste | Límite | Otra opción |
+|---|---|---|---|---|
+| Láminas dentro del 3D con recorte por cobertura | Pasan por delante y por detrás de verdad | Una malla de dos triángulos por lámina | El borde depende del suavizado del equipo | Pegarlas encima: rompe la profundidad |
+| Leer signos comparando formas | Cabe en 3 KB, sin red y explicable | Cerca de 3 ms por lectura | Confunde la casa con la pelota si se dibuja muy redonda | Una red entrenada: pesa y no se puede revisar |
+| Doce cuadros opcional | Sensación de papel sin obligar a nadie | Ninguno medible | A algunas personas les molesta | Siempre prendido |
+| Sin menú en rueda | Patentes y dedos pequeños | Más ancho abajo | Ocho hojas es el tope a 360 px | Rueda |
+| Compañía sin servicio permanente | Batería y normas de Play | Ninguno con la app cerrada | No anima: cambia la imagen al tocar | Servicio en primer plano |

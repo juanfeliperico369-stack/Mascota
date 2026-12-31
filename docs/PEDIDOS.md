@@ -23,3 +23,10 @@
 | Repositorio privado | Al final, después de la auditoría | No completado, según el plan |
 | Seguir desarrollando y hacer más completo el juego (29‑dic) | Olla con doce recetas, visitas que piden algo, quince recuerdos, 24 sellos, Constelación y Parejas; `BIBLIA.md` § 4 | Completado en la 1.3.0; sigue lo que pida el autor |
 | Recursos de imagen 3D sin perder la propuesta de arte (29‑dic) | Todos aplicados; ver la tabla de `ARTE.md` | Completado; falta medir en un celular real |
+| Aplicar los dos documentos de híbridos (cine y videojuegos) | Biblia híbrida, contratos de cámara y cadencia, texto con consecuencias, tabla de decisiones (`ARTE.md`) | Completado; las medidas en equipos reales, **No completado** (no hay equipo) |
+| Mirar partidas reales y no trailers | Siete juegos con enlace y lo que salió de cada uno (`INVESTIGACION.md`) | Completado |
+| Controles más detallados, originales e intuitivos | La Rama, cuerpo por partes, pincel, control de juego y hoja de diez gestos (`BIBLIA.md` § 3f) | Completado; falta un control de juego físico |
+| Mecánicas nuevas y divertidas | Doce palabras, ocho frases, casos, pelota, brote, Trazo, seis sellos | Completado |
+| Jugar desde la barra de tareas del PC | Modo barra, en Ajustes | Completado; abierto en Linux, falta Windows y Mac |
+| Jugar desde las notificaciones del celular | Notificación y recuadro de inicio | En proceso: compila; falta un teléfono |
+| Reporte completo y entrega de todo | `INFORME.md`, página del reporte y archivos | Completado |

@@ -138,7 +138,7 @@ a_quieto=Menos movimento
 a_calma=Jogos tranquilos: sem perder nem correr
 a_zurda=Botões do outro lado
 a_boton=Jogar com um só botão
-teclas=Teclado: 1 a 8 mudam de lugar, as setas movem, para cima faz carinho, Esc fecha. Com um só botão, a moldura rosa percorre a tela e a barra de espaço escolhe.
+teclas=Teclado: 1 a 8 mudam de lugar, as setas movem, para cima faz carinho, Esc fecha. Com um só botão, a moldura rosa percorre a tela e a barra de espaço escolhe. H: controles.
 todoabierto=Tudo aberto
 todoabiertop=Nesta versão, tudo está aberto desde o primeiro dia. Se preferir descobrir, ganhe jogando.
 a_ganar=Quero ganhar jogando
@@ -186,6 +186,55 @@ j_estrellas=Constelação
 ji_estrellas=Una as estrelas num só traço, sem repetir linha. Toque na última para voltar.
 j_parejas=Pares
 ji_parejas=Vire duas cartas e ache as iguais. Cada rodada traz mais.
+pincel=Pincel
+tintap=Desenhe uma palavra
+sigueesto=Siga a linha com o dedo: {x}
+nolei=Não consegui ler esse traço. De novo, sem pressa.
+sera={x}? Deixa eu ver…
+casi=Isso! Já quase aprendi.
+aprendio=Aprendi! {x}
+frasenueva=Frase nova: {x}
+cuaderno=Caderno
+cuadernop=Uma palavra fica depois de ouvida três vezes. Com carinho logo depois, fica mais rápido.
+frases=Frases
+frasesp=Duas palavras aprendidas, uma após a outra, fazem algo novo.
+rincon=Cantinho favorito: {x}
+cabeza=Cabeça
+panza=Barriga
+pies=Pés
+peloteo={x} passes seguidos
+abrazo=Abraço
+pista=E se você me desenhar algo? Toque no pincel.
+controles=Controles
+caso=Caso
+casop=Exatamente uma pessoa mente. Quem está com isso?
+casom=Toque numa frase para marcá-la. Toque num retrato para perguntar.
+perdido=Sumiu: {x}.
+acusar=Perguntar a {x}
+noes=Se fosse {x}, não haveria exatamente uma mentira.
+cierto=Verdade
+mentira=Mentira
+fue=Foi {x}.
+casofin=O que você decidir fica pendurado no varal da Clareira.
+perdonar=Perdoar
+devolver=Pedir de volta
+a_doce=Desenho a doze quadros, como no papel
+barra=Modo barra de tarefas
+barracasa=Voltar para casa
+barrasale=Fechar
+a_compania=Nas notificações
+companiap=Dê comida, faça carinho e brinque sem abrir o app. Também há um widget para a tela inicial.
+mimarla=Carinho
+escondite=Esconde-esconde
+donde=Em qual folha está?
+aquiesta=Estava aqui!
+noesta=Não era aí. De novo.
+teacompana=Fazendo companhia
+mientras=O que fizeram lá fora: +{x} folhas
+j_trazo=Traço
+ji_trazo=Desenhe galhos embaixo para quicar para cima. A tinta acaba e volta com as estrelas.
+t_palabra=Diga palavras com o pincel ({x})
+t_caso=Resolva um caso da Clareira
 @ramas
 A semente
 O galho que canta
@@ -561,3 +610,67 @@ Boa memória|15 pares seguidos
 Baú cheio|Consiga 60 presentes
 Virar a noite|Joguem depois da meia-noite
 Primeiro raio|Joguem entre 5 e 7 da manhã
+Primeira palavra|Ensine uma palavra
+Dicionário|Ensine as doze palavras
+Poesia|Descubra as oito frases
+Bom ouvido|Resolva 10 casos
+Sem cair|10 passes seguidos com a bola
+Mão firme|Chegue a 100 em Traço
+@palabras
+Bola
+Água
+Lua
+Estrela
+Coração
+Vento
+Raio
+Salto
+Dança
+Riso
+Casa
+Petisco
+@combos
+Bolhas|A água fica redonda.
+Pipa|O vento aprende a brincar.
+Voo|Um salto sem pressa de cair.
+Céu aberto|A noite fica mais um pouco.
+Piquenique|Comer é melhor com alguém.
+Festa|Até as folhas dançam.
+Arco-íris|A chuva ri.
+Cantiga de ninar|O sono chega na ponta dos pés.
+@cosas
+um cachecol
+um guizo
+uma semente azul
+uma colher de pau
+um mapa
+um botão dourado
+uma lamparina
+uma carta fechada
+@dichos
+Não fui eu.
+Foi {x}.
+Não foi {x}.
+Foi {x} ou {y}.
+{x} mente.
+{x} diz a verdade.
+@motivos
+Guardei da chuva e fiquei com vergonha de contar.
+Queria consertar antes que alguém notasse.
+Grudou nas minhas costas. Descobri hoje.
+Era para uma surpresa. Bom, não é mais.
+Encontrei e me fez companhia.
+Achei que ninguém queria.
+Queria saber como é ter um.
+Ia devolver ontem. Ontem me escapou.
+@controles
+O Galho|Deslize pelas folhas de baixo e o mundo viaja junto. Um toque também serve.
+O mundo|Deslize para os lados para ir ao lugar vizinho.
+Carinhos|Cabeça, barriga e pés respondem diferente. Um é o cantinho favorito.
+O broto|Puxe para cima e solte: sai voando. Com um toque, pula.
+Abraço|Deixe o dedo parado em cima. Suba para levantar, solte para uma queda feliz.
+O pincel|Desenhe um sinal de um traço só. Cada palavra também é um botão.
+Levar coisas|Arraste a comida à boca, o sabão ou a água à pele. Ou toque neles.
+A bola|Toque ou lance. Não deixem cair.
+Controle de jogo|Direcional: lugares e botões. A toca, X pincel, Y carinho, B volta.
+Teclado|1 a 8 lugares, T pincel, B bola, C caderno, F foto, H esta folha, seta para cima faz carinho.

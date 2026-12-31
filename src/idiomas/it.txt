@@ -138,7 +138,7 @@ a_quieto=Meno movimento
 a_calma=Giochi tranquilli: senza perdere né correre
 a_zurda=Pulsanti dall'altro lato
 a_boton=Gioca con un solo pulsante
-teclas=Tastiera: da 1 a 8 cambi luogo, le frecce muovono, su coccola, Esc chiude. Con un solo pulsante, la cornice rosa scorre sullo schermo e la barra spaziatrice sceglie.
+teclas=Tastiera: da 1 a 8 cambi luogo, le frecce muovono, su coccola, Esc chiude. Con un solo pulsante, la cornice rosa scorre sullo schermo e la barra spaziatrice sceglie. H: comandi.
 todoabierto=Tutto aperto
 todoabiertop=In questa versione tutto è aperto dal primo giorno. Se preferisci scoprirlo, guadagnalo giocando.
 a_ganar=Voglio guadagnarmelo giocando
@@ -186,6 +186,55 @@ j_estrellas=Costellazione
 ji_estrellas=Unisci le stelle con un solo tratto, senza ripetere una linea. Tocca l'ultima per tornare indietro.
 j_parejas=Coppie
 ji_parejas=Gira due carte e trova quelle uguali. Ogni turno ne porta di più.
+pincel=Pennello
+tintap=Disegna una parola
+sigueesto=Segui la linea col dito: {x}
+nolei=Quel tratto non si legge bene. Riprova, con calma.
+sera={x}? Fammi vedere…
+casi=Sì! Ci sono quasi.
+aprendio=Imparata! {x}
+frasenueva=Nuova frase: {x}
+cuaderno=Quaderno
+cuadernop=Una parola resta dopo averla sentita tre volte. Con una coccola subito dopo, resta prima.
+frases=Frasi
+frasesp=Due parole imparate, una dopo l'altra, creano qualcosa di nuovo.
+rincon=Punto preferito: {x}
+cabeza=Testa
+panza=Pancia
+pies=Piedi
+peloteo={x} passaggi di fila
+abrazo=Abbraccio
+pista=E se mi disegnassi qualcosa? Tocca il pennello.
+controles=Comandi
+caso=Caso
+casop=Una sola persona mente. Chi ce l'ha?
+casom=Tocca una frase per segnarla. Tocca un ritratto per chiedere.
+perdido=Scomparso: {x}.
+acusar=Chiedi a {x}
+noes=Se fosse {x}, non ci sarebbe esattamente una bugia.
+cierto=Vero
+mentira=Bugia
+fue=È stato: {x}.
+casofin=La tua scelta resterà appesa al filo della Radura.
+perdonar=Perdonare
+devolver=Chiederlo indietro
+a_doce=Disegno a dodici fotogrammi, come su carta
+barra=Modalità barra
+barracasa=Torna a casa
+barrasale=Chiudi
+a_compania=Nelle notifiche
+companiap=Dai da mangiare, coccola e gioca senza aprire l'app. C'è anche un widget per la schermata iniziale.
+mimarla=Coccola
+escondite=Nascondino
+donde=Sotto quale foglia?
+aquiesta=Era qui!
+noesta=Non lì. Riprova.
+teacompana=Ti fa compagnia
+mientras=Quello che avete fatto fuori: +{x} foglie
+j_trazo=Tratto
+ji_trazo=Disegna rami sotto per rimbalzare in alto. L'inchiostro finisce e torna con le stelle.
+t_palabra=Di' parole col pennello ({x})
+t_caso=Risolvi un caso della Radura
 @ramas
 Il seme
 Il ramo che canta
@@ -561,3 +610,67 @@ Buona memoria|15 coppie di fila
 Baule pieno|Ottieni 60 regali
 Fare tardi|Giocate dopo mezzanotte
 Primo raggio|Giocate tra le 5 e le 7 del mattino
+Prima parola|Insegna una parola
+Dizionario|Insegna le dodici parole
+Poesia|Scopri le otto frasi
+Buon orecchio|Risolvi 10 casi
+Sempre in aria|10 passaggi di palla di fila
+Mano ferma|Arriva a 100 in Tratto
+@palabras
+Palla
+Acqua
+Luna
+Stella
+Cuore
+Vento
+Fulmine
+Salto
+Ballo
+Risata
+Casa
+Boccone
+@combos
+Bolle|L'acqua diventa tonda.
+Aquilone|Il vento impara a giocare.
+Volo|Un salto senza fretta di cadere.
+Cielo aperto|La notte resta un altro po'.
+Picnic|Mangiare è meglio in compagnia.
+Festa|Ballano anche le foglie.
+Arcobaleno|La pioggia ride.
+Ninna nanna|Il sonno arriva in punta di piedi.
+@cosas
+una sciarpa
+un sonaglio
+un seme blu
+un cucchiaio di legno
+una mappa
+un bottone dorato
+una piccola lampada
+una lettera chiusa
+@dichos
+Io no.
+{x}, di sicuro.
+{x} no.
+{x} oppure {y}.
+{x} mente.
+{x} dice la verità.
+@motivos
+L'ho riparato dalla pioggia e mi vergognavo a dirlo.
+Volevo aggiustarlo prima che si notasse.
+Mi si è attaccato alla schiena. L'ho scoperto oggi.
+Era per una sorpresa. Beh, non più.
+L'ho trovato e mi ha fatto compagnia.
+Pensavo che nessuno lo volesse.
+Volevo sapere come ci si sente ad averne uno.
+Volevo renderlo ieri. Ieri mi è sfuggito.
+@controles
+Il Ramo|Scorri sulle foglie in basso e il mondo viaggia con te. Basta anche un tocco.
+Il mondo|Scorri di lato per andare al luogo vicino.
+Carezze|Testa, pancia e piedi rispondono in modo diverso. Uno è il punto preferito.
+Il germoglio|Tiralo su e lascialo: decolla. Con un tocco, salta.
+Abbraccio|Lascia il dito fermo sopra. Sali per sollevare, lascia per un atterraggio felice.
+Il pennello|Disegna un segno in un solo tratto. Ogni parola è anche un pulsante.
+Portare|Trascina il cibo alla bocca, il sapone o l'acqua sulla pelle. O toccali.
+La palla|Toccala o lanciala. Non fatela cadere.
+Controller|Croce: luoghi e pulsanti. A tocca, X pennello, Y coccola, B indietro.
+Tastiera|1-8 luoghi, T pennello, B palla, C quaderno, F foto, H questa scheda, freccia su coccola.

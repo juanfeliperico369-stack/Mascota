@@ -12,6 +12,8 @@ Búsqueda web de patentes de Outfit7 y de mascotas virtuales: **no apareció nin
 |---|---|---|
 | Repetir la voz del jugador con otra voz | El más sensible del género | No existe. Ocobo escucha el **tono** y responde con notas de marimba |
 | Barras de hambre, sueño y limpieza | Bajo: es una mecánica de los años noventa | Diseño propio, sin muerte |
+| Menú en rueda | Medio: hay concedidas en EE. UU. (US 9021398, 9195368, 9261989, 9383897, 9436380, 8627233; no se revisó su vigencia) | No se usa. La Rama es una fila que se recorre |
+| Escribir signos | Por revisar: reconocer trazos es antiguo, pero hay familias de patentes | Comparación de formas propia, escrita desde cero |
 | Vestir a la mascota | Bajo | Piezas ligadas a la historia |
 | Tres iguales que se juntan, saltar, repetir melodía | Bajo: géneros antiguos y comunes | Reglas, arte y código propios |
 

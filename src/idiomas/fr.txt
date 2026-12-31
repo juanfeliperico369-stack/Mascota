@@ -138,7 +138,7 @@ a_quieto=Moins de mouvement
 a_calma=Jeux tranquilles : sans perdre ni courir
 a_zurda=Boutons de l'autre côté
 a_boton=Jouer avec un seul bouton
-teclas=Clavier : 1 à 8 changent de lieu, les flèches déplacent, haut caresse, Échap ferme. Avec un seul bouton, le cadre rose parcourt l'écran et la barre d'espace choisit.
+teclas=Clavier : 1 à 8 changent de lieu, les flèches déplacent, haut caresse, Échap ferme. Avec un seul bouton, le cadre rose parcourt l'écran et la barre d'espace choisit. H : commandes.
 todoabierto=Tout est ouvert
 todoabiertop=Dans cette version, tout est ouvert dès le premier jour. Si tu préfères le découvrir, gagne-le en jouant.
 a_ganar=Je veux tout gagner en jouant
@@ -186,6 +186,55 @@ j_estrellas=Constellation
 ji_estrellas=Relie les étoiles d'un seul trait, sans repasser sur une ligne. Touche la dernière pour revenir en arrière.
 j_parejas=Paires
 ji_parejas=Retourne deux cartes et trouve celles qui sont pareilles. Chaque manche en apporte plus.
+pincel=Pinceau
+tintap=Dessine un mot
+sigueesto=Suis la ligne du doigt : {x}
+nolei=Je n'ai pas pu lire ce trait. Encore une fois, sans hâte.
+sera={x} ? Laisse-moi voir…
+casi=Oui ! J'y suis presque.
+aprendio=Je l'ai appris ! {x}
+frasenueva=Nouvelle phrase : {x}
+cuaderno=Carnet
+cuadernop=Un mot reste après l'avoir entendu trois fois. Une caresse juste après, et il reste plus vite.
+frases=Phrases
+frasesp=Deux mots appris, l'un après l'autre, créent du nouveau.
+rincon=Coin préféré : {x}
+cabeza=Tête
+panza=Ventre
+pies=Pieds
+peloteo={x} passes de suite
+abrazo=Câlin
+pista=Et si tu me dessinais quelque chose ? Touche le pinceau.
+controles=Commandes
+caso=Enquête
+casop=Une seule personne ment. Qui l'a ?
+casom=Touche une phrase pour la marquer. Touche un portrait pour demander.
+perdido=Perdu : {x}.
+acusar=Demander à {x}
+noes=Si c'était {x}, il n'y aurait pas un seul mensonge exactement.
+cierto=Vrai
+mentira=Mensonge
+fue=C'était {x}.
+casofin=Ton choix restera accroché au fil de la Clairière.
+perdonar=Pardonner
+devolver=Demander de le rendre
+a_doce=Dessin à douze images, comme sur papier
+barra=Mode barre des tâches
+barracasa=Retour à la maison
+barrasale=Fermer
+a_compania=Dans les notifications
+companiap=Nourris, caresse et joue sans ouvrir l'appli. Il y a aussi un widget pour l'écran d'accueil.
+mimarla=Caresser
+escondite=Cache-cache
+donde=Sous quelle feuille ?
+aquiesta=C'était ici !
+noesta=Pas là. Encore.
+teacompana=Te tient compagnie
+mientras=Ce que vous avez fait dehors : +{x} feuilles
+j_trazo=Trait d'encre
+ji_trazo=Dessine des branches dessous pour rebondir vers le haut. L'encre s'épuise et revient avec les étoiles.
+t_palabra=Dis des mots au pinceau ({x})
+t_caso=Résous une enquête de la Clairière
 @ramas
 La graine
 La branche qui chante
@@ -561,3 +610,67 @@ Bonne mémoire|15 paires de suite
 Coffre plein|Obtiens 60 cadeaux
 Veiller tard|Jouez après minuit
 Premier rayon|Jouez entre 5 et 7 heures du matin
+Premier mot|Apprends-lui un mot
+Dictionnaire|Apprends-lui les douze mots
+Poésie|Découvre les huit phrases
+Bonne oreille|Résous 10 enquêtes
+En l'air|10 passes de balle de suite
+Main sûre|Atteins 100 au Trait d'encre
+@palabras
+Balle
+Eau
+Lune
+Étoile
+Cœur
+Vent
+Éclair
+Saut
+Danse
+Rire
+Maison
+Bouchée
+@combos
+Bulles|L'eau devient ronde.
+Cerf-volant|Le vent apprend à jouer.
+Vol|Un saut sans hâte de retomber.
+Ciel ouvert|La nuit reste un peu plus.
+Pique-nique|À deux, tout a meilleur goût.
+Fête|Même les feuilles dansent.
+Arc-en-ciel|La pluie rit.
+Berceuse|Le sommeil vient sur la pointe des pieds.
+@cosas
+une écharpe
+un grelot
+une graine bleue
+une cuillère en bois
+une carte
+un bouton doré
+une petite lampe
+une lettre fermée
+@dichos
+Ce n'est pas moi.
+C'est {x}.
+Ce n'est pas {x}.
+C'est {x} ou {y}.
+{x} ment.
+{x} dit la vérité.
+@motivos
+Je l'ai mis à l'abri de la pluie, sans oser le dire.
+Je voulais le réparer avant que ça se voie.
+Il s'est collé à mon dos. Je l'ai su aujourd'hui.
+C'était pour une surprise. Enfin, plus maintenant.
+Je l'ai trouvé et il m'a tenu compagnie.
+Je croyais que personne n'en voulait.
+Je voulais savoir ce que ça fait d'en avoir un.
+J'allais le rendre hier. Hier m'a échappé.
+@controles
+La Branche|Glisse sur les feuilles du bas et le monde voyage avec toi. Un appui suffit aussi.
+Le monde|Glisse sur le côté pour aller au lieu voisin.
+Caresses|Tête, ventre et pieds répondent autrement. Un est le coin préféré.
+La pousse|Tire vers le haut et lâche : décollage. Un appui fait sauter.
+Câlin|Laisse le doigt posé. Monte pour soulever, lâche pour un atterrissage joyeux.
+Le pinceau|Dessine un signe d'un trait. Chaque mot est aussi un bouton.
+Porter|Glisse la nourriture à la bouche, le savon ou l'eau sur la peau. Ou touche-les.
+La balle|Touche-la ou lance-la. Ne la laissez pas tomber.
+Manette|Croix : lieux et boutons. A touche, X pinceau, Y caresse, B retour.
+Clavier|1 à 8 lieux, T pinceau, B balle, C carnet, F photo, H cette fiche, flèche haut caresse.

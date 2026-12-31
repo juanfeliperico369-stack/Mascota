@@ -6,7 +6,7 @@ const RECETAS = {
   rubies: { i: ['granada', 'mango', 'uchuva'], s: 50, q: 30, c: '#C2224B', f: 2 }, mermelada: { i: ['uchuva', 'uchuva'], s: 26, q: 24, c: '#FF9E1F', f: 3 }, sancocho: { i: ['calabaza', 'maiz', 'papa'], s: 74, q: 16, c: '#D9B04A', f: 1 }, postre: { i: ['granada', 'mora', 'uchuva'], s: 44, q: 36, c: '#E37AA8', f: 0 }
 };
 const PLATOS = [...Object.keys(RECETAS), 'sopa'], platoDe = (k) => RECETAS[k] || { i: [], s: 30, q: 4, c: '#A8B35A', f: 1 };
-const AMIGOS = ['m', 'v', 'l', 'g', 'r'], HECHOS = ['mimar', 'comer', 'banar', 'dormir', 'jugar', 'sembrar', 'cosechar', 'vestir', 'pasear', 'cantar', 'foto', 'decorar', 'cocinar', 'visita'], ESPERA = 7 * 60000;
+const AMIGOS = ['m', 'v', 'l', 'g', 'r'], HECHOS = ['mimar', 'comer', 'banar', 'dormir', 'jugar', 'sembrar', 'cosechar', 'vestir', 'pasear', 'cantar', 'foto', 'decorar', 'cocinar', 'visita', 'palabra', 'caso', 'pelota'], ESPERA = 7 * 60000;
 /** Qué sale de la olla con esos ingredientes, sin importar el orden. */
 const mezcla = (l) => { const k = [...l].sort().join(); return Object.keys(RECETAS).find((r) => RECETAS[r].i.join() === k) || 'sopa'; };
 /** Cocina: gasta lo de la huerta y deja un plato. Devuelve null si falta algo. */
@@ -32,8 +32,9 @@ function atiende(S, ahora) {
 const despide = (S, ahora) => { S.visita = null; S.prox = ahora + ESPERA / 2; };
 /** Cada sello: cuánto va y cuánto pide. Mismo orden que @sellos. */
 const he = (k, n) => (S) => [S.hechos[k] || 0, n];
-const SELLOS = [he('mimar', 1), he('mimar', 300), he('comer', 50), he('banar', 15), he('dormir', 15), he('cosechar', 40), (S) => [S.paseos, 10], (S) => [S.paseos, 50], he('cantar', 20), he('foto', 10), he('vestir', 40), (S) => [TODOS.filter((j) => S.records[j]).length, TODOS.length], (S) => [S.recetas.length, 1], (S) => [S.recetas.length, 12], he('visita', 10), (S) => [AMIGOS.filter((k) => S.amigos[k] >= 3).length, 5],
-  (S) => [S.nivel - 1, 10], (S) => [S.nivel, 50], (S) => [S.nivel - 1, 100], (S) => [S.records.estrellas || 0, 8], (S) => [S.records.parejas || 0, 15], (S) => [S.tengo.length - BASE.length, 60], (S, h) => [h < 4 ? 1 : 0, 1], (S, h) => [h === 5 || h === 6 ? 1 : 0, 1]];
+const SELLOS = [he('mimar', 1), he('mimar', 300), he('comer', 50), he('banar', 15), he('dormir', 15), he('cosechar', 40), (S) => [S.paseos, 10], (S) => [S.paseos, 50], he('cantar', 20), he('foto', 10), he('vestir', 40), (S) => [Math.min(8, TODOS.filter((j) => S.records[j]).length), 8], (S) => [S.recetas.length, 1], (S) => [S.recetas.length, 12], he('visita', 10), (S) => [AMIGOS.filter((k) => S.amigos[k] >= 3).length, 5],
+  (S) => [S.nivel - 1, 10], (S) => [S.nivel, 50], (S) => [S.nivel - 1, 100], (S) => [S.records.estrellas || 0, 8], (S) => [S.records.parejas || 0, 15], (S) => [S.tengo.length - BASE.length, 60], (S, h) => [h < 4 ? 1 : 0, 1], (S, h) => [h === 5 || h === 6 ? 1 : 0, 1],
+  (S) => [VOCES.filter((k) => S.voc[k] >= SABE).length, 1], (S) => [VOCES.filter((k) => S.voc[k] >= SABE).length, 12], (S) => [S.frases.length, 8], (S) => [S.casos, 10], (S) => [S.peloteo, 10], (S) => [S.records.trazo || 0, 100]];
 /** El primer sello que se cumplió y no se tenía, o -1. Trae sus hojas. */
 function sella(S, hora) { const i = SELLOS.findIndex((f, k) => { if (S.sellos.includes(k)) return false; const [a, n] = f(S, hora); return a >= n; }); if (i >= 0) { S.sellos.push(i); S.hojas += 30; } return i; }
 /** Lo de este archivo en una partida que llega de fuera. */

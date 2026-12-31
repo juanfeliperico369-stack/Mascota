@@ -3,7 +3,8 @@
 
 | Idea para después | Por qué | Costo | Estado |
 |---|---|---|---|
-| Widget de Android con Ocobo | Recordar sin notificaciones | Medio | Propuesta |
+| Widget de Android con Ocobo | Recordar sin notificaciones | Medio | Hecho en la 2.0.0 |
+| Actividad en vivo de iPhone | La misma compañía en iOS; pide una app nativa y un Mac | Alto | Propuesta |
 | Visita entre dos celulares con un código, sin servidor | Comunidad sin recoger datos | Medio | Propuesta |
 | Cuaderno impreso de los cien capítulos | El texto ya existe; sirve de regalo y de producto | Bajo | Propuesta |
 | Stickers de WhatsApp con los gestos | Difusión natural | Bajo | Propuesta |

@@ -7,7 +7,7 @@ const IRIS = { nuez: ['#3B2A3F', '#7A4B3A'], estrella: ['#1D2A5A', '#FFD23A'], s
 const PIELES = { lisa: 0, musgo: 1, ondas: 2, cristal: 3, rayas: 4, rombos: 5, retazos: 6, escarcha: 7, oro: 8, micelio: 9, galaxia: 10, lunares: 11 };
 const HUE = 512, HUA = 600;
 const Bicho = {
-  t: 0, x: 0, z: .55, yaw: 0, meta: 0, ges: { ...GESTOS.calma }, gesto: 'calma', pose: 'quieta', tp: 0, sq: 0, sqv: 0, mirar: [0, 0], ojo: [0, 0], parpT: 2, parpK: 1, brillo: 0, espuma: [], ladeo: 0,
+  t: 0, x: 0, z: .55, yaw: 0, meta: 0, ges: { ...GESTOS.calma }, gesto: 'calma', pose: 'quieta', tp: 0, sq: 0, sqv: 0, mirar: [0, 0], ojo: [0, 0], parpT: 2, parpK: 1, brillo: 0, espuma: [], ladeo: 0, tira: 0, planea: 0, cargada: false,
   arma() { this.lienzo = document.createElement('canvas'); this.lienzo.width = HUE; this.lienzo.height = HUA; this.cx = this.lienzo.getContext('2d'); this.ropa = {}; this.k = ''; this.ck = ''; this.cuerpo = this.cop = null; this.caraK = ''; },
   viste(S) {
     const a = S.yo, g = lim(S.nivel / 70), k = [Math.round(g * 12), a.ancho, a.alto].join(); if (k !== this.k || !this.cuerpo) { this.k = k; this.med = medidas(Math.round(g * 12) / 12, a.ancho, a.alto); this.cuerpo = GL.malla(esculpe(this.med), this.cuerpo); }
@@ -24,12 +24,12 @@ const Bicho = {
     this.parpT -= dt; if (this.parpT < 0) this.parpT = 2 + Math.random() * 3.5; this.parpK = this.parpT < .13 ? Math.abs(this.parpT - .065) / .065 : 1;
     for (const i of [0, 1]) this.ojo[i] = hacia(this.ojo[i], this.mirar[i], 8, dt);
     // Rebote de resorte: igual a cualquier velocidad de pantalla
-    for (let r = dt; r > 0; r -= .008) { const h = Math.min(r, .008); this.sqv += (-170 * this.sq - 11 * this.sqv) * h; this.sq += this.sqv * h; } this.sq = lim(this.sq, -.35, .35);
-    if (this.vy || this.y > 0) { this.y += this.vy * dt; this.vy -= 13 * dt; if (this.y <= 0) { this.y = 0; this.sqv += Math.min(4, -this.vy * .9); this.vy = 0; } }
-    const d = this.meta - this.x; this.anda = Math.abs(d) > .04; if (this.anda) { const v = Math.min(Math.abs(d) * 3.2, 9); this.x += Math.sign(d) * Math.min(Math.abs(d), v * dt); this.yaw = hacia(this.yaw, Math.sign(d) * 1.25, 9, dt); this.ritmo = lim(v / 4, .5, 1.6); } else { this.x = this.meta; this.yaw = hacia(this.yaw, this.pose === 'gira' ? this.yaw + 3 : this.giro || 0, 6, dt); }
+    for (let r = dt; r > 0; r -= .008) { const h = Math.min(r, .008); this.sqv += (-170 * this.sq - 11 * this.sqv) * h; this.sq += this.sqv * h; } this.sq = lim(this.sq, -.35, .35); if (this.tira) { this.sq = -this.tira; this.sqv = 0; }
+    this.planea = Math.max(0, this.planea - dt); if (this.cargada) this.vy = 0; else if (this.vy || this.y > 0) { this.y += this.vy * dt; this.vy -= (this.planea && this.vy < 0 ? 1.1 : 13) * dt; if (this.y <= 0) { this.y = 0; this.sqv += Math.min(4, -this.vy * .9); this.vy = 0; } }
+    const d = this.meta - this.x; this.anda = Math.abs(d) > .04; if (this.anda) { const v = Math.min(Math.abs(d) * 3.2, 9 + Math.max(0, Math.abs(d) - PASO) * 4); this.x += Math.sign(d) * Math.min(Math.abs(d), v * dt); this.yaw = hacia(this.yaw, Math.sign(d) * 1.25, 9, dt); this.ritmo = lim(v / 4, .5, 1.6); } else { this.x = this.meta; this.yaw = hacia(this.yaw, this.pose === 'gira' ? this.yaw + 3 : this.giro || 0, 6, dt); }
   },
   huesos() {
-    const m = this.med, t = this.t, B = []; let resp = Math.sin(t * 2.1) * .014, br = [.12 + Math.sin(t * 2.1) * .05, .12 + Math.sin(t * 2.1 + .4) * .05], ba = [0, 0], pi = [0, 0], ca = [0, 0, Math.sin(t * .9) * .03], cu = [0, 0, 0], col = Math.sin(t * 3) * .25, y = 0, acu = 0;
+    const m = this.med, t = this.doce ? Math.floor(this.t * 12) / 12 : this.t, B = []; let resp = Math.sin(t * 2.1) * .014, br = [.12 + Math.sin(t * 2.1) * .05, .12 + Math.sin(t * 2.1 + .4) * .05], ba = [0, 0], pi = [0, 0], ca = [0, 0, Math.sin(t * .9) * .03], cu = [0, 0, 0], col = Math.sin(t * 3) * .25, y = 0, acu = 0;
     ca[1] = this.ojo[0] * .35; ca[0] = -this.ojo[1] * .22; const p = this.anda ? 'anda' : this.pose;
     if (p === 'anda') { const w = t * 11; pi = [Math.sin(w) * .8, -Math.sin(w) * .8]; ba = [-Math.sin(w) * .7, Math.sin(w) * .7]; y = Math.abs(Math.sin(w)) * .09; cu[2] = Math.sin(w) * .06; cu[0] = .1; }
     else if (p === 'baila') { const w = t * 7.5; cu[2] = Math.sin(w) * .17; ca[2] = -Math.sin(w) * .2; br = [1.4 + Math.sin(w) * .9, 1.4 - Math.sin(w) * .9]; y = Math.abs(Math.sin(w)) * .13; pi = [Math.max(0, Math.sin(w)) * -.5, Math.max(0, -Math.sin(w)) * -.5]; col = Math.sin(w * 2) * .7; }

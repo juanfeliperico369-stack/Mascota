@@ -9,6 +9,21 @@ Consultado en diciembre de 2026. Lo marcado con ⚠️ viene de una sola fuente 
 
 **Lectura propia:** el hueco no es «otra mascota que repite la voz». Es una con historia que termina, sin castigos, que funciona sin internet y no recoge datos.
 
+## Partidas reales miradas para la 2.0.0
+Se miraron grabaciones de gente jugando, no trailers. Las capturas no están en el repositorio.
+
+| Juego | Qué se vio | Qué salió de ahí, a nuestra manera |
+|---|---|---|
+| [Nintendogs, demostración en vivo](https://archive.org/details/gt_raw_e3_2005_nintendogs_demo_1800) | Cada parte del cuerpo contesta distinto | Cabeza, panza, pies, brote y un rincón favorito |
+| [Hey You, Pikachu!](https://archive.org/details/using-my-words-hey-you-pikachu) | Que entienda mal es lo gracioso | La primera lectura de una palabra sale al revés |
+| [Pou](https://archive.org/details/youtube-Cd5dwzm-MCw) y [My Talking Tom](https://archive.org/details/New-Video-of-My-Talking-Tom-Gameplay) | Mucho botón y poco contacto; cada lugar es una pantalla aparte | La Rama: el mundo viaja con el dedo, sin cortes |
+| [Okami](https://archive.org/details/youtube-PaWpEt_oxU0) | Dibujar cambia el mundo | Palabras que el mundo recuerda, con la letra de cada quien |
+| [Chao Garden](https://archive.org/details/sonic-adventure-2-chao-garden-attackingtucans) | Verla vivir sin hacer nada también gusta | El modo barra y la compañía |
+| [LocoRoco](https://archive.org/details/vf_locoroco_remastered_ql_05102017_lkkksdfs_1800) | Un cuerpo blando que rebota da risa | Trazo y el brote que se estira |
+| [TBH: Task Bar Hero](https://store.steampowered.com/app/3678970/TaskBar_Hero/) | Un juego que vive en la barra de tareas | Modo barra en PC |
+
+**Normas que cambiaron el diseño:** desde Android 14 la persona puede quitar una notificación fija ([Android](https://developer.android.com/about/versions/14/behavior-changes-all)), y Play pide justificar cada servicio permanente ([Google](https://support.google.com/googleplay/android-developer/answer/13392821)). Por eso no hay servicio y, si se quita, no vuelve sola. Los controles siguen la [guía 107 de accesibilidad de Xbox](https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/107).
+
 ## Anuncios
 - ⚠️ Intersticial: US$12–25 por mil en EE. UU. y Canadá; US$3–8 en Latinoamérica, con piso de 1,5–4 (Monetizemore, Playio).
 - ⚠️ En Android bajó 11 % entre 2024 y 2025 (TopOn).

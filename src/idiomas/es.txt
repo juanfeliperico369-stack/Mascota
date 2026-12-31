@@ -138,7 +138,7 @@ a_quieto=Menos movimiento
 a_calma=Juegos tranquilos: sin perder ni correr
 a_zurda=Botones al otro lado
 a_boton=Jugar con un solo botón
-teclas=Teclado: 1 a 8 cambian de lugar, las flechas mueven, arriba mima, Esc cierra. Con un solo botón, el marco rosado recorre la pantalla y espacio escoge.
+teclas=Teclado: 1 a 8 cambian de lugar, las flechas mueven, arriba mima, Esc cierra. Con un solo botón, el marco rosado recorre la pantalla y espacio escoge. H: controles.
 todoabierto=Todo abierto
 todoabiertop=En esta versión todo está abierto desde el primer día. Si prefieres descubrirlo, gánalo jugando.
 a_ganar=Quiero ganarlo jugando
@@ -186,6 +186,55 @@ j_estrellas=Constelación
 ji_estrellas=Une las estrellas sin levantar el trazo ni repetir una línea. Toca la última para devolverte.
 j_parejas=Parejas
 ji_parejas=Voltea dos cartas y busca las que son iguales. Cada ronda trae más.
+pincel=Pincel
+tintap=Dibuja una palabra
+sigueesto=Sigue la línea con el dedo: {x}
+nolei=No alcancé a leer ese trazo. Otra vez, sin afán.
+sera=¿{x}? Déjame ver…
+casi=¡Eso! Ya casi se me queda.
+aprendio=¡Me la aprendí! {x}
+frasenueva=Frase nueva: {x}
+cuaderno=Cuaderno
+cuadernop=Cada palabra se le queda cuando la oye tres veces. Si la mimas justo después, aprende más rápido.
+frases=Frases
+frasesp=Dos palabras aprendidas, una tras otra, hacen algo nuevo.
+rincon=Su rincón favorito: {x}
+cabeza=Cabeza
+panza=Panza
+pies=Pies
+peloteo={x} pases seguidos
+abrazo=Abrazo
+pista=¿Y si me dibujas algo? Toca el pincel.
+controles=Controles
+caso=Caso
+casop=Exactamente una persona miente. ¿Quién lo tiene?
+casom=Toca una frase para marcarla. Toca un retrato para preguntarle.
+perdido=Se perdió: {x}.
+acusar=Preguntarle a {x}
+noes=Si fuera {x}, no saldría una sola mentira.
+cierto=Cierto
+mentira=Mentira
+fue=Fue {x}.
+casofin=Lo que decidas queda colgado en la cuerda del Claro.
+perdonar=Perdonar
+devolver=Pedir que lo devuelva
+a_doce=Dibujo a doce cuadros, como en papel
+barra=Modo barra
+barracasa=Volver a la casa
+barrasale=Cerrar
+a_compania=En las notificaciones
+companiap=Puedes darle de comer, mimarla y jugar sin abrir la app. También hay un recuadro para la pantalla de inicio.
+mimarla=Mimar
+escondite=Escondite
+donde=¿En cuál hoja está?
+aquiesta=¡Aquí estaba!
+noesta=Ahí no era. Otra vez.
+teacompana=Te acompaña desde aquí
+mientras=Lo que hicieron afuera: +{x} hojas
+j_trazo=Trazo
+ji_trazo=Dibuja ramas debajo para rebotar hacia arriba. La tinta se gasta y vuelve con las estrellas.
+t_palabra=Dile palabras con el pincel ({x})
+t_caso=Resuelve un caso del Claro
 @ramas
 La semilla
 La rama que canta
@@ -561,3 +610,67 @@ Buena memoria|15 parejas seguidas
 Baúl lleno|Consigue 60 regalos
 Trasnochar|Jueguen después de medianoche
 Primer rayo|Jueguen entre las 5 y las 7 de la mañana
+Primera palabra|Enséñale una palabra
+Diccionario|Enséñale las doce palabras
+Poeta|Descubre las ocho frases
+Buen oído|Resuelve 10 casos
+Que no caiga|10 pases seguidos con la pelota
+A pulso|Llega a 100 en Trazo
+@palabras
+Pelota
+Agua
+Luna
+Estrella
+Corazón
+Viento
+Rayo
+Salto
+Baile
+Risa
+Casa
+Bocado
+@combos
+Burbujas|El agua se vuelve redonda.
+Cometa|El viento aprende a jugar.
+Vuelo|Un salto que no tiene afán de caer.
+Cielo abierto|La noche se queda un rato más.
+Pícnic|Comer sabe mejor con alguien.
+Fiesta|Hasta las hojas bailan.
+Arcoíris|La lluvia se ríe.
+Canción de cuna|El sueño llega de puntillas.
+@cosas
+una bufanda
+un cascabel
+una semilla azul
+una cuchara de palo
+un mapa
+un botón dorado
+una lámpara pequeña
+una carta sin abrir
+@dichos
+Yo no fui.
+Fue {x}.
+{x} no fue.
+Fue {x}, o fue {y}.
+{x} miente.
+{x} dice la verdad.
+@motivos
+Lo guardé de la lluvia y me dio pena decirlo.
+Quería arreglarlo antes de que alguien lo notara.
+Se me pegó en la espalda. Me enteré hoy.
+Era para una sorpresa. Bueno, ya no.
+Lo encontré y me hizo compañía.
+Pensé que nadie lo quería.
+Quería saber cómo se siente tener uno.
+Se lo iba a devolver ayer. Ayer se me pasó.
+@controles
+La Rama|Desliza el dedo por las hojas de abajo y el mundo viaja con él. Un toque también sirve.
+El mundo|Desliza a los lados para ir al lugar vecino.
+Caricias|Cabeza, panza y pies contestan distinto. Uno es su rincón favorito.
+El brote|Estíralo hacia arriba y suéltalo: sale volando. Con un toque, salta.
+Abrazo|Deja el dedo quieto encima. Si subes, la alzas; si sueltas, cae contenta.
+El pincel|Dibuja un signo de un trazo. Cada palabra también es un botón.
+Llevar cosas|Arrastra la comida a la boca, y el jabón o el agua a la piel. O tócalos.
+La pelota|Tócala o lánzala. No la dejen caer.
+Control de juego|Cruceta: lugares y botones. A toca, X pincel, Y mima, B vuelve.
+Teclado|1 a 8 lugares, T pincel, B pelota, C cuaderno, F foto, H esta hoja, flecha arriba mima.

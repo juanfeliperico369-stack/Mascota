@@ -4,9 +4,9 @@ Copia esto para la IA que siga:
 > Continúas **Mascot**, el juego de mascota virtual 3D de OneZero (Infinite Tree), en `juanfeliperico369-stack/Mascota`. Lee, en orden: `PROTOCOLO-AUTOR.md`, este archivo, `docs/PLAN.md`, `docs/PEDIDOS.md`, `docs/BIBLIA.md` y la skill `mascota-desarrollo`. Contesta al autor en español de Colombia, con pocas palabras. No entregues demos: cada versión sale completa. Comprueba con `npm run construir && npm run prueba`; las pruebas largas, solo si el autor las pide. No audites a otras IA. Al terminar, actualiza el plan, los pedidos, la bitácora y este relevo.
 
 ## Dónde estamos
-**Sección cerrada el 29 de diciembre por pedido del autor.** Continúa la IA central, desde `ENTREGA-FINAL-1.3.0.md`.
+La sección la lleva la IA central desde el 30 de diciembre. El juego entero, lo medido y lo que falta: `INFORME.md`.
 
-Versión 1.3.0 completa en la rama `claude/focused-dirac-47vjos`, sin unir con `main`. Lo comprobado y lo que falta: `ACTUALIDAD.md`. Lo que depende del autor: `PREGUNTAS.md`.
+Versión 2.0.0 completa en la rama `claude/focused-dirac-47vjos`, sin unir con `main`. Lo comprobado y lo que falta: `ACTUALIDAD.md`. Lo que depende del autor: `PREGUNTAS.md`.
 
 ## Reglas que no cambian
 - Rama y luego PR cuando el autor lo pida. Nunca directo a `main`; nunca `push --force`.
@@ -27,4 +27,4 @@ Versión 1.3.0 completa en la rama `claude/focused-dirac-47vjos`, sin unir con `
 | Todo en un HTML | `node tools/todo.mjs` |
 
 ## Lo primero que haría
-Un celular modesto en la mano, medir y pulir los primeros cinco minutos.
+Un celular modesto en la mano: medir, probar la notificación y el recuadro, y pulir los primeros cinco minutos. Después, el modo barra en Windows.
