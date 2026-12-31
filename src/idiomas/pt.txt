@@ -1,0 +1,676 @@
+@ui
+lema=a semente da Árvore Infinita
+intro=Uma semente se soltou da Árvore Infinita. Caiu nas suas mãos.
+vuelve={n} estava esperando você.
+empezar=Receber
+seguir=Continuar
+volver=Voltar
+salir=Sair
+cerrar=Fechar
+sunombre=Nome
+nivel=Anel
+hojas=folhas
+crecer=Crescer!
+listo=Tudo pronto. {n} pode crescer.
+cuento=História
+ajustes=Ajustes
+foto=Foto
+marco=Moldura
+lejos=Ver o galho inteiro
+hambre=Fome
+limpio=Limpeza
+energia=Energia
+animo=Ânimo
+nido=Ninho
+cocina=Cozinha
+poza=Poço
+hamaca=Rede
+huerta=Horta
+taller=Ateliê
+claro=Clareira
+camino=Caminho
+verla={n} está em: {z}. Parece {a}.
+g_calma=em paz
+g_feliz=feliz
+g_risa=morrendo de rir
+g_triste=triste
+g_sueno=com sono
+g_duerme=dormindo
+cosquillas=Cócegas
+cantar=Cantar
+saberes=Saberes
+jabon=Sabão
+agua=Água
+ahoraagua=Já tem espuma. Agora, água.
+dormir=Dormir
+despertar=Acordar
+sembrar=Plantar
+regar=Regar
+cosechar=Colher
+minutos={x} min
+ropa=Roupas
+cuerpo=Corpo
+estilos=Estilos
+casa=Casa
+pasear=Passear
+paseo=Passeio
+jugar=Jogar
+otravez=De novo
+record=Recorde
+nuevorecord=Novo recorde!
+calma=Modo tranquilo
+j_cosecha=Colheita
+j_rama=Galho acima
+j_eco=Eco
+j_savia=Seiva
+j_vuelo=Sâmara
+j_bosque=Bosque
+ji_cosecha=Pegue as frutas. Seguir o pedido lá em cima vale mais. Pedra não se come.
+ji_rama=Toque à esquerda ou à direita para subir. Desvie dos galhos secos.
+ji_eco=Ouça a melodia e repita. A cada vez, ela cresce uma nota.
+ji_savia=Gire as peças até a seiva chegar a todas as flores. Sem pressa.
+ji_vuelo=Segure o dedo para subir, solte para descer. Junte as luzes.
+ji_bosque=Junte três iguais e eles viram algo maior. O bosque acaba quando não cabe mais nada.
+t_mimar=Faça carinho {x} vezes
+t_comer=Dê comida ({x})
+t_banar=Dê um banho completo
+t_dormir=Cuide de uma boa noite de sono
+t_jugar=Joguem na Clareira ({x})
+t_sembrar=Plante na horta ({x})
+t_cosechar=Colha ({x})
+t_vestir=Mude algo no Ateliê
+t_pasear=Saiam para passear
+t_cantar=Cantem juntos no Ninho
+t_cocinar=Cozinhe algo na panela
+t_foto=Tire uma foto
+t_decorar=Mude algo na casa
+t_record={j}: chegue a {x}
+baul=O Ateliê
+s_crear=Forma
+s_cabeza=Cabeça
+s_cara=Rosto
+s_cuello=Pescoço
+s_espalda=Costas
+s_copa=Copa
+s_piel=Pele
+s_ojos=Olhos
+s_estilo=Estilo
+s_deco=Casa
+c_tono=Cor
+c_sat=Intensidade
+c_luz=Claridade
+c_ancho=Largura
+c_alto=Altura
+nada=Nada
+llega=Chega com o anel {x}, “{c}”. Você também pode adiantar com folhas.
+faltan=Faltam {x} folhas. Você ganha jogando, passeando e crescendo.
+b_comida=Maçã
+b_copa=Ocobo
+b_piel=Lisa
+b_ojos=Noz
+b_estilo=Tinta
+cuentop=Cada anel guarda uma página. Toque em uma para reler.
+regalo=Agora é de vocês
+ponerselo=Usar
+p_m=Miga
+p_v=Vela
+p_l=Seu Líquen
+p_g=Gris
+p_r=A Raiz
+saberesp=Coisas verdadeiras sobre árvores. A cada seis anéis chega outra.
+cantarp=Toque uma melodia. Quando você parar, {n} devolve do seu jeito.
+tararear=Cantarolar
+micp=O microfone só ouve o tom. Nada é gravado nem sai do seu aparelho.
+responde=Respondeu!
+oyendo=Ouvindo…
+nadaoi=Não deu para ouvir bem. Tente mais perto.
+sinmic=O microfone está desligado para esta página. As teclas também cantam.
+idioma=Idioma
+a_musica=Música
+a_sonido=Sons
+a_vibra=Vibração
+paratodos=Para todas as pessoas
+a_letra=Tamanho da letra
+a_contraste=Mais contraste
+a_lectura=Letras mais espaçadas
+a_efectos=Luz e efeitos
+a_quieto=Menos movimento
+a_calma=Jogos tranquilos: sem perder nem correr
+a_zurda=Botões do outro lado
+a_boton=Jogar com um só botão
+teclas=Teclado: 1 a 8 mudam de lugar, as setas movem, para cima faz carinho, Esc fecha. Com um só botão, a moldura rosa percorre a tela e a barra de espaço escolhe. H: controles.
+todoabierto=Tudo aberto
+todoabiertop=Nesta versão, tudo está aberto desde o primeiro dia. Se preferir descobrir, ganhe jogando.
+a_ganar=Quero ganhar jogando
+saltar=Pular este anel
+abrirtodo=Abrir tudo
+abrirtodop=Uma única vez: sem anúncios e com tudo aberto para sempre. Jogando também se consegue tudo.
+restaurar=Já comprei
+partida=Seu jogo
+partidap=Ele vive só neste aparelho. Copie para levar a outro.
+copiar=Copiar jogo
+copiado=Copiado
+traer=Trazer jogo
+pegar=Cole seu jogo aqui
+nosirve=Esse texto não é um jogo salvo. Copie inteiro e tente de novo.
+borrar=Começar de novo
+seguro=Apaga tudo o que vocês viveram e não dá para desfazer.
+acerca=Sobre
+creditos=Um jogo da OneZero para a Infinite Tree.
+privacidad=Não pede conta nem dados. O que acontece aqui fica no seu aparelho.
+pagina=Página oficial
+descargar=Downloads
+donar=Doar
+gracias=Obrigado. Agora é seu.
+anuncio=Anúncio
+hermano=Outro galho da mesma árvore.
+conocer=Conhecer
+sin3d=Este navegador não consegue desenhar em 3D. Atualize ou tente outro.
+olla=Panela
+ollap=Escolha duas ou três coisas da horta. Se acertar, a receita fica. Se não, sai sopa, que também serve.
+cocinar=Cozinhar
+recetario=Livro de receitas
+recetanueva=Receita nova: {x}
+seprepara=Prepara-se com
+vino={x} veio visitar
+dar=Dar
+luego=Agora não
+notienes=Você ainda não tem isso. Planta-se na horta ou cozinha-se na panela.
+amigos=Amizades
+amigosp=Quando você ajuda quem visita, essa visita conta algo dela.
+sellos=Selos
+sellosp=O que vocês viveram juntos. Cada selo traz 30 folhas.
+sellonuevo=Selo novo: {x}
+reiniciar=Recomeçar
+j_estrellas=Constelação
+ji_estrellas=Una as estrelas num só traço, sem repetir linha. Toque na última para voltar.
+j_parejas=Pares
+ji_parejas=Vire duas cartas e ache as iguais. Cada rodada traz mais.
+pincel=Pincel
+tintap=Desenhe uma palavra
+sigueesto=Siga a linha com o dedo: {x}
+nolei=Não consegui ler esse traço. De novo, sem pressa.
+sera={x}? Deixa eu ver…
+casi=Isso! Já quase aprendi.
+aprendio=Aprendi! {x}
+frasenueva=Frase nova: {x}
+cuaderno=Caderno
+cuadernop=Uma palavra fica depois de ouvida três vezes. Com carinho logo depois, fica mais rápido.
+frases=Frases
+frasesp=Duas palavras aprendidas, uma após a outra, fazem algo novo.
+rincon=Cantinho favorito: {x}
+cabeza=Cabeça
+panza=Barriga
+pies=Pés
+peloteo={x} passes seguidos
+abrazo=Abraço
+pista=E se você me desenhar algo? Toque no pincel.
+controles=Controles
+caso=Caso
+casop=Exatamente uma pessoa mente. Quem está com isso?
+casom=Toque numa frase para marcá-la. Toque num retrato para perguntar.
+perdido=Sumiu: {x}.
+acusar=Perguntar a {x}
+noes=Se fosse {x}, não haveria exatamente uma mentira.
+cierto=Verdade
+mentira=Mentira
+fue=Foi {x}.
+casofin=O que você decidir fica pendurado no varal da Clareira.
+perdonar=Perdoar
+devolver=Pedir de volta
+a_doce=Desenho a doze quadros, como no papel
+barra=Modo barra de tarefas
+barracasa=Voltar para casa
+barrasale=Fechar
+a_compania=Nas notificações
+companiap=Dê comida, faça carinho e brinque sem abrir o app. Também há um widget para a tela inicial.
+mimarla=Carinho
+escondite=Esconde-esconde
+donde=Em qual folha está?
+aquiesta=Estava aqui!
+noesta=Não era aí. De novo.
+teacompana=Fazendo companhia
+mientras=O que fizeram lá fora: +{x} folhas
+j_trazo=Traço
+ji_trazo=Desenhe galhos embaixo para quicar para cima. A tinta acaba e volta com as estrelas.
+t_palabra=Diga palavras com o pincel ({x})
+t_caso=Resolva um caso da Clareira
+@ramas
+A semente
+O galho que canta
+O galho dos elementos
+O galho das rodas
+O galho do caos
+O galho dos ofícios
+O galho adormecido
+O galho cortado
+A raiz
+A próxima árvore
+@historia
+Algo cai do céu|Uma semente caiu nas suas mãos. Pesa pouco. Está morninha, como se viesse correndo.|Já cheguei? Ou ainda estou caindo?
+A primeira mordida|{n} come meia maçã, guarda a outra metade e esquece onde. Assim nascem alguns bosques.|Eu tinha um buraco dentro de mim. E ele fazia barulho.
+Barro|{n} se suja de tanta curiosidade. Você limpa o barro; a curiosidade fica.|Barro não é sujeira. É terra que quis vir junto.
+A primeira noite|{n} nunca tinha visto a luz ir embora. Pergunta se o sol quebrou.|Fica até eu dormir. Depois também.
+Um livro enorme|De outro galho cai um livro maior que {n}. Aberto de cabeça para baixo, faz rir do mesmo jeito.|Aqui diz que alguém ficou triste e escreveu bonito.
+Plantar é esperar|{n} enterra um caroço e se senta para olhar. Passa um minuto. Passa outro.|E se a gente agradecer antes, só por garantia?
+A casca|{n} encontra a própria casca quebrada e usa de chapéu. Como casa, já não serve.|Eu cabia aqui. Que esquisito é lembrar.
+Miga, a cartógrafa|Chega uma formiga com um mapa maior que ela. Diz que a Árvore Infinita tem um problema.|Os galhos estão secando. Ninguém cuida deles. Eu só tomo nota.
+Meu nome|{n} treina o próprio nome diante da água. O reflexo diz ao mesmo tempo, e isso parece boa companhia.|Se alguém sabe como eu me chamo, não estou mais perdido.
+A primeira decisão|Miga dobra o mapa. Há um caminho para o galho que canta. {n} olha para você antes de dar o passo.|Você vem? Não pergunto por medo. Bom, um pouquinho.
+O silêncio do galho|No galho que canta, nada mais soa. {n} anda na ponta dos pés para não acordar o silêncio.|O silêncio é uma canção que perdeu a letra?
+Vela|Uma luz se esconde atrás de uma folha. É uma vaga-lume que tem medo do escuro.|Não olhe para mim. Quando eu apago, dá para notar.
+Cada um no seu compasso|Vela pisca sem ritmo. {n} acompanha com o pé. De repente, os dois erros soam como dança.|Fomos nós que fizemos isso?
+O que soa por dentro|{n} encosta a orelha na casca da árvore. Lá dentro a água sobe, devagar, como há duzentos anos.|A árvore não está calada. Ela fala baixinho.
+O toca-discos|Num oco há um toca-discos. A agulha percorre o disco volta por volta, como quem lê um tronco.|Um disco é uma árvore que se lembra de uma canção.
+A nota que falta|Falta uma nota na canção. Procuram por toda parte. Vela sabe qual é e tem vergonha de dizer.|Achei que ia soar mal se fosse eu.
+Cantar com medo|Vela canta tremendo. A nota sai torta, e é exatamente a certa.|Ela estava com medo e cantou. Não é “mas”. É “e”.
+Público|Aparecem grilos, sapos, uma coruja. Ninguém aplaude: todos respondem.|Anotado: uma canção é um lugar onde cabem vários.
+Apagão|As luzes somem de uma vez. Vela treme, respira e se acende. É a única luz, e basta.|O medo não passou. A solidão, sim.
+Broto novo|O galho que canta solta uma folha nova. Ao longe soa outra coisa: o clique de uma tesoura.|Isso não é música. Vamos.
+Não tocar|Tudo aqui borbulha. Uma placa diz “Não tocar”. {n} já tocou.|A placa chegou tarde.
+Do que eu sou feito|Carbono, água, um pouco de ferro. O mesmo que o lulo, uma fruta dos Andes, que Miga e que você, em outra ordem.|Então o lulo é parente? Desculpa, lulo.
+Primeira tentativa|Querem acordar o galho com uma mistura. Sai fumaça verde e cheiro de meia.|Tentativa um: serviu para saber que não é.
+Nona tentativa|Cada erro fecha um caminho falso. No nono, já quase se vê o certo.|Estamos errando cada vez melhor.
+O frasco|Alguém deixou um frasco com um bilhete: “Se explodir, anote. Se não explodir, também”.|Finalmente, alguém sério.
+O que não se vê|Quase todo o peso de uma árvore já foi um gás que ninguém via. {n} sopra na própria mão, para ver.|Então respirar é emprestar coisas uns aos outros.
+Vizinhas|Miga apresenta as primas: elas moram dentro de uma embaúba. A árvore dá casa e comida; elas a defendem.|Não é amor. Bom. Depende de como você mede.
+A pergunta de Vela|Vela pergunta o que acontece se o galho não acordar. {n} pensa muito e se senta ao lado dela.|Obrigada por não inventar uma resposta.
+Reação|Todas as mãos aquecem a mistura. Uma gota cai no galho. Não acontece nada. Depois acontece tudo.|Explodiu para cima! Em flor!
+Um corte limpo|Entre as folhas novas há um corte recente, feito com cuidado.|Quem corta assim não odeia a Árvore. Isso me preocupa mais.
+O galho das rodas|Um vale cercado de montanhas, e uma cidade que sobe pelas encostas. Todo mundo vai para algum lugar.|E onde fica “algum lugar”?
+Aprender a cair|{n} anda de bicicleta. Cai para a direita, para a esquerda e, para variar, para a frente.|O chão está sempre me esperando.
+Manga com sal|Um senhor dá manga a eles. Não pergunta nada. Diz “vão com cuidado”, e isso basta.|Alguém que não sabe meu nome cuidou de mim.
+Hora do rush|Cinco trens, mil pressas. {n} perde Miga no meio de tantos sapatos.|Aqui embaixo! Como sempre!
+O trem|Encontram um trenzinho que ninguém usava. Quando ele se move, o galho inteiro estala, como quem se espreguiça.|Um caminho que ninguém percorre se apaga. Esse é o problema da Árvore.
+A corrida|Um corredor desafia a turma. {n} está ganhando, vê uma flor na calçada e freia.|Perdi a corrida e ganhei a flor. Está um a um.
+A subida|A ladeira não acaba. Sobem contando árvores em vez de passos, e assim ela encurta.|Daqui, as luzes lá embaixo parecem a minha família.
+Tarde demais|Chegam tarde à estação. Lá está Gris, guardando a tesoura.|Boa noite. Eu não corto o que vive. Corto o que pesa.
+O que Gris disse|Ele diz que a Árvore cresceu demais e vai se partir. {n} não sabe se acredita.|Cuidar também é decidir. A sua vez vai chegar.
+Chegar|O galho das rodas volta a se mover, sem pressa. {n} não olha o mapa. Olha para você.|Com você, não importa se falta muito.
+Terça-feira|No galho do caos, chove para cima às terças. Hoje é terça.|Meu mapa diz “não sei”. Nunca tinha dito isso.
+Perca a vez|Umas cartas distribuem a sorte. {n} tira “Perca a vez” e aproveita para lanchar.|Não tirei uma carta boa. Tirei um lanche bom.
+Regras novas|As regras mudam a cada minuto. Quem grita mais acha que está ganhando.|E se a gente jogar de ninguém ganhar?
+Ardido|{n} aposta que a pimenta não arde. Arde. O caos ri; {n} também, chorando.|Eu escolhi isso! Eu sozinho!
+Embaralhar|Todos recebem cartas iguais. É perfeito e chatíssimo. Alguém embaralha, e o riso volta.|O justo é o baralho. O divertido é não saber.
+A culpa|Uma ponte se quebra. {n} acha que foi por ter desejado que algo acontecesse. Não foi.|Duas coisas acontecerem juntas não quer dizer que uma trouxe a outra.
+Duas ideias|{n} quer ficar e quer ir embora, ao mesmo tempo. Descobre que cabem as duas coisas.|Não estou confuso. Estou inteiro e discutindo.
+Chuva roxa|Chovem flores de jacarandá. Ninguém planejou. Ninguém teria planejado tão bem.|Às vezes o caos acerta.
+A coroa torta|O caos oferece o comando. {n} experimenta a coroa: fica torta, e pesa.|Com isto não consigo olhar para cima.
+Metade do caminho|O galho do caos reverdece, torto e contente. Miga conta os anéis duas vezes.|Cinquenta. Não achei que a gente chegasse. Não falei por educação.
+O galho dos ofícios|Pincéis, agulhas, um relógio sem tampa. Tudo está pela metade, e cheira bem.|Onde é que se aprende a começar?
+Retalhos|Uma costureira trabalha com sobras. Diz que uma colcha é um monte de despedidas que aquecem.|Quero uma que tenha um pedacinho de hoje.
+Três pontas|{n} tricota um cachecol. Sai com três pontas. Todos juram que é assim que se usa.|Eu moro na terceira ponta. É quentinho.
+A favor do veio|O carpinteiro perdeu um dedo, não a paciência. Ensina a lixar: a favor do veio, nunca contra.|Como pentear alguém que está bravo.
+O retrato|{n} pinta Vela. Sai um borrão amarelo. Vela chora, e não é porque ficou feio.|É assim que eu me sinto por dentro. Como você soube?
+Para que serve?|Um contador pergunta para que serve cada coisa. Ninguém responde. Uma criança pinta um bigode nele.|Serviu.
+O botão|Falta um olho num boneco. {n} costura um botão. Ficou diferente, e ficou.|Consertado não é igual a novo. É mais.
+Duas semanas por ano|A cerejeira floresce duas semanas por ano. No resto do tempo, trabalha nisso.|Eu também estou florescendo. Só que não aparece.
+Rascunho|Gris entra no ateliê. Olha um desenho ruim por muito tempo. Não corta.|Eu também fazia coisas. Antes de aprender a tirá-las.
+Assinar|O galho dos ofícios rebrota. {n} assina o cachecol com uma pegada.|Fiz mal e fui eu que fiz. Gosto das duas coisas.
+Frio|O vento apaga as cores. Caem três folhas de {n}, que corre para colar de volta.|Estou acabando de mim!
+A ruana|Uma senhora empresta a eles sua ruana, um manto grande de lã. “Devolvam quando fizer sol”, diz, e não pergunta quando.|Aqui dentro cabe todo mundo. Até a senhora.
+Guardar|No inverno as árvores não morrem: guardam. Soltam a folha para salvar o galho.|Soltar é uma estratégia. Está comprovado.
+Sopa|Há três batatas e cinco bocas. Sai sopa para sete.|A conta não fecha. Mais um prato, por favor.
+Dias cinzentos|{n} não quer brincar. Nada dói. Você se senta ao lado e não diz “anime-se”.|Obrigado por não acender a luz na minha cara.
+Uma piada ruim|Miga conta uma piada. É péssima. {n} ri um pouquinho, pela primeira vez em três dias.|Tenho mais quarenta. É uma ameaça.
+A noite mais longa|É a noite mais longa do ano. Vela faz as contas: a partir de amanhã, cada dia traz um pouquinho mais de luz.|Um pouquinho. Com isso eu começo.
+A araucária|A araucária não solta as folhas: aguenta de pé. Não é melhor nem pior. É o jeito dela.|Tem gente que chora e gente que lava a louça.
+Debaixo da neve|{n} cava. Sob a neve, a terra está menos fria e cheia de raízes acordadas.|Ela estava trabalhando! E ninguém acreditava.
+Degelo|Cai a primeira gota. O galho adormecido boceja. Na cabeça de {n} desponta um broto verde.|Não voltei a ser como antes. Voltei a ser.
+O corte|Onde o caminho seguia, há ar. Gris cortou o galho inteiro.|Vocês chegaram tarde. Eu também.
+Raiva|{n} grita até ficar sem voz. Você não pede calma.|Ainda não quero entender!
+O que havia ali|Miga lê em voz alta tudo o que vivia naquele galho. Leva a noite inteira.|Quarenta ninhos. Um balanço. Uma padaria.
+Cicatriz|Uma árvore não cura suas feridas: ela as fecha dentro de si e cresce em volta. A marca fica lá dentro.|Então não se apaga. Se abraça.
+A tesoura|Gris põe a tesoura no chão. Suas mãos tremem. A casa dele ficava naquele galho.|Estava doente. Ia cair em cima dos outros. Ninguém mais quis fazer isso.
+A metade|{n} não diz “não faz mal”, porque faz. Oferece a Gris metade do lanche.|Ainda não passou. Mas você está com fome.
+O salgueiro|Sob o salgueiro, cada um diz um nome de quem sente falta. O vento não leva nenhum.|Achei que dizer doía mais que calar. Era o contrário.
+Sementes com asas|O galho caído guardava sementes com asas. {n} solta uma por uma. Elas giram para chegar mais longe.|O galho acabou, e olha só como ele viaja!
+Gris aprende|{n} ensina Gris a semear. É difícil para ele: tem que abrir a mão.|Anos com ela fechada. Não sabia que servia para isto.
+A beira|Do corte nasce um broto, pequeno e teimoso. O caminho continua, mas para baixo: até a raiz.|O mapa acabou. Daqui em diante, desenho eu.
+Embaixo|Embaixo não há céu: há teto de terra. Vela vai na frente. Ninguém pediu.|Estou com medo. Venham atrás de mim.
+Seu Líquen|Algo fala com duas vozes. É um fungo e é uma alga, que há muito decidiram ser um só.|Eu sou Líquen. Somos. É longo de explicar.
+A rede|As raízes se tocam por fios de fungo finíssimos. Por ali passam água, açúcar e, segundo alguns, notícias.|Tem gente que exagera com isso. Mas alguma coisa passa. Isso sim.
+Máscaras|Cada um encontra uma máscara de casca. A de {n} é igual ao seu rosto.|Conferi. Sou eu dos dois lados.
+Boa noite, caracol|Na pedra há um caracol de cem milhões de anos. {n} lhe deseja boa noite.|Nada se perde. Muda de letra.
+Quem plantou a Árvore?|{n} finalmente pergunta. Líquen ri com uma voz e chora com a outra.|Não plantaram uma vez. Plantam todos os dias.
+Âmbar|Dentro do âmbar há uma imagem: mãos que recebem uma semente. São as suas mãos.|Eu esperava por você desde antes de cair.
+O segredo|A Árvore não seca de velhice. Uma história de que ninguém cuida vira madeira morta.|Não preciso que me salvem. Preciso de companhia.
+Devagar|Um caracol os acompanha por um trecho. Levam o triplo do tempo e veem o triplo das coisas.|A pressa nunca fez uma árvore crescer.
+O que você é|A Raiz diz sem rodeios: {n} não é uma semente qualquer. É a semente da próxima árvore.|Toda árvore infinita começou cabendo numa mão.
+Contar estrelas|Ninguém fala na subida. {n} conta estrelas e, quando cansa, conta de trás para a frente.|Se eu me plantar, fico parado para sempre?
+Vela responde|Vela pensa. Um poste de luz não viaja, diz, mas é de ver quanta gente ele acompanha.|Ficar não é se apagar.
+Presentes, por via das dúvidas|Todos chegam com presentes. {n} não entende por que falam como se já fosse despedida.|Não estou chorando. Sou uma formiga. É a poeira.
+O jantar|Jantam durante quatro horas. Ninguém vai lembrar o que comeram. Todos vão lembrar as risadas.|Fazia tempo que não guardavam lugar para mim.
+O lugar|Miga encontra o lugar. Não é o mais alto nem o mais bonito. É onde faz falta.|Medi três vezes. É aqui, bem no meio da vida.
+Medo e flores|{n} tem medo. As flores nascem assim mesmo. Acontece que elas não fazem fila.|Dá para estar pronto e tremendo?
+A pergunta|{n} olha para você por muito tempo. Não pergunta se você vai lembrar.|E de você, quem cuida?
+A Árvore se abaixa|A Árvore baixa um galho para ver {n} de perto. Todas as folhas se calam ao mesmo tempo.|Alguém cuidou de você sem saber tudo o que você era. É assim que se faz.
+A noite anterior|Dormem todos juntos no ninho. Miga ronca. Vela deixa uma luzinha acesa.|Fica até eu dormir. Depois também.
+A próxima árvore|{n} não se planta: planta a semente que levava no peito desde o primeiro dia. Ela brota. E {n} continua ao seu lado, com cem anéis e o mesmo dente.|Uma árvore nunca deixa de ser semente. Leva por dentro. O que vamos fazer amanhã?
+@decisiones
+Ir já, ver o que há|Perguntar primeiro a Miga
+Seguir o som da tesoura|Ficar mais uma noite cantando
+Guardar uma amostra do corte|Cobrir com uma folha
+Deixar Gris ir embora|Convidar Gris para a viagem
+Comemorar com todos|Estudar o mapa
+Dar o cachecol de presente|Ensinar a fazer
+Devolver a ruana dobrada|Abraçar a senhora
+Descer primeiro|Descer de mãos dadas
+Fazer mil perguntas|Escutar em silêncio
+Dar o primeiro salto|Regar devagar
+@finales
+A nova árvore cresce cheia de portas. {n} não sabe o que há atrás de nenhuma, e acha perfeito.
+A nova árvore cresce para o lado do vento. {n} ri: a quem será que puxou?
+A nova árvore cresce devagar e por igual. À sua sombra ninguém tem pressa.
+A nova árvore cresce larga, com galhos baixos, para que qualquer um possa subir. {n} queria assim.
+@regalos
+Amora
+Lenço vermelho
+Pele de musgo
+Touca de dormir
+O livro enorme
+Tomate
+Sua própria casca
+Mochila de viagem
+Olhos de estrela
+Estilo aquarela
+Fones de ouvido
+Milho
+Copa de ipê-amarelo
+Guizo
+O toca-discos
+Pele de ondas
+Óculos redondos
+Olhos sonhadores
+Asas de vaga-lume
+Estilo neon
+Óculos de laboratório
+Lulo
+Pele de cristal
+Chapéu funil
+O frasco
+Átomo de bolso
+Copa de embaúba
+Olhos em espiral
+Tanques de bolhas
+Estilo gravura
+Apito
+Capacete
+Manga
+Pele listrada
+O trem
+Viseira de corrida
+Copa de bordo
+Capa
+Boné com hélice
+Estilo riso
+Cartola
+Máscara de baile
+Pele de losangos
+Pimenta
+As cartas
+Gravata-borboleta
+Olhos diferentes
+Copa de jacarandá
+Coroa torta
+Estilo noir
+Boina
+Pele de retalhos
+Cachecol de três pontas
+Abóbora
+O cavalete
+Bigode pintado
+Olhos de botão
+Copa de cerejeira
+Aljava de pincéis
+Estilo giz de cera
+Gorro de lã
+Ruana
+Pele de geada
+Batata
+O fogão
+Nariz vermelho
+Olhos de lua
+Copa de araucária
+Cobertor enrolado
+Estilo pixel
+Pele de bolinhas
+Medalhão
+Flor na orelha
+Pele de cicatriz dourada
+A tesoura de Gris
+Feijão
+Copa de salgueiro
+Asas de sâmara
+Olhos profundos
+Estilo vitral
+Lanterna
+Pele de micélio
+Chapéu de cogumelo
+Máscara de casca
+O fóssil
+Amuleto em espiral
+Olhos de âmbar
+Copa de baobá
+Concha de caracol
+Estilo manuscrito
+Pele de galáxia
+Sardas de luz
+O mapa de Miga
+Romã
+O broto
+Guirlanda
+Olhos infinitos
+Copa infinita
+Fisális
+Coroa de anéis
+@lugares
+Uma ponte de pedra, com neblina até os joelhos.
+Uma feira que está fechando.
+A margem de um rio que soa como conversa.
+Um parque com um balanço que se move sozinho.
+Uma colina de onde se vê o vale inteiro.
+Uma estação de trem à meia-noite.
+Um bosque de embaúbas prateadas.
+Uma rua depois da chuva, com o céu nas poças.
+@paseos
+Uma criança vende pedras “mágicas” que juntou ali mesmo.|Comprar uma|Contar do que são feitas|{n} guarda a pedra a semana inteira. Mágica ela não faz. Mas a criança voltou para casa aos pulos.|{n} conta que aquela linha branca é quartzo e levou milhões de anos. Agora a criança cobra o dobro.
+Dois pássaros brigam pelo mesmo lugar.|Achar outro para um deles|Esperar que se entendam|{n} acha um melhor. Agora brigam por esse. Fica uma lição sobre pássaros, e talvez sobre ajudar.|Meia hora depois, dormem juntos. Nem toda briga precisa de juiz.
+Há uma carteira no chão, com dinheiro e a foto de um cachorro.|Levar ao endereço|Deixar com alguém dali|Quem abre a porta é o cachorro da foto. O dono chora pela foto, não pelo dinheiro.|A senhora da esquina guarda. À tarde já não está lá, e há um “obrigado” colado na parede.
+Alguém chora num banco.|Sentar ao lado|Perguntar o que houve|Ficam dez minutos sem falar. Ao ir embora, diz: “Era bem disso que eu precisava”.|“Nada”, responde. E depois conta tudo.
+Há dois caminhos: um atalho escuro e um longo com lampiões.|O atalho|O longo|Era escuro e curto, e havia um gato que também estava com medo. Atravessaram juntos.|Levam o dobro do tempo. Veem três luas: uma no céu e duas nas poças.
+Uma planta cresce numa rachadura do cimento.|Transplantar|Deixar ali|Demora a se acostumar. Em uma semana solta uma folha nova e parece outra.|Cada dia há mais rachadura e mais planta. Quem está ganhando é ela.
+Um amigo diz algo que não é verdade, e todos acreditam.|Corrigir na frente de todos|Falar em particular|{n} tinha razão, e o amigo não falou a tarde inteira. Ter razão não bastou.|“Sério?”, pergunta. Pouco depois, ele mesmo esclarece na frente de todos.
+Sobrou um só bolinho e são dois.|Dividir|Dar ao outro|Um corta e o outro escolhe. Nunca se viu um corte tão exato.|O outro come metade e guarda o resto para {n}. Acontece mais do que se pensa.
+Um velho conta a mesma história pela terceira vez.|Ouvir de novo|Perguntar algo novo|Desta vez surge um detalhe que ele nunca tinha contado: o nome dela.|“Isso nunca me perguntaram”, diz. E começa outra história.
+O vento arrasta uma pipa quebrada.|Consertar|Deixar ir|Com dois palitos e uma sacola ela volta a voar, um pouco de lado, como quem manca e dança.|Vai girando até a curva. Talvez lá tenha alguém que saiba consertar pipas.
+{n} quebra sem querer o vaso de alguém.|Bater à porta e contar|Deixar um bilhete e outro vaso|“Era horrível”, diz a dona. “Obrigada”. E dá a {n} uma muda da planta.|No dia seguinte há outro bilhete: “Não precisava. Mas que lindo”.
+Há um concurso de saltos, e {n} está em último lugar.|Ir até o fim|Torcer pelos outros|{n} chega por último e levanta os braços. Alguém do público também levanta os seus.|{n} grita tão alto o nome de todos que ganha o prêmio de melhor torcida.
+Uma senhora não alcança a fruta mais alta.|Oferecer os ombros|Sacudir o galho|Nem assim alcançam. Uma criança sobe em cima dos dois e consegue. Dividem em três.|Caem a fruta, três folhas e uma coruja ofendida. Eles pedem desculpas à coruja.
+Toca música atrás de uma porta fechada.|Bater na porta|Dançar do lado de fora|“Estava faltando alguém”, dizem, e lhe passam um par de maracas.|Daqui a pouco a porta se abre. Lá dentro também achavam que dançavam sozinhos.
+Uma tartaruga atravessa o caminho.|Carregá-la até o outro lado|Andar no passo dela|Ela agradece e dá meia-volta: estava indo para o outro lado.|Levam uma hora. Forma-se uma fila atrás, e ninguém lembra por que tinha pressa.
+Alguém deixou um livro num banco, aberto na última página.|Ler o final|Começar do começo|O final diz: “E começou de novo”. {n} obedece.|No meio há um bilhete: “Se você chegou até aqui, passe adiante”. {n} o deixa em outro banco.
+@reflexiones
+Cuidar é prestar atenção duas vezes.
+Ninguém vê inteira a própria árvore.
+O pequeno, repetido, vira bosque.
+Dá para não saber e fazer o bem.
+O caminho se lembra de quem caminha.
+Às vezes ajudar é não atrapalhar.
+O contrário do medo não é a coragem. É a companhia.
+Crescer é mudar o tamanho das perguntas.
+@saberes
+O ocobo, um ipê-rosa, costuma perder as folhas antes de florescer: por isso fica todo rosa.
+Onde há estações, cada anel costuma ser um ano. Nos trópicos, muitas árvores não os marcam com clareza.
+Quase toda a madeira vem do ar: a árvore a constrói com dióxido de carbono e água.
+A embaúba tem o tronco oco. Ali vivem formigas que a defendem em troca de casa e comida.
+Um líquen não é uma planta: é um fungo que vive junto com uma alga ou com cianobactérias.
+Em Utah há um bosque de álamos chamado Pando que é um único ser vivo, unido pela raiz.
+Em Israel, uma tamareira brotou de uma semente de cerca de dois mil anos.
+A sâmara do bordo gira ao cair, como um helicóptero. Assim cai devagar e o vento a leva mais longe.
+O coração do tronco é madeira morta e, ainda assim, ajuda a sustentar a árvore viva.
+As árvores não curam uma ferida: elas a fecham com madeira nova.
+No outono, algumas folhas ficam vermelhas porque perdem clorofila e fabricam outro pigmento.
+Um baobá grande pode guardar milhares de litros de água no tronco.
+Os esquilos esquecem parte das nozes que enterram. Dali nascem árvores.
+A família das araucárias já existia no tempo dos dinossauros.
+O jacarandá é da América do Sul e hoje pinta de roxo cidades de vários continentes.
+Há um pinheiro na Califórnia com mais de 4.800 anos.
+@frases
+Minha barriga está roncando. Ela diz o seu nome.
+Tem algo para comer? É para um amigo. Sou eu.
+Estou com cheiro de aventura. Muito.
+Acho que está crescendo alguma coisa em mim.
+Meus olhos estão caindo.
+Será que o sono também tem sono?
+Hoje meu dia está meio cinza.
+Você me faz companhia?
+Uma nuvem me deu oi.
+Estou pensando em nada. É difícil.
+Gosto quando não acontece nada com você.
+Ouviu? Foi o vento, se fazendo de importante.
+Por que a água não tem cantos?
+E se a gente for ver o que há atrás do que há atrás?
+Hoje levei três sustos e ganhei quatro vezes.
+Se é para pular, a gente pula.
+Respira. Eu espero.
+Não há pressa. As folhas nunca chegam atrasadas.
+E você, já comeu?
+Guardei para você o pedacinho mais bonito.
+Não cabe mais nem um carocinho.
+E agora? Agora, tudo.
+Sinto um anel novo. Faz cócegas.
+Ainda não. Falta um pouquinho.
+Você voltou! Contei todos os minutos. Me perdi no sete.
+Oi. Você é o meu quem?
+@gritos
+BOING!
+NHAC!
+SPLASH!
+OBA!
+ARDE!
+@platos
+Suco de amora
+Arepa
+Refresco de lulo
+Molho de tomate e pimenta
+Manga picante
+Creme de abóbora
+Batatas douradas
+Feijoada da horta
+Salada de rubis
+Geleia de fisális
+Cozido da horta
+Sobremesa da Árvore
+Sopa de tudo
+@visitas
+Andei três galhos para chegar. Você teria {x}?|Anoto no mapa: aqui se come bem.
+Vi uma luz e pensei que era você. Divide {x} comigo?|Esquentou por dentro. Olha como eu brilho.
+Não temos pressa. Mas temos vontade de {x}.|Nós dois gostamos. Isso quase nunca acontece.
+Não vim cortar nada. Vim por {x}, se puder.|Obrigado. Fazia tempo que ninguém me servia um prato.
+O cheiro chegou até aqui embaixo. Guarda {x} para mim?|Devolvo na primavera, em flor.
+@recuerdos
+Meu primeiro mapa foi da minha própria pata. É o único que saiu exato.
+Às quintas eu me perco de propósito. Assim sei que ainda sobra mundo.
+No mapa novo pus o seu ninho no centro. Não é ciência. É carinho.
+Antes eu contava as horas até amanhecer. Agora conto estrelas e me esqueço.
+Alguém me confundiu com uma estrela. Eu não disse nada.
+Quando tremo, pisco. Você chamou isso de ritmo, e desde então eu danço.
+Somos dois: um faz a comida e o outro a casa. Há quatrocentos anos discutimos por causa da louça.
+Crescemos um milímetro por ano. Nunca chegamos tarde.
+Uma vez quisemos nos separar. Durou uma tarde. Fazia frio.
+Na infância plantei uma árvore. Foi a primeira que precisei podar.
+Afio a tesoura para doer menos. Quase ninguém pergunta.
+Hoje não cortei nada. Sentei com você. Também foi trabalho.
+Lá em cima falam da luz. Eu a conheço de ouvir falar, e gosto dela do mesmo jeito.
+Tudo o que cai chega a mim. Guardo um tempo e devolvo verde.
+Quando você pisa forte, eu sinto. Quando pisa leve, também.
+@sellos
+Primeiro abraço|Faça carinho uma vez
+Trezentos carinhos|Faça carinho 300 vezes
+Bom de garfo|50 bocados
+Pele brilhante|15 banhos completos
+Travesseiro gasto|15 sonos
+Mãos de terra|40 colheitas
+Andarilho|10 passeios
+Sem mapa|50 passeios
+Duas vozes|20 canções
+Álbum cheio|10 fotos
+Espelho contente|40 trocas de roupa
+A Clareira inteira|Jogue os oito jogos
+Fumaça na cozinha|Descubra uma receita
+Livro manchado|Descubra as doze receitas
+Mesa posta|Atenda 10 visitas
+Cinco cadeiras|Faça três favores a cada amizade
+Dez anéis|Termine o primeiro galho
+Meia árvore|Chegue ao anel 50
+Cem anéis|Termine a história
+Mapa do céu|8 constelações seguidas
+Boa memória|15 pares seguidos
+Baú cheio|Consiga 60 presentes
+Virar a noite|Joguem depois da meia-noite
+Primeiro raio|Joguem entre 5 e 7 da manhã
+Primeira palavra|Ensine uma palavra
+Dicionário|Ensine as doze palavras
+Poesia|Descubra as oito frases
+Bom ouvido|Resolva 10 casos
+Sem cair|10 passes seguidos com a bola
+Mão firme|Chegue a 100 em Traço
+@palabras
+Bola
+Água
+Lua
+Estrela
+Coração
+Vento
+Raio
+Salto
+Dança
+Riso
+Casa
+Petisco
+@combos
+Bolhas|A água fica redonda.
+Pipa|O vento aprende a brincar.
+Voo|Um salto sem pressa de cair.
+Céu aberto|A noite fica mais um pouco.
+Piquenique|Comer é melhor com alguém.
+Festa|Até as folhas dançam.
+Arco-íris|A chuva ri.
+Cantiga de ninar|O sono chega na ponta dos pés.
+@cosas
+um cachecol
+um guizo
+uma semente azul
+uma colher de pau
+um mapa
+um botão dourado
+uma lamparina
+uma carta fechada
+@dichos
+Não fui eu.
+Foi {x}.
+Não foi {x}.
+Foi {x} ou {y}.
+{x} mente.
+{x} diz a verdade.
+@motivos
+Guardei da chuva e fiquei com vergonha de contar.
+Queria consertar antes que alguém notasse.
+Grudou nas minhas costas. Descobri hoje.
+Era para uma surpresa. Bom, não é mais.
+Encontrei e me fez companhia.
+Achei que ninguém queria.
+Queria saber como é ter um.
+Ia devolver ontem. Ontem me escapou.
+@controles
+O Galho|Deslize pelas folhas de baixo e o mundo viaja junto. Um toque também serve.
+O mundo|Deslize para os lados para ir ao lugar vizinho.
+Carinhos|Cabeça, barriga e pés respondem diferente. Um é o cantinho favorito.
+O broto|Puxe para cima e solte: sai voando. Com um toque, pula.
+Abraço|Deixe o dedo parado em cima. Suba para levantar, solte para uma queda feliz.
+O pincel|Desenhe um sinal de um traço só. Cada palavra também é um botão.
+Levar coisas|Arraste a comida à boca, o sabão ou a água à pele. Ou toque neles.
+A bola|Toque ou lance. Não deixem cair.
+Controle de jogo|Direcional: lugares e botões. A toca, X pincel, Y carinho, B volta.
+Teclado|1 a 8 lugares, T pincel, B bola, C caderno, F foto, H esta folha, seta para cima faz carinho.

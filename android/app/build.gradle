@@ -1,0 +1,36 @@
+plugins { id 'com.android.application' }
+def pkg = new groovy.json.JsonSlurper().parse(file('../../package.json'))
+def partes = pkg.version.tokenize('.')*.toInteger()
+def llave = System.getenv('MASCOTA_LLAVE')
+android {
+    namespace 'com.onezero.mascota'
+    compileSdk 36
+    // El idioma se cambia dentro del juego: van todos.
+    bundle { language { enableSplit = false } }
+    defaultConfig {
+        applicationId 'com.onezero.mascota' // no cambia nunca, aunque cambie el nombre
+        minSdk 24
+        targetSdk 36
+        versionName pkg.version
+        versionCode partes[0] * 10000 + partes[1] * 100 + partes[2]
+        resValue 'string', 'app', pkg.nombre
+    }
+    flavorDimensions 'canal'
+    productFlavors {
+        tienda { dimension 'canal' }                                    // gratis, con compras de Google Play
+        libre { dimension 'canal'; applicationIdSuffix '.libre' }       // APK de la página oficial: gratis y todo abierto
+        premium { dimension 'canal'; applicationIdSuffix '.premium' }   // pagada o fuera de Play: sin anuncios ni compras
+    }
+    // Solo «tienda» habla con Google Play; las otras dos comparten una tienda vacía.
+    sourceSets { libre.java.srcDirs = ['src/sintienda/java']; premium.java.srcDirs = ['src/sintienda/java'] }
+    signingConfigs {
+        // La llave llega por variables de entorno. Nunca va en el repositorio (docs/LLAVES.md).
+        if (llave) oficial { storeFile file(llave); storePassword System.getenv('MASCOTA_CLAVE'); keyAlias System.getenv('MASCOTA_ALIAS') ?: 'mascota'; keyPassword System.getenv('MASCOTA_CLAVE') }
+    }
+    buildTypes {
+        release { minifyEnabled true; shrinkResources true; proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'reglas.pro'; if (llave) signingConfig signingConfigs.oficial }
+    }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+    lint { checkReleaseBuilds false; checkOnly 'NewApi', 'InlinedApi', 'MissingPermission'; abortOnError true }
+}
+dependencies { tiendaImplementation 'com.android.billingclient:billing:8.0.0' }

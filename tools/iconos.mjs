@@ -1,0 +1,18 @@
+// Saca los iconos, la portada y las capturas del propio juego (necesita Playwright). Uso: node tools/iconos.mjs
+import { createRequire } from 'node:module'; import { mkdirSync, writeFileSync } from 'node:fs'; import { execSync } from 'node:child_process';
+const raiz = new URL('../', import.meta.url); let chromium; try { ({ chromium } = createRequire(import.meta.url)('playwright')); } catch { ({ chromium } = createRequire(execSync('npm root -g').toString().trim() + '/x.js')('playwright')); }
+const b = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] }), p = await b.newPage({ viewport: { width: 412, height: 860 } });
+await p.goto(new URL('dist/web/index.html', raiz).href); await p.waitForTimeout(1000);
+const saca = (o) => p.evaluate(async (o) => {
+  App.vuelta = () => {}; await Promise.all(['900 90px Grandstander', '700 40px "Balsamiq Sans"'].map((x) => document.fonts.load(x))); const S = App.S; S.nivel = o.nivel || 12; GL.c.width = GL.c.height = 1200; const q = document.createElement('canvas'); q.width = o.w; q.height = o.h; const c = q.getContext('2d');
+  if (o.fondo) { c.fillStyle = o.fondo; c.fillRect(0, 0, o.w, o.h); if (o.rayos) { c.translate(o.w / 2, o.h * .55); c.fillStyle = '#FFD75E'; for (let i = 0; i < 12; i++) { c.beginPath(); c.moveTo(0, 0); c.arc(0, 0, o.w * 1.5, i * Math.PI / 6, (i + .5) * Math.PI / 6); c.fill(); } c.setTransform(1, 0, 0, 1, 0, 0); } }
+  if (o.escena) { const rs = o.escena; rs.forEach(([rama, gesto, pose, yo, est], i) => { const w = o.w / rs.length, f = Foto.saca({ ...S, yo: { ...S.yo, ...yo } }, { w: Math.round(w), h: o.h, rama, est, gesto, pose, yo: {}, lejos: 7.2, sem: i * 3 }); c.save(); c.beginPath(); c.moveTo(i * w + (i ? 16 : 0), 0); const u = i === rs.length - 1 ? 30 : 0; c.lineTo((i + 1) * w + 16 + u, 0); c.lineTo((i + 1) * w - 16 + u, o.h); c.lineTo(i * w - (i ? 16 : 0), o.h); c.clip(); c.drawImage(f, i * w - 24, -o.h * .13, w + 48, o.h * 1.05 * (w + 48) / w); c.restore(); if (i) { c.lineWidth = 12; c.strokeStyle = '#17152a'; c.beginPath(); c.moveTo(i * w + 16, 0); c.lineTo(i * w - 16, o.h); c.stroke(); } }); if (o.letra) Pin.txt(c, 'Mascot', o.w / 2, o.h * .84, o.h * .27, '#FFFDF3', 'center', '#17152a'); }
+  else { const f = Foto.saca(S, { w: 1000, h: 1000, est: 0, gesto: 'feliz', pose: 'quieta', cerca: 1 }), z = o.z; c.drawImage(f, o.w * (1 - z) / 2, o.h * (1 - z) / 2 + o.h * (o.dy || 0), o.w * z, o.h * z); }
+  return q.toDataURL('image/png').split(',')[1]; }, o);
+const guarda = async (ruta, o) => { const u = new URL(ruta, raiz); mkdirSync(new URL('./', u), { recursive: true }); writeFileSync(u, Buffer.from(await saca(o), 'base64')); console.log(ruta); };
+const A = 'android/app/src/main/res/mipmap-xxhdpi/';
+await guarda('web/icono-512.png', { w: 512, h: 512, fondo: '#FFC21A', rayos: 1, z: 1.16, dy: .04 }); await guarda('web/icono-192.png', { w: 192, h: 192, fondo: '#FFC21A', rayos: 1, z: 1.16, dy: .04 });
+await guarda(A + 'icono.png', { w: 144, h: 144, fondo: '#FFC21A', rayos: 1, z: 1.16, dy: .04 }); await guarda(A + 'icono_frente.png', { w: 324, h: 324, z: .84, dy: .02 });
+const esc = [[0, 'feliz', 'saluda', {}, 0], [3, 'risa', 'brazos', { copa: 'arce', cabeza: 'helice', cuello: 'panuelo' }, 0], [1, 'feliz', 'baila', { copa: 'guayacan', cabeza: 'audifonos', piel: 'ondas' }, 1], [8, 'susto', 'brazos', { copa: 'baobab', piel: 'micelio', espalda: 'alas' }, 0]];
+await guarda('web/portada.png', { w: 1200, h: 630, escena: esc, letra: 1, nivel: 30 }); await guarda('web/ficha-play.png', { w: 1024, h: 500, escena: esc, letra: 1, nivel: 30 });
+await b.close();
