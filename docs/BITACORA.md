@@ -7,3 +7,4 @@
 - **2026‑12‑29 · Cierre.** Entrega final a la IA central en `ENTREGA-FINAL-1.3.0.md`.
 - **2026‑12‑31 · 2.0.0, palabras de tinta.** Doce palabras que se enseñan dibujando y ocho frases, casos del Claro, cuerpo por partes, pelota, Trazo, controles nuevos y mando, láminas 2D y píxel dentro del 3D, modo barra en PC, notificación y recuadro en Android, 30 sellos. Las partidas anteriores siguen sirviendo.
 - **2026‑12‑31 · En línea.** El autor aprobó unir el PR #1. Salió la página oficial con la descarga para Android.
+- **2027‑01‑01 · Cierre.** Entrega final a la IA central en `ENTREGA-FINAL-2.0.0.md`.

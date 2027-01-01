@@ -30,3 +30,4 @@
 | Jugar desde la barra de tareas del PC | Modo barra, en Ajustes | Completado; abierto en Linux, falta Windows y Mac |
 | Jugar desde las notificaciones del celular | Notificación y recuadro de inicio | En proceso: compila; falta un teléfono |
 | Reporte completo y entrega de todo | `INFORME.md`, página del reporte y archivos | Completado |
+| Parar, entregar lo hecho y cerrar las IA de apoyo (1‑ene) | `ENTREGA-FINAL-2.0.0.md` | Completado |
